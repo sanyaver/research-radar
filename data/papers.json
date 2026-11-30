@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-11-29T16:06:37.560153+00:00",
-  "total": 1721,
-  "new_this_run": 0,
+  "last_updated": "2026-11-30T20:03:55.846905+00:00",
+  "total": 1741,
+  "new_this_run": 20,
   "papers": [
     {
       "id": "2610.07652v1",
@@ -915,6 +915,35 @@
       ],
       "has_code": false,
       "first_seen": "2026-11-24T18:45:08.228894+00:00"
+    },
+    {
+      "id": "2611.37509v1",
+      "title": "How Much Has Embodied AI Progressed? A Meta-Analysis on Robot Manipulation Benchmarks vs. VLA, WAM, and LLM Agents",
+      "abstract": "Robot manipulation policies, from vision-language-action models (VLAs) and world-action models (WAMs) to, most recently, large language model (LLM) agents, now improve within months. However, each benchmark separates them only over a narrow range: older benchmarks saturate, while on newer ones most policies score in the single digits, so policies evaluated on different benchmarks cannot be compared and the pace of progress cannot be measured. We place policy capabilities and task difficulties from different benchmarks on one Elo scale, linking the benchmarks through the policies they share, as test linking does for exams in educational measurement; on this scale, a policy's odds of success o…",
+      "authors": [
+        "Gang Yang",
+        "Nigel Jian Wei Goh",
+        "Shuo Sun",
+        "Christina Dao Wen Lee",
+        "Xinru Wang",
+        "Alok Prakash"
+      ],
+      "published": "2026-11-27T14:18:47Z",
+      "arxiv_url": "https://arxiv.org/abs/2611.37509v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 22,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 117
+        }
+      ],
+      "has_code": true,
+      "first_seen": "2026-11-30T20:03:55.846905+00:00"
     },
     {
       "id": "2606.30608v2",
@@ -5618,6 +5647,42 @@
       "first_seen": "2026-11-20T15:58:46.430941+00:00"
     },
     {
+      "id": "2611.37700v1",
+      "title": "RoboHome: Whole-Home Simulation Scene and Data Generation for Embodied Long-Horizon Loco-Manipulation",
+      "abstract": "Embodied AI is moving toward long-horizon loco-manipulation and large-scale pretraining, yet such data are costly to collect on real robots, which calls for generating whole-home scenes and trajectories automatically in simulation. We present RoboHome, a whole-home simulation scene and data generation framework for embodied long-horizon loco-manipulation. Scene generation is constrained by robot loco-manipulation affordance: on real floorplans, it performs floorplan selection, room pre-layout, and joint asset-pose search, keeping assets at their original dimensions and checking robot traversal from the entrance. For data generation, a coding agent specifies the task goals and writes each tas…",
+      "authors": [
+        "Haifeng Zhang",
+        "Yuchen Wang",
+        "Yuchen Bian",
+        "Ningze Qi",
+        "Shengze Xu",
+        "Qizhao Geng"
+      ],
+      "published": "2026-11-27T16:22:29Z",
+      "arxiv_url": "https://arxiv.org/abs/2611.37700v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "relevance_score": 15,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        },
+        {
+          "id": "3A_scene_layout",
+          "label": "3A · Scene Layout",
+          "color": "#3B82F6",
+          "score": 20
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-11-30T20:03:55.846905+00:00"
+    },
+    {
       "id": "2606.31101v1",
       "title": "Efficient Sim-to-Real Transfer of World-Action Models from Synthetic Priors",
       "abstract": "Bridging the sim-to-real gap is a core challenge in deploying learned manipulation policies. Sim-to-real learning is attractive because it can replace expensive real robot demonstrations with scalable synthetic data, yet world-action models have not previously been shown to transfer from simulation to real robotic manipulation. We study whether a world-action model can be trained from synthetic priors and deployed zero-shot in the real world. To this end, we build upon Cosmos Policy, a video diffusion model adapted for visuomotor control. We construct simulation environments with extensive domain randomization and generate demonstrations using the AnyTask motion planning pipeline. We evaluat…",
@@ -9033,6 +9098,74 @@
       ],
       "has_code": false,
       "first_seen": "2026-11-26T17:37:57.630815+00:00"
+    },
+    {
+      "id": "2611.37929v1",
+      "title": "Sat3D-Bench: Benchmarking Large-Scale 3D Scene Generation from a Single Satellite Image",
+      "abstract": "Generating a large-scale 3D urban scene from a single satellite image requires preserving scene-wide layout, surface appearance, and relative vertical structure. Visual plausibility alone does not establish fidelity to the corresponding environment, motivating evaluation against paired 3D references. We introduce Sat3D-Bench, a benchmark comprising 550 high-quality pairs of satellite images and textured 3D urban scenes curated from approximately 56K candidate 3D scenes. The selected scenes span 29 cities across five continents, with scene extents ranging from 100 to 1,000 m. Predictions and references are independently normalized and evaluated using fixed-view renderings, complete mesh surfa…",
+      "authors": [
+        "Congyi Fan",
+        "Dezhi Zhu",
+        "Youtian Lin",
+        "Xuanjia Zhao",
+        "Pengming Feng",
+        "Guangjun He"
+      ],
+      "published": "2026-11-27T18:56:01Z",
+      "arxiv_url": "https://arxiv.org/abs/2611.37929v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "relevance_score": 14,
+      "sections": [
+        {
+          "id": "3A_scene_layout",
+          "label": "3A · Scene Layout",
+          "color": "#3B82F6",
+          "score": 50
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 14
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-11-30T20:03:55.846905+00:00"
+    },
+    {
+      "id": "2611.37396v1",
+      "title": "CoDex: Coordinated Decentralized Diffusion Policies with Semantic-Kinematic Affordances for Bimanual Manipulation",
+      "abstract": "Bimanual manipulation requires two arms to divide roles over time, track task progress, and ground actions in a shared scene. Policies that map a joint observation to a joint action couple the two arms inside a single network, so neither agent can be perturbed or delayed on its own. We present CoDex, a bimanual diffusion policy under centralized training with decentralized execution. The two arms are separate diffusion policies acting on their own observations, coupled at execution through a communication channel. We introduce two modules that make this decomposition work: a semantic-kinematic affordance encoder that predicts where each arm and its partner should act, and a phase-based 3D tr…",
+      "authors": [
+        "Ningze Sun",
+        "Roya Firoozi"
+      ],
+      "published": "2026-11-27T13:00:33Z",
+      "arxiv_url": "https://arxiv.org/abs/2611.37396v1",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "relevance_score": 14,
+      "sections": [
+        {
+          "id": "3B_articulation",
+          "label": "3B · Articulation & Joints",
+          "color": "#EF4444",
+          "score": 50
+        },
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 9
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-11-30T20:03:55.846905+00:00"
     },
     {
       "id": "2607.01367v1",
@@ -14397,6 +14530,34 @@
       ],
       "has_code": false,
       "first_seen": "2026-11-25T17:52:40.279724+00:00"
+    },
+    {
+      "id": "2611.37870v1",
+      "title": "Parvulus: A 10M-Scale World Action Model for Robot Manipulation",
+      "abstract": "Vision-based robot manipulation increasingly relies on multi-billion parameter models. However, standard imitation learning uses capacity inefficiently. In this work, we show that latent physical grounding improves policy representations. Auxiliary generative decoders ground representations in spatial geometry and dynamics during training. These decoders detach entirely at inference. Trained from scratch on the LIBERO corpus, our 9.9M parameter policy, Parvulus, achieves a 90-92\\% success rate. It operates at $>100\\,\\text{Hz}$ with $<10\\,\\text{ms}$ latency. By matching models over $100\\times$ larger, Parvulus advances the Pareto frontier of parameter efficiency among language-conditioned pol…",
+      "authors": [
+        "Abdullah Ali Sivas",
+        "Peter Cho-Ho Lam",
+        "Zirui Zhou",
+        "Yong Zhang"
+      ],
+      "published": "2026-11-27T18:24:59Z",
+      "arxiv_url": "https://arxiv.org/abs/2611.37870v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "relevance_score": 13,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 54
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-11-30T20:03:55.846905+00:00"
     },
     {
       "id": "2606.31109v1",
@@ -19882,6 +20043,31 @@
       ],
       "has_code": true,
       "first_seen": "2026-11-26T17:37:57.630815+00:00"
+    },
+    {
+      "id": "2611.37560v1",
+      "title": "MGOE: Mask-Guided Object Exclusion for Feed-Forward 3D Reconstruction",
+      "abstract": "We introduce MGOE, a mask-guided framework that enables feed-forward 3D reconstruction to exclude user-specified objects and recover background geometry supported by other input views. Dynamic objects can disrupt reconstruction, while even static objects may be unwanted in scene representations used by downstream applications. Deleting unwanted points after reconstruction does not itself recover the occluded background or correct camera pose errors caused by object motion. We train the model through geometry-guided synthetic occlusion, masking surfaces observed in other views while retaining their original geometric supervision. We study feature-wise linear modulation (FiLM) and attention bi…",
+      "authors": [
+        "Yuhang Zhang",
+        "Sören Schwertfeger"
+      ],
+      "published": "2026-11-27T14:53:12Z",
+      "arxiv_url": "https://arxiv.org/abs/2611.37560v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 12,
+      "sections": [
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 49
+        }
+      ],
+      "has_code": true,
+      "first_seen": "2026-11-30T20:03:55.846905+00:00"
     },
     {
       "id": "2606.31921v1",
@@ -36120,6 +36306,146 @@
       "first_seen": "2026-11-26T17:37:57.630815+00:00"
     },
     {
+      "id": "2611.37103v1",
+      "title": "Events as Roots: Error-Controlled Continuous-Time Event Simulation in Gaussian Driving Scenes",
+      "abstract": "Compared with frame cameras, event cameras offer higher temporal resolution and a wider dynamic range for autonomous driving, yet acquiring and annotating real event data remains costly. Existing simulators typically estimate event times from discrete brightness samples, tying timing accuracy to sampling density while incurring substantial rendering costs and errors at occlusion boundaries. We present EvRoot, a continuous-time event simulator for driving scenes represented by 3D Gaussians that formulates event generation as root finding for the brightness-threshold equation under explicit error control. An analytic tangent renderer computes log brightness and its temporal derivative in a sin…",
+      "authors": [
+        "Siying Li",
+        "Yuhang Chen",
+        "An Xie",
+        "Yujia Zhao",
+        "Yuanbiao Cao",
+        "Ying Ni"
+      ],
+      "published": "2026-11-27T08:59:44Z",
+      "arxiv_url": "https://arxiv.org/abs/2611.37103v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": true,
+      "first_seen": "2026-11-30T20:03:55.846905+00:00"
+    },
+    {
+      "id": "2611.37099v1",
+      "title": "Control of a Biomimetic Robotic Finger Using Antagonistic Twisted and Coiled Polymer Actuators: Simulation and Experimental Validation",
+      "abstract": "The advancement of smart materials has contributed to their expanded role in robotics, despite their typically low operational frequency. Examples of these materials include SMA wires and TCPs, which are activated by heat and require cooling to return to their original state without external forces. This study introduces a new mechanism for the Surena-V humanoid robot's finger, inspired by the function of the human hand. The design incorporates two TCP actuators and tendons to control the flexion and extension motion of the finger joint in contrast to studies where a spring returned mechanism is cooled with air flow or water to allow the actuator to expand. The force to voltage transfer func…",
+      "authors": [
+        "Mahdi Nozari",
+        "Aghil Yousefi-Koma",
+        "Alireza Naeini"
+      ],
+      "published": "2026-11-27T08:56:40Z",
+      "arxiv_url": "https://arxiv.org/abs/2611.37099v1",
+      "categories": [
+        "cs.RO",
+        "eess.SY"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-11-30T20:03:55.846905+00:00"
+    },
+    {
+      "id": "2611.37049v1",
+      "title": "FANE: Function-Aligned Neural Engine for Rule-Consistent Video Game Simulation",
+      "abstract": "Current video generation models can produce high-quality, game-style videos from text prompts. Game world models build on this by injecting action control into video backbones, turning generative models into interactive game simulators. While such works move toward playable world models, maintaining consistency with underlying game rules remains a key challenge, which is crucial for human gameplay. Recent works typically address this by explicitly modeling rule-based states. However, these methods depend on deterministic logic programmed by humans or LLM agents, or on full-parameter joint fine-tuning, which limits the models' generalizability and flexibility. In this paper, we propose FANE, …",
+      "authors": [
+        "Ziyuan Zhao",
+        "Yuxuan Wu",
+        "Gus Xia"
+      ],
+      "published": "2026-11-27T08:10:23Z",
+      "arxiv_url": "https://arxiv.org/abs/2611.37049v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-11-30T20:03:55.846905+00:00"
+    },
+    {
+      "id": "2611.36896v1",
+      "title": "PlantWeaver: Growing Simulation-Ready Plant Populations with Botanically Grounded Agents",
+      "abstract": "Synthetic plant scenes support agricultural perception and robotic simulation, but authoring diverse, botanically faithful assets remains labor-intensive. We present PlantWeaver, an agentic framework for generating simulation-ready plant populations from text. An LLM agent compiles species-specific botanical profiles from web sources and reference photographs to guide autonomous authoring, validation, and revision of reusable developmental descriptions. These descriptions encode branching, organ formation, and trait distributions, allowing a shared growth engine to generate diverse individuals without further LLM inference. The plants retain organ identities and connectivity for compilation …",
+      "authors": [
+        "Junhao Xing",
+        "Risa Shinoda",
+        "Yang Yang",
+        "Meng-Yu Jennifer Kuo",
+        "Hiroaki Santo",
+        "Shangzhe Wu"
+      ],
+      "published": "2026-11-27T04:52:21Z",
+      "arxiv_url": "https://arxiv.org/abs/2611.36896v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.GR"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-11-30T20:03:55.846905+00:00"
+    },
+    {
+      "id": "2611.36860v1",
+      "title": "FlashRFCL: Demonstration-Efficient Sparse Reward RL via Reverse-Forward Curriculum Learning in High-Throughput GPU Simulation",
+      "abstract": "Solving complex tasks using reinforcement learning (RL) from sparse rewards and demonstrations is appealing since one can avoid reward shaping. However, past approaches often require heavy curriculum engineering, extensive training time, and/or infeasible amounts of demonstrations. In this paper, we investigate how scalable RL algorithms, high-throughput GPU simulations, and demonstration-based auto-curricula can address these challenges. We show that our method, FlashRFCL, can solve a variety of high-dimensional robotic tasks faster in addition to relying on just a single demonstration each. We perform extensive ablation studies on the design choices of FlashRFCL, highlighting how each comp…",
+      "authors": [
+        "Yong Woo Choi",
+        "Stone Tao",
+        "Henrik I. Christensen"
+      ],
+      "published": "2026-11-27T03:57:56Z",
+      "arxiv_url": "https://arxiv.org/abs/2611.36860v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-11-30T20:03:55.846905+00:00"
+    },
+    {
       "id": "2606.31556v1",
       "title": "AugSplat: Radiance Field-Informed Gaussian Splatting for Sparse-View Settings",
       "abstract": "Generating high-quality novel views at real-time frame rates remains a central challenge in 3D vision, particularly in sparse-view scenarios. Neural radiance fields have demonstrated robust reconstruction from limited observations, but their reliance on volumetric rendering leads to high computational cost and slow inference. In contrast, Gaussian Splatting methods achieve real-time rendering through rasterization, but their optimization is highly sensitive to the quality of the initial geometry. This sensitivity becomes especially problematic in sparse-view settings, where limited observations often lead to incomplete or noisy point-cloud reconstructions. In this work, we present AugSplat, …",
@@ -39838,6 +40164,42 @@
       ],
       "has_code": false,
       "first_seen": "2026-11-26T17:37:57.630815+00:00"
+    },
+    {
+      "id": "2611.37349v1",
+      "title": "Kiln: Asynchronous Flow for Artist Mesh Generation, Editing, and Refinement",
+      "abstract": "Recent advances in artist-style mesh generation have demonstrated the potential of diffusion models built on continuous mesh representations. Despite this progress, preserving topological integrity while enabling local editing and explicit complexity control remains challenging: existing methods frequently suffer from fragmented surfaces or holes, and offer limited support for localized revisions. In this paper, we present Kiln, a shape-conditioned framework for mesh generation, editing, and refinement. Specifically, Kiln introduces a spatially addressable mesh variational autoencoder (VAE) that binds vertex latents to 3D anchors, paired with an asynchronous flow matching model that selectiv…",
+      "authors": [
+        "Kaichun Qiao",
+        "Longwen Zhang",
+        "Qixuan Zhang",
+        "Taku Komura",
+        "Wenping Wang",
+        "Jingyi Yu"
+      ],
+      "published": "2026-11-27T12:23:21Z",
+      "arxiv_url": "https://arxiv.org/abs/2611.37349v1",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ],
+      "relevance_score": 10,
+      "sections": [
+        {
+          "id": "4A_topology",
+          "label": "4A · Clean Topology",
+          "color": "#F97316",
+          "score": 30
+        },
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 5
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-11-30T20:03:55.846905+00:00"
     },
     {
       "id": "2606.32036v1",
@@ -47846,6 +48208,163 @@
       "first_seen": "2026-11-26T17:37:57.630815+00:00"
     },
     {
+      "id": "2611.37801v1",
+      "title": "Generating Graphs for a Reason: Explanation-Conditioned Adapters for Discrete Flow Matching",
+      "abstract": "Generative models based on discrete flow matching can now efficiently produce molecular graphs for a specified target property. The properties of a graph often result from particular structural motifs within it. However, since different motifs can lead to the same property value, conditioning on the value alone offers no control over which of them a generated graph contains. For predictive models, such motifs can be identified using methods from explainable artificial intelligence (XAI), a field that aims to explain why a model makes a given prediction. In this work, we use the explanations of a self-explaining graph neural network to inform the generation, so that a graph can be requested n…",
+      "authors": [
+        "Jonas Teufel",
+        "Clemens Binz",
+        "Pascal Friederich"
+      ],
+      "published": "2026-11-27T17:34:22Z",
+      "arxiv_url": "https://arxiv.org/abs/2611.37801v1",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "relevance_score": 9,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-11-30T20:03:55.846905+00:00"
+    },
+    {
+      "id": "2611.37444v1",
+      "title": "Geometry-Aware Keyframe Selection for Efficient Gaussian Splatting SLAM",
+      "abstract": "Redundant keyframes can increase storage consumption and optimization overhead in Gaussian Splatting SLAM. Existing insertion strategies often rely on temporal sampling or individual motion-based criteria, which may not explicitly account for the geometric relationship between a candidate observation and the current reference keyframe. This paper presents a reference-relative keyframe selection framework that evaluates candidate observations using geometric consistency, relative camera motion, and rotation-compensated image displacement. Sparse SuperPoint-LightGlue correspondences are geometrically verified using two-view estimation, and the resulting inlier ratio provides a measure of consi…",
+      "authors": [
+        "Phuc Nguyen Xuan",
+        "Xiem HoangVan",
+        "Huu-Hung Nguyen"
+      ],
+      "published": "2026-11-27T13:31:27Z",
+      "arxiv_url": "https://arxiv.org/abs/2611.37444v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 9,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 25
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 7
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-11-30T20:03:55.846905+00:00"
+    },
+    {
+      "id": "2611.37387v1",
+      "title": "TESLA: Native 4D Gaussian Splatting Generation with Temporally Structured Latents",
+      "abstract": "Diffusion models have achieved remarkable success in image, video, and 3D content creation. However, extending these successes to native 4D model generation remains challenging due to the intricate coupling between temporal geometry and appearance dynamics. Existing approaches typically generate 4D content by synthesizing videos from novel viewpoints, yet they often suffer from poor spatio-temporal consistency across views and time. To address these limitations, we introduce TESLA, a novel feedforward approach for generating native 4D Gaussian Splatting (4DGS) representations. Our key insight is to decouple temporal geometry and appearance generation through a temporally structured latent re…",
+      "authors": [
+        "Weiqi Zhang",
+        "Junsheng Zhou",
+        "Juntong Fang",
+        "Kanle Shi",
+        "Shenkun Xu",
+        "Yu-Shen Liu"
+      ],
+      "published": "2026-11-27T12:53:44Z",
+      "arxiv_url": "https://arxiv.org/abs/2611.37387v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 9,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 25
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 7
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-11-30T20:03:55.846905+00:00"
+    },
+    {
+      "id": "2611.37087v1",
+      "title": "UniFoS: Unifying 3D Foundation Priors with Stereo Geometry for Real-Time Human Gaussian Splatting",
+      "abstract": "Human novel view synthesis places coupled demands on geometric fidelity, cross-view consistency, and rendering efficiency. Feed-forward Gaussian Splatting has shown strong potential for this task by avoiding per-scene optimization, yet existing stereo-based methods rely heavily on accurate camera calibration and often degrade in occluded or weakly textured regions. As a recent breakthrough, 3D foundation models provide strong global geometric priors and support pose-free reconstruction. However, the predicted depths typically lack fine details and cross-view consistency, while the predicted cameras violate strict epipolar alignment. In this paper, we propose UniFoS, a feed-forward framework …",
+      "authors": [
+        "Shunyuan Zheng",
+        "Boyao Zhou",
+        "Chenyang Wang",
+        "Kunyi Xie",
+        "Jiajun Zhang",
+        "Boning Liu"
+      ],
+      "published": "2026-11-27T08:45:51Z",
+      "arxiv_url": "https://arxiv.org/abs/2611.37087v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 9,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 25
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 7
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-11-30T20:03:55.846905+00:00"
+    },
+    {
+      "id": "2611.36810v1",
+      "title": "ESFM: Reconstructing Unbalanced Dynamics via Reduction and Extended-Space Flow Matching",
+      "abstract": "Biological population dynamics are often unbalanced, involving simultaneous changes in cellular states and population abundance. Existing unbalanced flow-matching methods typically rely on cone geometry-based loss formulations. While mathematically consistent, these formulations often induce biologically unfavorable state evolutions. We propose Extended Space Flow Matching (ESFM), which lifts unbalanced dynamics into conservative transport in an extended space of state and log mass. This jointly models state transitions and abundance changes as a single conservative process, enabling prescribed conditional paths to be integrated with compatible endpoint couplings and simulation-free flow mat…",
+      "authors": [
+        "Ruoyu Wang",
+        "Xinyu Wang",
+        "Tiejun Li"
+      ],
+      "published": "2026-11-27T02:32:01Z",
+      "arxiv_url": "https://arxiv.org/abs/2611.36810v1",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "q-bio.GN"
+      ],
+      "relevance_score": 9,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-11-30T20:03:55.846905+00:00"
+    },
+    {
       "id": "2606.31680v1",
       "title": "ShellMaker: Language-Guided Exterior Completion under Structural Constraints",
       "abstract": "Despite advances in indoor scene generation, synthesizing coherent building exteriors consistent with generated interiors remains largely unexplored. Existing methods can generate floor plans and wall layouts but typically stop at a structural shell, lacking stylistically consistent facades and roofs. Completing these exteriors is challenging because the footprint, wall geometry, and opening semantics must remain fixed-constraints that unconstrained generative models often violate. We introduce ShellMaker, a language-guided exterior completion framework that operates under these structural constraints. Given a building scaffold and a text style prompt, ShellMaker generates a complete exterio…",
@@ -52036,6 +52555,99 @@
       ],
       "has_code": false,
       "first_seen": "2026-11-26T17:37:57.630815+00:00"
+    },
+    {
+      "id": "2611.37948v1",
+      "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+      "abstract": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling frameworks. While they have delivered increasingly strong results, we investigate how far a simple, general-purpose VLA architecture can go through effective supervision and pretraining. We present CogACT2, a deliberately simple VLA model for generalist robot manipulation. Our model combines a vision-language model with an action transformer and contains only 2.4B total parameters. We curate heterogeneous robot demonstrations and unify their actions in camera space through robust calibration. T…",
+      "authors": [
+        "Yaobo Liang",
+        "Lin Luo",
+        "Chengtang Yao",
+        "Zhenhua Liu",
+        "Xi Chen",
+        "Sicheng Xu"
+      ],
+      "published": "2026-11-27T18:59:03Z",
+      "arxiv_url": "https://arxiv.org/abs/2611.37948v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "relevance_score": 8,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 27
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-11-30T20:03:55.846905+00:00"
+    },
+    {
+      "id": "2611.37211v1",
+      "title": "Long-horizon Compositional Manipulation via Meta-Network Dynamic Adaptation",
+      "abstract": "Vision-language-action (VLA) policies have greatly expanded the range of robotic manipulation behaviors learned from large-scale imitation data. However, adapting them to new long-horizon tasks remains challenging, as a single policy must identify, sequence, and execute multiple skills within a novel task composition. We introduce SPELL, a Skill-level Parameter Encoding framework for Long-horizon Learning that addresses this problem by composing task-specific adaptations directly in weight space. SPELL starts from LoRA experts trained on individual skills and learns a meta-network that, given a language instruction and visual demonstration, generates the adapters required for the skills comp…",
+      "authors": [
+        "Christian Bianchi",
+        "Mehdi Amlal",
+        "Alessio Palma",
+        "Matteo Gioia",
+        "Edoardo Ensoli",
+        "Alessio Sampieri"
+      ],
+      "published": "2026-11-27T10:30:28Z",
+      "arxiv_url": "https://arxiv.org/abs/2611.37211v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "relevance_score": 8,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 27
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-11-30T20:03:55.846905+00:00"
+    },
+    {
+      "id": "2611.36784v1",
+      "title": "SciGenesis: Building Executable Scientific Worlds for Embodied Intelligence",
+      "abstract": "AI scientists can already search the literature, propose hypotheses and design experiments, yet wet-lab execution still largely depends on human researchers. Embodied agents could take over these complex, repetitive operations, but training them directly on real instruments is risky, making simulation a practical alternative. Existing simulation assets, however, primarily target household settings and lack realistic instrument behavior. To address this critical gap, we present SciGenesis, a library of 500 high-quality scientific instrument assets across five disciplines: general laboratory work, chemistry, biology, medical laboratory science and physics. Each instrument is modeled part by pa…",
+      "authors": [
+        "Rui Li",
+        "Zixuan Hu",
+        "Fucheng Cai",
+        "Chenxi Li",
+        "Zhangrui Zhao",
+        "Minting Pan"
+      ],
+      "published": "2026-11-27T01:49:47Z",
+      "arxiv_url": "https://arxiv.org/abs/2611.36784v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "relevance_score": 8,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 27
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-11-30T20:03:55.846905+00:00"
     }
   ]
 }
