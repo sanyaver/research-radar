@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-07T20:38:54.244300+00:00",
-  "total": 1832,
-  "new_this_run": 17,
+  "last_updated": "2026-12-08T19:24:38.153483+00:00",
+  "total": 1865,
+  "new_this_run": 33,
   "papers": [
     {
       "id": "2610.07652v1",
@@ -213,6 +213,44 @@
       ],
       "has_code": false,
       "first_seen": "2026-10-28T13:54:48.020284+00:00"
+    },
+    {
+      "id": "2612.10470v1",
+      "title": "RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation",
+      "abstract": "Robots can learn manipulation in simulation, but articulated assets suitable for robotic interaction remain scarce. We present RoboCodeVerse, which generates simulation-ready articulated assets through 3D coding. A coding model writes each asset as a program, while a physics simulator verifies its operability and provides quantitative feedback for iterative refinement. Removing the simulator from the generation loop reduces the asset verification rate from 51.0% to 7.5%. Because each asset is a program with known parts and joints, it also provides supervision for robot learning. First, we train point-cloud manipulation policies using simulator-labeled grasps and part motions. As the asset li…",
+      "authors": [
+        "Ziyao Zeng",
+        "Xinlei Yu",
+        "Yipeng Gao",
+        "Zeqing Wang",
+        "Xiatao Sun",
+        "Hao Wang"
+      ],
+      "published": "2026-12-07T07:01:27Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.10470v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "relevance_score": 28,
+      "sections": [
+        {
+          "id": "3B_articulation",
+          "label": "3B · Articulation & Joints",
+          "color": "#EF4444",
+          "score": 110
+        },
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 63
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-08T19:24:38.153483+00:00"
     },
     {
       "id": "2607.24493v1",
@@ -735,6 +773,71 @@
       ],
       "has_code": false,
       "first_seen": "2026-10-06T14:02:45.141438+00:00"
+    },
+    {
+      "id": "2612.10836v1",
+      "title": "AffordArt: Generating Interaction-Ready Articulated 3D Assets for Robotic Manipulation",
+      "abstract": "Interaction-ready articulated 3D assets require accurate geometry, kinematic structures, and localized affordances for robotic manipulation. Existing articulated asset generation methods primarily focus on geometry and kinematics, with only a few providing part-level affordances that offer limited guidance for identifying local contact regions. To address this limitation, we propose AffordArt, an affordance-aware framework that takes a single image, its 2D part masks, and the total number of parts as input to jointly generate geometry, part segmentation, joint parameters, and voxel-level prehensile and non-prehensile affordances. AffordArt combines pretrained 3D geometric priors with a part-…",
+      "authors": [
+        "Yuhan Gao",
+        "Shuhan Jiang",
+        "Zhi Jing",
+        "Jicong Ao",
+        "Peng Liu",
+        "Chenjia Bai"
+      ],
+      "published": "2026-12-07T11:02:52Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.10836v1",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "relevance_score": 23,
+      "sections": [
+        {
+          "id": "3B_articulation",
+          "label": "3B · Articulation & Joints",
+          "color": "#EF4444",
+          "score": 120
+        },
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 9
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-08T19:24:38.153483+00:00"
+    },
+    {
+      "id": "2612.10413v1",
+      "title": "SuperArt: Articulated Object Decomposition with Consistent Superquadrics",
+      "abstract": "Superquadric decomposition provides compact and interpretable representations of 3D objects. Recent works have explored superquadrics for jointly modeling the geometry and motion of articulated objects through per-instance optimization. Meanwhile, current feed-forward methods process point clouds from each articulation state independently, making it difficult to obtain consistent decompositions and recover motion. To this end, we present SuperArt, a framework that jointly recovers a shared superquadric decomposition and articulated motion from multi-state point clouds. It alternates attention within and across states to predict shared geometry and groups superquadrics that move together. Eac…",
+      "authors": [
+        "Daeun Lee",
+        "Minkyun Seo",
+        "Tiago Novello",
+        "Elisabetta Fedele",
+        "Jaesik Park",
+        "Francis Engelmann"
+      ],
+      "published": "2026-12-07T06:17:18Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.10413v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 23,
+      "sections": [
+        {
+          "id": "3B_articulation",
+          "label": "3B · Articulation & Joints",
+          "color": "#EF4444",
+          "score": 130
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-08T19:24:38.153483+00:00"
     },
     {
       "id": "2607.18135v1",
@@ -1764,6 +1867,41 @@
       "first_seen": "2026-10-12T16:37:19.686827+00:00"
     },
     {
+      "id": "2612.11499v1",
+      "title": "HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation",
+      "abstract": "Image-to-3D scene generation must recover both object geometry and plausible spatial relations. A common diffusion-based pipeline, exemplified by SAM 3D, generates each object separately and assembles the results. This preserves local details, but the lack of strong scene-level constraints often causes floating objects, interpenetrations, missing contacts, or implausible relative scales. Inspired by human designers who plan a layout before placing assets, we introduce HoloCode, a code-centric multi-agent framework. Given a single image and 2D localization cues, a vision-language model (VLM)-based Arranger Agent predicts executable Blender Python layout code with object identities and 3D tran…",
+      "authors": [
+        "Hanlin Chen",
+        "Chung-Ching Lin",
+        "Yuyang Zhao",
+        "Dongyue Lu",
+        "Zhengyuan Yang",
+        "Xiaofei Wang"
+      ],
+      "published": "2026-12-07T17:05:07Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.11499v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 20,
+      "sections": [
+        {
+          "id": "3A_scene_layout",
+          "label": "3A · Scene Layout",
+          "color": "#3B82F6",
+          "score": 60
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 42
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-08T19:24:38.153483+00:00"
+    },
+    {
       "id": "2607.02156v1",
       "title": "Patient-Specific Articulated Digital Twins from a Single Full-Body CT Scan",
       "abstract": "Patient-specific anatomical models provide individualized context for surgical planning, image-guided intervention, and algorithm development. However, most CT-derived models are static: they preserve the body configuration captured at scan time, but cannot represent how the same anatomy would appear after patient repositioning. This limitation is especially important for radiographic imaging, where appearance depends jointly on imaging geometry and patient pose. We present a proof-of-concept for constructing a patient-specific articulated digital twin from a single full-body CT scan. The method fits a parametric human body model (SMPL) to obtain a patient-aligned kinematic scaffold, binds s…",
@@ -2704,6 +2842,35 @@
       ],
       "has_code": true,
       "first_seen": "2026-12-04T15:45:53.614845+00:00"
+    },
+    {
+      "id": "2612.10801v1",
+      "title": "Residual-based Composite Adaptive Backstepping Control for Articulated Soft Robots with Uncertain Elastic Model",
+      "abstract": "Articulated soft robots aim to combine strength, motion accuracy, and proficient interaction capabilities in unstructured environments by embedding elastic elements in their actuators, either with fixed stiffness, as in Series Elastic Actuators, or with adjustable stiffness, as in Variable Stiffness Actuators. Model-based control approaches are essential to handle the resulting complex dynamics and ensure accuracy and predictability, but their performance is strongly affected by uncertainties in the elastic torque model, which is often not linear in its parameters, and by the lack of direct joint torque measurements. To address these issues, we propose a composite adaptive backstepping contr…",
+      "authors": [
+        "Samuele Bordini",
+        "Riccardo Kristen Simi",
+        "Manuel Giuseppe Catalano",
+        "Alessandro De Luca",
+        "Antonio Bicchi",
+        "Giorgio Grioli"
+      ],
+      "published": "2026-12-07T10:37:59Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.10801v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 19,
+      "sections": [
+        {
+          "id": "3B_articulation",
+          "label": "3B · Articulation & Joints",
+          "color": "#EF4444",
+          "score": 100
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-08T19:24:38.153483+00:00"
     },
     {
       "id": "2607.03819v1",
@@ -3870,6 +4037,53 @@
       "first_seen": "2026-12-03T08:50:06.870969+00:00"
     },
     {
+      "id": "2612.11498v1",
+      "title": "Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World",
+      "abstract": "Humanoid robots need to coordinate locomotion, posture, and dexterous hand actions in human environments, yet collecting demonstrations by teleoperation is costly and hard to scale across embodiments. Simulation is a scalable alternative, but existing humanoid benchmarks assemble scenes from modeled assets rather than real deployment spaces, lack visual and geometric fidelity, focus on rigid and articulated objects, and rarely support cross-embodiment or cross-scene evaluation. To address these challenges, we propose Humanoid World, a comprehensive sim-to-real benchmark for whole-body loco-manipulation and dexterous manipulation. Specifically, we reconstruct 50 scenes from real-world homes, …",
+      "authors": [
+        "Kuangji Zuo",
+        "Jiaqi Bai",
+        "Zhuoyuan Yu",
+        "Wenqi Liang",
+        "Chuhao Zhou",
+        "Bofan Lyu"
+      ],
+      "published": "2026-12-07T17:05:02Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.11498v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 17,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 63
+        },
+        {
+          "id": "3B_articulation",
+          "label": "3B · Articulation & Joints",
+          "color": "#EF4444",
+          "score": 10
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 7
+        },
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 5
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-08T19:24:38.153483+00:00"
+    },
+    {
       "id": "2607.05252v1",
       "title": "FUSE: FK-Steered Multi-Modal Flow Matching for Efficient Simulation-Based Posterior Estimation",
       "abstract": "Simulation-Based Inference (SBI) is critical for scientific discovery, with generative models offering a promising path toward efficient inference. However, existing methods struggle with effective multimodal modeling. They often rely on brute-force fusion strategies that ignore the structural disparities between parameters and observations, thus limiting estimation fidelity. In this work, we introduce FUSE (Feynman-Kac steered mUlti-modal flow matching for efficient Simulation-based posterior Estimation). Unlike prior work, FUSE employs a dual-track architecture that preserves the distinct features of multimodal inputs while facilitating dynamic interaction. Additionally, we propose an FK-s…",
@@ -5003,6 +5217,64 @@
       "first_seen": "2026-12-07T20:38:54.244300+00:00"
     },
     {
+      "id": "2612.10899v1",
+      "title": "Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction",
+      "abstract": "Coding agents have demonstrated strong 3D generation capabilities, yet accurate single-view 3D scene reconstruction remains a challenge. Their reconstruction decisions primarily rely on 2D observations, leading to frequent spatial inconsistency, missing details, and physical implausibility. Specialized 3D modules can help bridge this 2D-3D gap. However, existing methods often confine coding agents to limited stages of predefined 3D pipelines, severely limiting agents' capability. To address these limitations, we propose Mathes, a multi-agent harness framework that enables coding agents to flexibly orchestrate 3D modules and improve their use through experience. Specifically, 3D subagents aut…",
+      "authors": [
+        "Cheng Wan",
+        "Yongsen Mao",
+        "Zhiyang Dou",
+        "Haiping Wang",
+        "Yiheng Zhang",
+        "Guanghui Ma"
+      ],
+      "published": "2026-12-07T11:59:22Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.10899v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 16,
+      "sections": [
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 77
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-08T19:24:38.153483+00:00"
+    },
+    {
+      "id": "2612.10240v1",
+      "title": "Sisyphus Never Stops: Task-Agnostic Object Reset Toward Unattended Real-Robot Manipulation",
+      "abstract": "Scaling real-world robot manipulation is limited by manual resets: between trials, a human must return every manipulated object to its place. We present Sisyphus, a task-agnostic object reset framework for physical robots. Our key observation is that reset takes only a few types of motion, dominated by pick-and-place (P&P), and that within a motion type an object's category identifies which object to move but not how to move it. A multimodal large language model (MLLM) therefore selects and grounds each object and describes it by visual attributes instead of its name, and Outis-VLA, a semantics-decoupled vision-language-action policy, executes these attribute instructions. P&P is learned onc…",
+      "authors": [
+        "Jiahui Zhao",
+        "Yueyao Si",
+        "Yeying Jin",
+        "Mengxuan Tian",
+        "Haoran Chen",
+        "Jingxiang Guo"
+      ],
+      "published": "2026-12-07T03:00:17Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.10240v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 16,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 72
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-08T19:24:38.153483+00:00"
+    },
+    {
       "id": "2606.30352v1",
       "title": "FastPano3D: Feed-Forward Indoor Panoramic 3D Reconstruction from a Single Image",
       "abstract": "Recent advances in 3D scene reconstruction have highlighted the intricate trade-offs among rendering quality, inference efficiency, and data dependency. To address the challenge of rapidly reconstructing detailed 3D indoor scenes from minimal input, we introduce FastPano3D, an end-to-end framework that directly generates renderable 3D Gaussian representations from a single panoramic image. Unlike perspective-based methods, panoramic images inherently suffer from equirectangular projection distortions and spatially non-uniform feature distributions, making direct feed-forward Gaussian generation particularly challenging. In contrast to existing Gaussian Splatting based methods that rely on mu…",
@@ -6080,6 +6352,36 @@
       ],
       "has_code": false,
       "first_seen": "2026-12-03T08:50:06.870969+00:00"
+    },
+    {
+      "id": "2612.11164v1",
+      "title": "TaskPart: Downstream-Oriented Part Decomposition of 3D Assets",
+      "abstract": "Generated 3D assets typically arrive as a single fused surface, yet the tasks that put them to use need parts, and each task needs its own: an articulated object needs its moving components, a character its body apart from clothing and props, and a printed figure pieces that print separately. Existing part methods, however, are built without the downstream task in mind: what counts as a part is fixed by a granularity parameter, by the training annotations or by user-supplied names, not by what the parts are for. We present TaskPart, a part decomposition system in which the downstream task decides the parts. Each task is specified by split rules that say which parts to separate and where each…",
+      "authors": [
+        "Jiahao Chang",
+        "Chongjie Ye",
+        "Chuanyu Pan",
+        "Bowen Zhao",
+        "Hieu T. Nguyen",
+        "Yuanming Hu"
+      ],
+      "published": "2026-12-07T14:17:38Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.11164v1",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ],
+      "relevance_score": 15,
+      "sections": [
+        {
+          "id": "3B_articulation",
+          "label": "3B · Articulation & Joints",
+          "color": "#EF4444",
+          "score": 70
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-08T19:24:38.153483+00:00"
     },
     {
       "id": "2606.31101v1",
@@ -9684,6 +9986,166 @@
       ],
       "has_code": false,
       "first_seen": "2026-12-07T20:38:54.244300+00:00"
+    },
+    {
+      "id": "2612.10655v1",
+      "title": "SparCity: Grounding 3D Generative Priors with Sparse Satellite Observations for Training-Free City-Scale Gaussian Splatting",
+      "abstract": "Reconstructing navigable 3D urban scenes from satellite imagery is pivotal for digital twins yet hindered by the extreme perspective extrapolation of near-nadir orbital views, which capture horizontal layouts but leave vertical facades heavily foreshortened or occluded. While per-scene optimization collapses without dense multi-view sequences for initialization, feed-forward 3D generative models lack metric physical grounding, causing elevation drift and distorted building footprints. To resolve this tension, we propose SparCity, a training-free framework that steers a frozen 3D generative prior with sparse satellite observations to reconstruct metric-accurate, city-scale 3D Gaussian Splatti…",
+      "authors": [
+        "Yixiao Wang",
+        "Xuejun Huang",
+        "Yi Wan",
+        "Yongjun Zhang"
+      ],
+      "published": "2026-12-07T09:10:27Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.10655v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 14,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 28
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-08T19:24:38.153483+00:00"
+    },
+    {
+      "id": "2612.10500v1",
+      "title": "DiscoFlow: Disentangled Component Flow Matching with Relational Flow Alignment for Bimanual Manipulation",
+      "abstract": "While recent generative policies have advanced rapidly to bimanual manipulation with multiple embodiment components, they typically treat the actions of the robot's separate moving parts as a single entity, predicting them jointly as a monolithic vector. Such joint prediction can entangle component-specific behavior modes into a shared representation. To this end, we present DiscoFlow, a flow matching framework that disentangles each component's flow and aligns these flows relationally. DiscoFlow assigns each articulated component its own source-target pair so that its action remains individually recoverable rather than folded into a shared representation. It then introduces relational flow …",
+      "authors": [
+        "Chanyoung Park",
+        "Andrew Jeong",
+        "Sebin Lee",
+        "Sung-eui Yoon"
+      ],
+      "published": "2026-12-07T07:27:15Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.10500v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 14,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        },
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 18
+        },
+        {
+          "id": "3B_articulation",
+          "label": "3B · Articulation & Joints",
+          "color": "#EF4444",
+          "score": 10
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-08T19:24:38.153483+00:00"
+    },
+    {
+      "id": "2612.10313v1",
+      "title": "PAGen: Policy-Aware Agentic 3D Scene Generation for Embodied Navigation",
+      "abstract": "Training embodied navigation policies requires diverse sim ulation environments, making agentic 3D scene genera tion a scalable source of training data. Existing methods primarily prioritize visual realism and physical plausibil ity, often overlooking scene navigability and training util ity, resulting in scenes-data whose difficulty may be poorly matched to the current policy model and costly to regener ate. We propose PAGen, a policy-in-the-loop agentic 3D scene generation framework that leverages policy execu tion feedback to assess generated scenes-data and provide guidance to edit data following the navigation policy ca pabilities. Specifically, we introduce Task-Difficulty-Aware Scene …",
+      "authors": [
+        "Jinpeng Xue",
+        "Yanqi Bao",
+        "Jing Huo",
+        "Zhengqing Chen",
+        "Kai Chen",
+        "Jieqi Shi"
+      ],
+      "published": "2026-12-07T04:27:57Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.10313v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 14,
+      "sections": [
+        {
+          "id": "3A_scene_layout",
+          "label": "3A · Scene Layout",
+          "color": "#3B82F6",
+          "score": 60
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-08T19:24:38.153483+00:00"
+    },
+    {
+      "id": "2612.10306v1",
+      "title": "Compositional Scene-Task Transfer for Multi-Task Multi-Scene Robot Learning",
+      "abstract": "General-purpose robots must perform diverse tasks across scenes, yet collecting demonstrations for every scene-task pair is costly and hard to scale. We investigate whether and how vision-language-action (VLA) models can transfer knowledge across scenes and tasks to handle undemonstrated combinations. We establish two compositional transfer paradigms in a multi-task, multi-scene (MTMS) setting: generalization to unseen combinations of familiar scenes and tasks, and adaptation to new scenes with demonstrations for only some tasks. Comparing parameter-sharing strategies for VLA fine-tuning motivates separating task-specific and scene-specific knowledge. We therefore propose CoSTA, Compositiona…",
+      "authors": [
+        "Zheda Mai",
+        "Ke Zhang",
+        "Yifan Li",
+        "Qianzhong Chen",
+        "Xiao Zeng",
+        "Muyuan Lin"
+      ],
+      "published": "2026-12-07T04:21:34Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.10306v1",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "relevance_score": 14,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 63
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-08T19:24:38.153483+00:00"
+    },
+    {
+      "id": "2612.10197v1",
+      "title": "NeuRobot: Self-Discovery-Driven Policy Evolution for Robot Manipulation with a Fully Autonomous Practice Loop",
+      "abstract": "Self-evolution for robot manipulation policies requires a robot to determine both what to practice and how to evaluate its attempts. Existing policy self-evolution methods typically learn from interactions constrained by predefined tasks and scene-dependent supervision, limiting their applicability to unfamiliar environments. In this paper, we present NeuRobot, a general paradigm that couples task self-discovery, execution, self-verification, and policy optimization in a propose-act-verify-improve cognitive loop. A shared vision-language model serves two complementary roles: a task proposer and an execution verifier. The proposer produces executable tasks from scene observations and a vague …",
+      "authors": [
+        "Huaiyuan Xu",
+        "Junliang Chen",
+        "Yixiong Jing",
+        "Hao Lu",
+        "Sixu Lin",
+        "Xuebin Sun"
+      ],
+      "published": "2026-12-07T02:11:21Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.10197v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 14,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 63
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-08T19:24:38.153483+00:00"
     },
     {
       "id": "2607.01367v1",
@@ -21303,6 +21765,62 @@
       ],
       "has_code": false,
       "first_seen": "2026-12-07T20:38:54.244300+00:00"
+    },
+    {
+      "id": "2612.10200v1",
+      "title": "Light Shouldn't Distort Geometry in Feed-Forward 3D Reconstruction",
+      "abstract": "Multi-view 3D reconstruction models should ideally recover the underlying scene geometry regardless of lighting. However, varying illumination across views severely distorts the 3D geometry predicted by feed-forward models, even when the scene and camera poses remain fixed. Where does this geometric invariance break down? To find out, we systematically analyze how varying illumination affects geometry accuracy across recent feed-forward 3D reconstruction models. Across these models, we find that specific global attention layers are highly sensitive to illumination changes, shifting attention away from corresponding regions across views. Surprisingly, restoring patch queries, keys, and values…",
+      "authors": [
+        "Chanyoung Kim",
+        "Donghyun Kim",
+        "Yilin Xu",
+        "Jooyoung Yoo",
+        "Shengze Wang",
+        "Joon-Seok Kim"
+      ],
+      "published": "2026-12-07T02:16:33Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.10200v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 12,
+      "sections": [
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 49
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-08T19:24:38.153483+00:00"
+    },
+    {
+      "id": "2612.10136v1",
+      "title": "DexFIT: Force Informed Transfer for Dexterous Manipulation using Kinematically Isomorphic Tactile Glove",
+      "abstract": "Acquiring high-quality demonstration data for dexterous robotic hand manipulation remains challenging because conventional methods either lose critical force information during collection or require complex, error-prone retargeting processes. In this paper, we propose DexFIT (Dexterous Force-Informed Transfer), a system designed to transfer human contact forces to a robotic hand in real-time through a kinematically isomorphic wearable glove equipped with integrated fingertip tactile sensors. The glove's 16-degree-of-freedom (DoF) joint structure is mechanically identical to the target robot hand, thereby eliminating the need for retargeting entirely. During data collection, a Force Generatio…",
+      "authors": [
+        "Jaesung Lee",
+        "Sungwoo Park",
+        "Donghyun Hwang"
+      ],
+      "published": "2026-12-07T00:16:48Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.10136v1",
+      "categories": [
+        "cs.RO",
+        "cs.HC"
+      ],
+      "relevance_score": 12,
+      "sections": [
+        {
+          "id": "3B_articulation",
+          "label": "3B · Articulation & Joints",
+          "color": "#EF4444",
+          "score": 50
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-08T19:24:38.153483+00:00"
     },
     {
       "id": "2606.31921v1",
@@ -38516,6 +39034,153 @@
       "first_seen": "2026-12-07T20:38:54.244300+00:00"
     },
     {
+      "id": "2612.11132v1",
+      "title": "Selected-Sequence Simulation",
+      "abstract": "We study the selected-sample simulation problem, in which two terminals observe a fixed number of independent and identically distributed (i.i.d.) common samples with known distribution $p$, while one terminal transmits the index of a sample to the other to simulate a new distribution $q$, only known to the transmitting terminal. This setting is motivated by stochastic compression with side information, including federated learning scenarios, in which a client 1) selects the index of a sample in a list of shared samples generated according to a server-side proposal distribution $p$; and 2) communicates only the selected index to the server. When distributions $p$ and $q$ have finite supports…",
+      "authors": [
+        "Onur Günlü",
+        "Matthieu Bloch"
+      ],
+      "published": "2026-12-07T13:56:58Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.11132v1",
+      "categories": [
+        "cs.IT",
+        "cs.LG",
+        "eess.SP",
+        "eess.SY"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-08T19:24:38.153483+00:00"
+    },
+    {
+      "id": "2612.11007v1",
+      "title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer",
+      "abstract": "Robot datasets continue to grow, yet a new embodiment can still lack training data for tasks already demonstrated on other robots. Differences in mechanics, action interfaces, and camera observations limit the transfer of these recordings, creating a gap between the availability of robot data and its usability across embodiments. We present ReEmbody, a framework for zero-shot cross-embodiment data transfer that converts source demonstrations into real-ready training data without collecting task-specific target demonstrations. To preserve task relations and interaction order across embodiments, ReEmbody binds predefined task-family relation contracts to reconstructed source objects and extrac…",
+      "authors": [
+        "Yichen Liu",
+        "Guodong Lv",
+        "Yintianrun Zhang",
+        "Quanwei Zhang",
+        "Shilong Li",
+        "Hongyu Zhang"
+      ],
+      "published": "2026-12-07T13:01:45Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.11007v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-08T19:24:38.153483+00:00"
+    },
+    {
+      "id": "2612.10864v1",
+      "title": "DMVA-GS: Depth-guided Generalizable 3D Gaussian Splatting with Multi-scale Voxel Attention Fusion",
+      "abstract": "Existing generalizable 3D Gaussian Splatting (3DGS) methods still face several critical challenges: 1) Inaccurate depth estimation often leads to geometric reconstruction errors. 2) The lack of explicit cross-view consistency introduces ambiguities during feature aggregation. 3) The number of Gaussians increases with the number of input views, resulting in overfitting and further limiting generalization performance. To address these limitations, we propose DMVA-GS, a novel multi-scale 3DGS feed-forward inference network. We first enhance the model's robustness in depth prediction by introducing external supervision and by designing a coarse-to-fine prediction network and an improved cost vol…",
+      "authors": [
+        "Shu Chen",
+        "Wanli He",
+        "Jianbiao Zhu"
+      ],
+      "published": "2026-12-07T11:26:21Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.10864v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 14
+        }
+      ],
+      "has_code": true,
+      "first_seen": "2026-12-08T19:24:38.153483+00:00"
+    },
+    {
+      "id": "2612.10824v1",
+      "title": "PMVSplat: Pyramidal Multi-View Stereo-Based Generalizable 3D Gaussian Splatting",
+      "abstract": "Generalizable 3D Gaussian splatting (3DGS) methods have demonstrated remarkable performance in novel view synthesis, achieving fast rendering speed and high image quality without requiring per-scene optimization. However, their performance degrades significantly when applied to scenes containing large textureless regions, due to ambiguities arising from similar color distributions. To address this limitation, we propose PMVSplat, a pyramidal multi-view stereo (MVS)-based generalizable 3D Gaussian splatting framework that synthesizes novel views in a coarse-to-fine manner. Specifically, multi-scale cost volumes are constructed to formulate multi-resolution 3DGS representations, which are used…",
+      "authors": [
+        "Shu Chen",
+        "Mengze Jia"
+      ],
+      "published": "2026-12-07T10:53:18Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.10824v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 14
+        }
+      ],
+      "has_code": true,
+      "first_seen": "2026-12-08T19:24:38.153483+00:00"
+    },
+    {
+      "id": "2612.10533v1",
+      "title": "ToaSt: Touch as a State for Agentic Robot Manipulation",
+      "abstract": "Frontier vision-language models (VLMs) such as GPT-6 Astra have recently emerged as capable robotic agents, but it remains unclear how best to provide them with tactile sensing, which is essential for contact-rich manipulation. While recent work shows that providing raw tactile images directly to the VLM improves performance, doing so increases the cost of every decision. More fundamentally, raw tactile images are poorly suited for code-generating robotic agents as programs cannot directly evaluate or branch on raw images. To address these limitations, we introduce ToaSt (Touch as a State), where a trained tactile interpreter maps each tactile image into a compact physical state that the VLM…",
+      "authors": [
+        "Jaewon Youm",
+        "Jimin Lee",
+        "Jinwoo Shin"
+      ],
+      "published": "2026-12-07T07:45:15Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.10533v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-08T19:24:38.153483+00:00"
+    },
+    {
       "id": "2606.31556v1",
       "title": "AugSplat: Radiance Field-Informed Gaussian Splatting for Sparse-View Settings",
       "abstract": "Generating high-quality novel views at real-time frame rates remains a central challenge in 3D vision, particularly in sparse-view scenarios. Neural radiance fields have demonstrated robust reconstruction from limited observations, but their reliance on volumetric rendering leads to high computational cost and slow inference. In contrast, Gaussian Splatting methods achieve real-time rendering through rasterization, but their optimization is highly sensitive to the quality of the initial geometry. This sensitivity becomes especially problematic in sparse-view settings, where limited observations often lead to incomplete or noisy point-cloud reconstructions. In this work, we present AugSplat, …",
@@ -42490,6 +43155,146 @@
       ],
       "has_code": false,
       "first_seen": "2026-12-07T20:38:54.244300+00:00"
+    },
+    {
+      "id": "2612.11546v1",
+      "title": "Surface-Structured Deformation Graphs for Dynamic 3D Gaussian Splatting in Colonoscopy",
+      "abstract": "Dynamic three-dimensional (3D) reconstruction from colonoscopy video can support mucosal coverage assessment, retrospective review, and navigation. This is difficult because the wall deforms and folds within a narrow lumen. Existing dynamic 3D Gaussian Splatting methods predict deformation per Gaussian and regularize it over Euclidean neighborhoods, which is costly and couples opposite walls. We present ColonGraph, a dynamic Gaussian Splatting method that shares tissue motion along the colon surface through a sparse deformation graph. It links Gaussians by surface orientation and shared node support and lifts these links to a geodesic control-node graph. A shared network predicts motion at t…",
+      "authors": [
+        "Van Bang Nguyen",
+        "Duc Manh Do",
+        "Xiem HoangVan",
+        "Thanh Nguyen Canh"
+      ],
+      "published": "2026-12-07T17:33:26Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.11546v1",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "relevance_score": 10,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 7
+        }
+      ],
+      "has_code": true,
+      "first_seen": "2026-12-08T19:24:38.153483+00:00"
+    },
+    {
+      "id": "2612.10951v1",
+      "title": "VoLoDSplat: Voxel-based Hierarchical Feed-forward Gaussian Splatting",
+      "abstract": "Feed-forward Gaussian Splatting has significantly enhanced reconstruction efficiency by predicting Gaussian primitives in a single pass.However, deploying these models in unbounded, urban-scale environments exposes a critical depth-resolution dilemma: uniform spatial voxelization either causes severe sampling aliasing in distant views or incurs prohibitive memory overhead and rendering bottlenecks due to an overwhelming number of redundant primitives. To break this bottleneck, we present VoLoDSplat, the first voxel-based feed-forward framework that natively generates a hierarchical Level-of-Detail (LoD) representation without per-scene optimization. Our core insight is an information-theoret…",
+      "authors": [
+        "Yuru Xiao",
+        "Qiaowei Miao",
+        "Kui Jiang",
+        "Xianming Liu",
+        "Sheng Yang"
+      ],
+      "published": "2026-12-07T12:26:16Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.10951v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "relevance_score": 10,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 7
+        }
+      ],
+      "has_code": true,
+      "first_seen": "2026-12-08T19:24:38.153483+00:00"
+    },
+    {
+      "id": "2612.10940v1",
+      "title": "OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination",
+      "abstract": "Achieving generalizable humanoid loco-manipulation across diverse workspaces remains constrained by the scarcity of high-quality robot interaction data and limited onboard observations. Existing methods, often relying on costly real-world data collection and predominantly egocentric observations, struggle to acquire data efficiently and fail to handle body-aware spatial reasoning. This paper proposes OneExo, a real-to-sim-to-real framework that enables scalable humanoid whole-body trajectory synthesis and body-anchored exocentric representation learning through a shared digital twin, using only a single real-world manipulation-only demonstration per task. By integrating 3D Gaussian Splatting…",
+      "authors": [
+        "Xuhang Chen",
+        "Yinghao Li",
+        "Zhizhao Liang",
+        "Yuanxiao Liu",
+        "Tianyu Li",
+        "Dan Niu"
+      ],
+      "published": "2026-12-07T12:22:43Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.10940v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "relevance_score": 10,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 27
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 7
+        },
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 5
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-08T19:24:38.153483+00:00"
+    },
+    {
+      "id": "2612.10359v1",
+      "title": "OVSQA: No-Reference Quality Assessment for Novel View Synthesis via Hierarchical Object-View-Scene Modeling",
+      "abstract": "As novel view synthesis (NVS) becomes increasingly important for immersive experiences and 3D content creation, reliable scene quality assessment methods are essential for evaluating synthesized content and guiding reconstruction optimization. However, widely used spatial aggregation and view averaging methods can obscure distortions confined to individual objects or a small subset of views, weakening their influence on overall quality judgments. To address this issue, we propose OVSQA, a no-reference scene quality assessment framework that organizes quality information through hierarchical object-view-scene modeling. At the object-to-view level, the model captures local quality cues through…",
+      "authors": [
+        "Jie Hao",
+        "Shuo Yang",
+        "Huiyu Duan",
+        "Long Tang",
+        "Guoquan Zheng",
+        "Jianbo Zhang"
+      ],
+      "published": "2026-12-07T05:12:50Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.10359v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 10,
+      "sections": [
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 35
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-08T19:24:38.153483+00:00"
     },
     {
       "id": "2606.32036v1",
@@ -50943,6 +51748,122 @@
       "first_seen": "2026-12-04T15:45:53.614845+00:00"
     },
     {
+      "id": "2612.11580v1",
+      "title": "Inference-Time Self-Aligned Drift for Few-Step Flow Matching",
+      "abstract": "Flow Matching (FM) provides an efficient formulation for continuous-time generative modeling through deterministic transport. However, coarse ordinary differential equation (ODE) inference can suppress variation in the generated distribution when sampling is reduced to only a few steps. Stochastic differential equation (SDE) sampling offers a source of random fluctuations, but simply adding isotropic noise to a coarse update cannot generally restore the lost covariance. To improve few-step generation, we propose Self-Aligned Drift (SADrift), an inference-time framework that combines a velocity-history drift correction with local stochastic refinement. Specifically, SADrift forms the drift fr…",
+      "authors": [
+        "Shigui Li",
+        "Jian Xu",
+        "Wei Chen",
+        "Junmei Yang",
+        "Fei Wang",
+        "Daiguo Zhou"
+      ],
+      "published": "2026-12-07T17:55:53Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.11580v1",
+      "categories": [
+        "cs.LG",
+        "cs.CV",
+        "stat.ML"
+      ],
+      "relevance_score": 9,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-08T19:24:38.153483+00:00"
+    },
+    {
+      "id": "2612.11564v1",
+      "title": "GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation",
+      "abstract": "Vision-Language-Action (VLA) models for goal-conditioned navigation rely heavily on robot demonstrations, which are costly to collect and provide limited coverage of dense clutter. In-the-wild egocentric videos offer a scalable source of diverse navigation data, but lack action annotations and goal-conditioned trajectory labels. We introduce GEAR-Nav (GEAR), which adapts a pretrained VLA for navigation using these videos without robot demonstrations or planner-generated target paths. Offline 3D reconstruction and metric goal localization define an analytic training energy for collision avoidance, clearance, goal reaching, progress, and motion smoothness. For each candidate path, the training…",
+      "authors": [
+        "Yohan Abeysinghe",
+        "Gershom Seneviratne",
+        "Jianyu An",
+        "Dinesh Manocha"
+      ],
+      "published": "2026-12-07T17:44:37Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.11564v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 9,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 27
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 7
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-08T19:24:38.153483+00:00"
+    },
+    {
+      "id": "2612.11238v1",
+      "title": "SignFML: Gloss-Free Sign Language Production via Multi-Scale Latent Flow Matching",
+      "abstract": "Sign Language Production (SLP) aims to generate realistic signing motion from spoken text. However, it remains notoriously challenging due to the high dimensionality of pose sequences and the inherently one-to-many nature of sign language. While recent diffusion-based methods improve visual fidelity, they incur prohibitive computational costs and often suffer from temporal inconsistencies when operating directly in high-dimensional pose spaces. To address these limitations, we propose SignFML, a novel gloss-free framework that models sign motion within a compact latent space via conditional flow matching. By decoupling representation learning from generation, SignFML ensures stable training …",
+      "authors": [
+        "Kieu T. T. Vo",
+        "Tho T. Quan"
+      ],
+      "published": "2026-12-07T14:57:43Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.11238v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 9,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        }
+      ],
+      "has_code": true,
+      "first_seen": "2026-12-08T19:24:38.153483+00:00"
+    },
+    {
+      "id": "2612.10304v1",
+      "title": "Straight Flows on Curved Spaces: Optimal Couplings and Spectral Chords for Riemannian Flow Matching",
+      "abstract": "Riemannian flow matching (RFM) regresses conditional velocities along geodesics, simulates its paths numerically on meshes, and fixes two inputs beyond the network: the coupling that pairs noise with data and the conditional path family. We optimize both, guided by one thesis: few-step generation on a manifold depends on how straight the transport trajectories are, not on how smooth the velocity field is. We prove that the RFM objective splits exactly into a reducible fit term and an irreducible conditional-variance floor set by the coupling. Building on the classical non-crossing property of optimal transport, we show that the floor is zero for every coupling that minimizes the expected squ…",
+      "authors": [
+        "Wenjie Cai",
+        "Zhe Zhao",
+        "Nianping Liu"
+      ],
+      "published": "2026-12-07T04:15:33Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.10304v1",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "relevance_score": 9,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-08T19:24:38.153483+00:00"
+    },
+    {
       "id": "2606.31680v1",
       "title": "ShellMaker: Language-Guided Exterior Completion under Structural Constraints",
       "abstract": "Despite advances in indoor scene generation, synthesizing coherent building exteriors consistent with generated interiors remains largely unexplored. Existing methods can generate floor plans and wall layouts but typically stop at a structural shell, lacking stylistically consistent facades and roofs. Completing these exteriors is challenging because the footprint, wall geometry, and opening semantics must remain fixed-constraints that unconstrained generative models often violate. We introduce ShellMaker, a language-guided exterior completion framework that operates under these structural constraints. Given a building scaffold and a text style prompt, ShellMaker generates a complete exterio…",
@@ -55502,6 +56423,126 @@
       ],
       "has_code": false,
       "first_seen": "2026-12-07T20:38:54.244300+00:00"
+    },
+    {
+      "id": "2612.11417v1",
+      "title": "PhysConSR: Learning Fast Differentiable Physically-Informed Continuous Medical Super-Resolution via 2D Gaussians",
+      "abstract": "Magnetic resonance imaging (MRI) is crucial for clinical diagnosis. However, scan time and hardware constraints often result in low-resolution or anisotropic acquisitions, limiting the detection of fine anatomical structures and subtle lesions. Existing super-resolution methods are designed for fixed magnification factors, thereby limiting their ability to support arbitrary-scale image reconstruction. Implicit neural representations partially relax this constraint but often require high inference costs and lack explicit physical priors. We propose PhysConSR, a physics-inspired medical image super-resolution framework that directly generates high-resolution MRI images at arbitrary scales with…",
+      "authors": [
+        "Zhifeng Wang",
+        "Long Peng",
+        "Xingyue Zhao",
+        "Chenyang Zhu",
+        "Kai Xu",
+        "Renjiao Yi"
+      ],
+      "published": "2026-12-07T16:28:47Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.11417v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "relevance_score": 8,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 25
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-08T19:24:38.153483+00:00"
+    },
+    {
+      "id": "2612.11033v1",
+      "title": "Spectral Flow Matching: Stabilizing Stochastic GFlowNets via Frequency-Domain Regularization",
+      "abstract": "Generative Flow Networks (GFNs) offer a powerful paradigm for diverse sampling, yet they often exhibit instability and poor convergence when applied to stochastic or sparse-reward environments. To mitigate the high variance inherent in these settings, we propose a fundamental re-framing of the GFlowNet training objective within the frequency domain. We present \\textbf{Spectral Time-Dependent GFlowNets (ST-GFNs)}, a framework that leverages Fourier analysis to enforce smoothness and stability in learned policies. Our theoretical analysis shows that, under a variance-proxy assumption, our proposed spectral loss is equivalent to regularized value iteration, acting as a principled low-pass filte…",
+      "authors": [
+        "Nadhir Hassen",
+        "Johan Verjans"
+      ],
+      "published": "2026-12-07T13:17:04Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.11033v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "relevance_score": 8,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 25
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-08T19:24:38.153483+00:00"
+    },
+    {
+      "id": "2612.10383v1",
+      "title": "RoadSplat: Feed-forward Road Surface Reconstruction with Meshgrid Gaussian",
+      "abstract": "Accurate 3D road reconstruction is crucial for autonomous driving. Recent 3D Gaussian Splatting (3DGS) methods achieve high-fidelity rendering but rely on time-consuming per-scene optimization. Feed-forward architectures bypass this bottleneck but predict unconstrained primitives, causing severe geometric fragmentation on texture-less asphalt. To resolve this, we propose RoadSplat, an optimization-free, feed-forward 3DGS framework. RoadSplat introduces a strong geometric prior by anchoring Gaussian primitives to a trajectory-guided reference meshgrid. Furthermore, a height-adaptive pillar sampling mechanism lifts multi-view features into a structured Bird's-Eye-View (BEV) representation. Thi…",
+      "authors": [
+        "Dahang Huang",
+        "Kangwei Liu",
+        "Bo Zheng",
+        "Jianbin Chen",
+        "Shaohua Qian",
+        "Wang Chengliang"
+      ],
+      "published": "2026-12-07T05:45:02Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.10383v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 8,
+      "sections": [
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 21
+        },
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 5
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-08T19:24:38.153483+00:00"
+    },
+    {
+      "id": "2612.10381v1",
+      "title": "VM-VLA: Viewpoint-Robust Monocular Vision-Language-Action Model via Multi-View Representation Learning",
+      "abstract": "Monocular Vision-Language-Action (VLA) policies offer a simple and deployable interface for robot manipulation, requiring only a single RGB image at inference time. However, they remain highly sensitive to camera viewpoint changes. Even when the scene and language instruction remain unchanged, shifts in camera pose can substantially degrade task performance. This sensitivity arises because fixed-view demonstrations can encourage policies to rely on view-specific appearance cues. We propose VM-VLA, a viewpoint-robust monocular VLA framework that leverages multi-view information during training while preserving the standard single-image inference interface. VM-VLA increases viewpoint diversity…",
+      "authors": [
+        "Hoonhee Cho",
+        "Jae-Young Kang",
+        "Youngho Kim",
+        "Taeyeop Lee",
+        "Minjun Kang",
+        "Kuk-Jin Yoon"
+      ],
+      "published": "2026-12-07T05:43:31Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.10381v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "relevance_score": 8,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 27
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-08T19:24:38.153483+00:00"
     }
   ]
 }
