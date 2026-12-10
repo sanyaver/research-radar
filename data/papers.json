@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-09T22:13:02.637524+00:00",
-  "total": 1889,
-  "new_this_run": 24,
+  "last_updated": "2026-12-10T23:53:54.941513+00:00",
+  "total": 1910,
+  "new_this_run": 21,
   "papers": [
     {
       "id": "2610.07652v1",
@@ -10239,6 +10239,96 @@
       ],
       "has_code": true,
       "first_seen": "2026-12-09T22:13:02.637524+00:00"
+    },
+    {
+      "id": "2612.14607v1",
+      "title": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
+      "abstract": "Training generalist embodied agents requires massive closed-loop interaction across manipulation, legged locomotion, indoor navigation, and 3D flight in one physical world. Yet existing simulators lock physics to heavy graphics pipelines, creating a visual concurrency wall: opening photorealistic cameras collapses single-GPU concurrency to ~1,000 worlds and stalls online training on headless compute clusters. We present SpatialRT, a standalone pure-CUDA rendering engine that completely decouples physics from visual rendering, paired with SpatialWorld, a city-scale interactive world connecting streets and airspace to enterable two-story interiors. SpatialRT compiles static geometry and global…",
+      "authors": [
+        "Xukun Qin",
+        "Pingrui Zhang",
+        "Haotian Wang",
+        "Xianqiang Gao",
+        "Zhongrui You",
+        "Junli Liu"
+      ],
+      "published": "2026-12-09T09:07:23Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.14607v1",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "relevance_score": 14,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 63
+        }
+      ],
+      "has_code": true,
+      "first_seen": "2026-12-10T23:53:54.941513+00:00"
+    },
+    {
+      "id": "2612.14445v1",
+      "title": "Artisan3D: Reconstructing 3D Indoor Scenes with Agents that Disambiguate Geometry, Materials, and Lighting",
+      "abstract": "Reconstructing a 3D scene from sparse views is ill-posed. Geometry, materials, and lighting jointly explain each pixel. Inverse rendering methods resolve this ambiguity with a prior fixed in the method. However, a fixed prior fails when two regions look alike in the images but need different interpretations. Agents built on vision-language models can make such case-by-case decisions. Yet recent agentic reconstruction systems either run them inside a stage-based workflow, which limits them to the problems the workflow was designed for, or let them direct the work with tools built only for geometry. Being agentic is not enough. Like inverse rendering with its priors, an agent depends on the kn…",
+      "authors": [
+        "Yu Fu",
+        "Mohana Kannan Ravikumar",
+        "Tanishq Singh Rathore",
+        "Sunghyun Cho",
+        "Ravi Ramamoorthi",
+        "Manmohan Chandraker"
+      ],
+      "published": "2026-12-09T06:47:30Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.14445v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 14,
+      "sections": [
+        {
+          "id": "3A_scene_layout",
+          "label": "3A · Scene Layout",
+          "color": "#3B82F6",
+          "score": 60
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-10T23:53:54.941513+00:00"
+    },
+    {
+      "id": "2612.14021v1",
+      "title": "RobotDLSS: Sim-to-Real Rendering from Reference Images",
+      "abstract": "Simulation is fundamental to scaling robot learning, yet images rendered in simulation differ significantly from real images. This visual sim-to-real gap limits the use of simulated data. No standardized sim-to-real rendering technique yet exists for robotics. Existing methods generalize poorly beyond specific scenarios, have weak geometric consistency, and lack flexibility across robotics applications. We present RobotDLSS, a one-step diffusion renderer inspired by DLSS for video games. Given simulated images and a few reference real images of target scenes and objects, RobotDLSS synthesizes photorealistic, pixel-aligned video frames grounded in the references. RobotDLSS outperforms existin…",
+      "authors": [
+        "Xinyu Zhang",
+        "Tobias Jülg",
+        "Naman Shah",
+        "Max Argus",
+        "Jason Lee",
+        "Winson Han"
+      ],
+      "published": "2026-12-08T21:56:12Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.14021v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "relevance_score": 14,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 63
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-10T23:53:54.941513+00:00"
     },
     {
       "id": "2607.01367v1",
@@ -22043,6 +22133,62 @@
       ],
       "has_code": false,
       "first_seen": "2026-12-09T22:13:02.637524+00:00"
+    },
+    {
+      "id": "2612.15485v1",
+      "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
+      "abstract": "Distractor-free 3D reconstruction aims to recover static scenes from casually captured images, where transient objects, or distractors, cause occlusions. Existing approaches filter out distractors, either as outliers during per-scene optimization, which requires dense captures, or as low-confidence regions in feed-forward 3D foundation models. Such filtering, however, only removes distractors without recovering the static content they occlude, leaving holes in the reconstruction. We present DiFF3R, a feed-forward framework that approaches distractor-free reconstruction as a completion task, performed directly in the representation space of a 3D foundation model. Our key insight is that this …",
+      "authors": [
+        "Yeji Choi",
+        "Paul Hyunbin Cho",
+        "Claire Kim",
+        "Jaewon Min",
+        "Jin Hyeon Kim",
+        "Jihye Park"
+      ],
+      "published": "2026-12-09T18:58:13Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.15485v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 12,
+      "sections": [
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 49
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-10T23:53:54.941513+00:00"
+    },
+    {
+      "id": "2612.14400v1",
+      "title": "Pictorial Bias in Two-View Feed-Forward 3D Reconstruction",
+      "abstract": "Feed-forward 3D reconstruction models estimate depth and cameras from multiple images. Their depth predictions may draw on both the appearance of individual images and geometric evidence across views. We measure these contributions by changing a scene's depth variation while keeping its reference image fixed. Across five models and three datasets, two-view predictions largely retain the depth suggested by the image, even when the underlying surface is flat. This weak response to geometry persists with known camera intrinsics and with a camera arrangement that removes focal-length ambiguity. On that arrangement, response slopes range from 0.02 to 0.11, compared with 1 for perfect recovery. An…",
+      "authors": [
+        "Yuhe Hu",
+        "Aizierjiang Aiersilan",
+        "Shao-Jun Xia",
+        "Qingpo Wuwu"
+      ],
+      "published": "2026-12-09T06:01:14Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.14400v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 12,
+      "sections": [
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 49
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-10T23:53:54.941513+00:00"
     },
     {
       "id": "2606.31921v1",
@@ -39639,6 +39785,310 @@
       "first_seen": "2026-12-09T22:13:02.637524+00:00"
     },
     {
+      "id": "2612.15479v1",
+      "title": "RobotArena$\\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring",
+      "abstract": "Evaluating robot policies at scale remains a fundamental bottleneck: real-world testing is costly and difficult to reproduce, while simulation benchmarks require substantial environment engineering and manually designed task evaluators. We introduce RobotArena$\\infty$ 360, a framework for scalable, simulation-native evaluation of robot policies. Given a single image of a real manipulation environment, RobotArena$\\infty$ 360 constructs a fully 3D interactive digital twin by combining generative Gaussian reconstruction with metric alignment and collision-aware geometry, supporting arbitrary camera viewpoints including wrist cameras and exposing privileged physical state for evaluation. RobotAr…",
+      "authors": [
+        "Pang-Chi Lo",
+        "Kashu Yamazaki",
+        "Yash Jangir",
+        "Brian Yang",
+        "Yidi Zhang",
+        "Katerina Fragkiadaki"
+      ],
+      "published": "2026-12-09T18:55:23Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.15479v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-10T23:53:54.941513+00:00"
+    },
+    {
+      "id": "2612.15426v1",
+      "title": "Conformal Uncertainty Calibration for 3D Gaussian Splatting",
+      "abstract": "3D reconstruction from images is a fundamentally ambiguous task. Ground-truth 3D representations are rarely available, and reconstructions are vulnerable to errors and uncertainties arising from multiple sources, including sparse views, occlusions, and optimization effects. Existing uncertainty methods provide a variety of scores, but are often designed around particular sources of error or downstream applications. We instead propose conformal prediction as a flexible and unifying approach for calibrating such scores in the predictive image space, where ground-truth views are available. Our approach accommodates a wide range of uncertainty scores and yields pixel-wise prediction sets for nov…",
+      "authors": [
+        "Melis Ocal",
+        "Alexander Timans",
+        "Putri A. van der Linden",
+        "Christian A. Naesseth",
+        "Eric Nalisnick",
+        "Sezer Karaoglu"
+      ],
+      "published": "2026-12-09T18:27:21Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.15426v1",
+      "categories": [
+        "cs.CV",
+        "cs.LG",
+        "stat.ML"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 14
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-10T23:53:54.941513+00:00"
+    },
+    {
+      "id": "2612.15208v1",
+      "title": "Genius-Holo: Unified Robot Learning with Semantic World Prediction",
+      "abstract": "World-action models (WAMs) enhance dynamics modeling in robotic policies by predicting physical world changes. However, their visual prediction representations struggle to balance physical fidelity with action relevance. Moreover, existing WAMs encode task semantics and given actions through separate conditioning pathways. Their understanding module remains isolated from prediction and control objectives, which decouples task semantics from action-induced state changes. We propose Genius-Holo, a Mixture-of-Transformers (MoT) model that jointly learns vision-language understanding, world prediction, and action generation. First, we introduce the Temporally Consistent Representation Autoencode…",
+      "authors": [
+        "Jianyu Wang",
+        "Qian Ye",
+        "Xinlin Wang",
+        "Siran Xianyu",
+        "Zhen Wang",
+        "Lu Chen"
+      ],
+      "published": "2026-12-09T15:59:55Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.15208v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-10T23:53:54.941513+00:00"
+    },
+    {
+      "id": "2612.15179v1",
+      "title": "AgentReconArena: Benchmarking VLM Agents on 3D Reconstruction",
+      "abstract": "Vision-language model (VLM) agents have recently been applied to 3D reconstruction. Instead of a point cloud or a radiance field, they produce structured scenes of separate, editable objects, enabling applications in content creation, digital twins, simulation, and robotics. Existing evaluations use synthetic environments or isolated objects and assess only one or two aspects, typically the rendered appearance or the geometry error, whereas a usable reconstruction must also be correct in other aspects, such as objects and their arrangement. We introduce AgentReconArena, a comprehensive benchmark for agentic structured 3D reconstruction on real ScanNet++ captures. It scores five complementary…",
+      "authors": [
+        "Haoxuan Li",
+        "Ziya Erkoç",
+        "Sebastian Schwarz",
+        "Lei Li",
+        "Angela Dai",
+        "Matthias Nießner"
+      ],
+      "published": "2026-12-09T15:45:46Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.15179v1",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 42
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-10T23:53:54.941513+00:00"
+    },
+    {
+      "id": "2612.15093v1",
+      "title": "RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding",
+      "abstract": "General-purpose vision-language models (VLMs) enable robots to follow novel instructions without task-specific policy training, yet existing VLM-based agentic robots frameworks or robot use agents are too slow for dynamic environments, because they pause to generate code or invoke tools. Motivated by the hypothesis that the frozen VLM's internal attention already encodes rich spatial and action information, we present Latent2Target, a control interface that reads continuous action targets directly from VLM latents. The lightweight probe extracts these targets from attention maps after the prefill, requiring neither token decoding nor external perception models. The trained probe with Latent2…",
+      "authors": [
+        "Bingxuan Li",
+        "Yizhuo Wu",
+        "Siqi Song",
+        "Rui Yang",
+        "Tong Zhang",
+        "Huan Zhang"
+      ],
+      "published": "2026-12-09T14:50:48Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.15093v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-10T23:53:54.941513+00:00"
+    },
+    {
+      "id": "2612.14937v1",
+      "title": "SoRoLily: Coupling Strain-based Models with Unsteady Flow for Soft Robot Simulation",
+      "abstract": "Predicting underwater soft robot behavior requires capturing how actuation, structural compliance, and unsteady flow jointly determine deformation and hydrodynamic loading. We present SoRoLily, a two-way fluid--structure interaction framework coupling strain-based structural dynamics with WaterLily for soft robot simulation in 2D and 3D. Structural deformation is described by a finite strain basis, whose size can be selected independently of the surface sampling used for fluid coupling. A virtual boundary formulation transfers motion and interaction forces between the moving surface and the fixed Eulerian grid, with distributed loads mapped consistently into the structural coordinates. The f…",
+      "authors": [
+        "Mohammed Tarnini",
+        "Mrunal Kanti Mishra",
+        "Tobias Cook",
+        "Francesco Giorgio-Serchi",
+        "Imran Afgan",
+        "Federico Renda"
+      ],
+      "published": "2026-12-09T13:08:55Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.14937v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-10T23:53:54.941513+00:00"
+    },
+    {
+      "id": "2612.14653v1",
+      "title": "CrowdSPH: A Learnable Weakly Compressible SPH Model for Dense Crowd Simulation",
+      "abstract": "Crowd simulation is crucial for evacuation planning and public safety management. Existing learned methods built on the social force model assume that crowd motion is generated by individual-level responses to neighbors. However, as density rises, pedestrian motion becomes increasingly governed by collective mechanics, which breaks this assumption, especially in dense evacuation scenarios. Yet existing crowd models based on smoothed particle hydrodynamics (SPH) keep density estimation and the equation of state hand-crafted. We propose CrowdSPH, a learned crowd simulation model built on weakly compressible SPH, leveraging its stability at high densities. CrowdSPH is the first learnable weakly…",
+      "authors": [
+        "Tengfeng Lin",
+        "Chuanbo Hua",
+        "Lurong Xu",
+        "Seunghee Park",
+        "Majid Sarvi",
+        "Inhi Kim"
+      ],
+      "published": "2026-12-09T09:41:32Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.14653v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-10T23:53:54.941513+00:00"
+    },
+    {
+      "id": "2612.14423v1",
+      "title": "NablaEngine: Efficient Differentiable Simulation with Exact Gradients of Convex Soft-Contact Dynamics for Robotics",
+      "abstract": "Differentiable simulation promises to make robot learning, planning and system identification more efficient by optimizing directly through dynamics. In practice, contact gradients can be expensive to compute, computed for a different contact model than the one used for simulation, uninformative before contact, and difficult to use through stiff dynamics or contact transitions. These challenges have motivated smoothed models and sampling-based methods. We introduce NablaEngine, a GPU physics engine for MuJoCo's convex soft-contact dynamics. We combine implicit differentiation of the converged contact solve with bitwise replay of collision geometry, a one-warp-per-world forward pass, and a si…",
+      "authors": [
+        "Weyl Lu",
+        "Shaoxiong Yao",
+        "Gao Zhu",
+        "Weijie Lai",
+        "Yubei Chen"
+      ],
+      "published": "2026-12-09T06:26:09Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.14423v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-10T23:53:54.941513+00:00"
+    },
+    {
+      "id": "2612.14383v1",
+      "title": "Forecast-Guided Interaction Forces for Crowd Simulation",
+      "abstract": "Accurate crowd simulation is crucial for public safety management and emergency evacuation planning. Physics-based models such as the Social Force Model characterize pedestrian interactions through interpretable, hand-crafted rules. Recent physics-guided deep learning frameworks learn interaction dynamics from data and support long-term autoregressive simulation. Despite advances in social, environmental, and macroscopic dynamics modeling, these recent physics-guided frameworks map current and historical crowd states directly to the interaction force, leaving anticipated neighbor motion implicit in their learned representations. Pedestrian decision-making, however, is inherently anticipatory…",
+      "authors": [
+        "Tengfeng Lin",
+        "Donghyun Kwon",
+        "Chuanbo Hua",
+        "Yegi Yoo",
+        "Majid Sarvi",
+        "Inhi Kim"
+      ],
+      "published": "2026-12-09T05:42:57Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.14383v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-10T23:53:54.941513+00:00"
+    },
+    {
+      "id": "2612.13879v1",
+      "title": "DeFormer: Deformation Transformers with Contact-Aware Local Corrections for Full-Vehicle Crash Simulation",
+      "abstract": "Crashworthiness analysis relies on repeated finite-element impact simulations to evaluate how vehicle designs protect occupants, making fast AI surrogates valuable for design exploration. We study time-conditional prediction, which maps an undeformed mesh, its nodal features, and a query time directly to a deformed shape. Although GeoTransolver achieves state-of-the-art accuracy on industrial crash benchmarks, its time-conditional predictions exhibit local surface noise, temporally inconsistent motion, and shells passing through one another. DeFormer addresses these gaps with a predictor that wraps GeoTransolver's unchanged global stage in neighborhood attention, followed by an optional corr…",
+      "authors": [
+        "Mohammad Amin Nabian",
+        "Albert Matveev",
+        "Mohammadmehdi Ataei",
+        "Rishikesh Ranade",
+        "Abouzar Ghasemi",
+        "Ira Shokar"
+      ],
+      "published": "2026-12-08T19:11:09Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.13879v1",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CE",
+        "physics.comp-ph"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-10T23:53:54.941513+00:00"
+    },
+    {
       "id": "2606.31556v1",
       "title": "AugSplat: Radiance Field-Informed Gaussian Splatting for Sparse-View Settings",
       "abstract": "Generating high-quality novel views at real-time frame rates remains a central challenge in 3D vision, particularly in sparse-view scenarios. Neural radiance fields have demonstrated robust reconstruction from limited observations, but their reliance on volumetric rendering leads to high computational cost and slow inference. In contrast, Gaussian Splatting methods achieve real-time rendering through rasterization, but their optimization is highly sensitive to the quality of the initial geometry. This sensitivity becomes especially problematic in sparse-view settings, where limited observations often lead to incomplete or noisy point-cloud reconstructions. In this work, we present AugSplat, …",
@@ -43780,6 +44230,124 @@
       ],
       "has_code": false,
       "first_seen": "2026-12-09T22:13:02.637524+00:00"
+    },
+    {
+      "id": "2612.14840v1",
+      "title": "DUO: Detailing Unknown Objects via Active Mapping on Online Semantic Gaussian Splatting",
+      "abstract": "Active mapping decides how a camera should move to reconstruct an unknown environment with a limited number of views. Existing methods value all the surfaces of the environment in the same way and end the flight regardless of how well the details of the scene and its objects have been observed. A flight can thus end with the environment covered and its objects still coarse or under-reconstructed. We propose DUO, an object-centric active mapping framework that maps the objects in detail without sacrificing the quality of the environment. DUO plans on a semantic 3D Gaussian Splatting map optimized online from the RGB-D frames. The object classes stored in this map guide the choice of the next …",
+      "authors": [
+        "Valerio Spagnoli",
+        "Lorenzo De Rebotti",
+        "Emanuele Giacomini",
+        "Giorgio Grisetti",
+        "Luca Di Giammarino"
+      ],
+      "published": "2026-12-09T11:55:16Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.14840v1",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "relevance_score": 10,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 7
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-10T23:53:54.941513+00:00"
+    },
+    {
+      "id": "2612.14535v1",
+      "title": "Beyond Vertex Interpolation: Mesh-Coupled Residual Appearance for Novel View Synthesis",
+      "abstract": "Radiance fields based on triangle primitives offer a promising path toward integrating novel view synthesis (NVS) with standard mesh-based graphics pipelines. MeshSplatting advances this direction by optimizing opaque, connected meshes for NVS. However, it loses fine-grained appearance details due to the linear interpolation of per-vertex attributes within each triangle. To overcome this limitation, we present Beyond Vertex Interpolation (BVI), a residual neural appearance field that recovers high-frequency details within each face. To attach residual appearance to visible mesh support, BVI selects the triangle with the largest alpha-compositing contribution and lifts its rasterized barycent…",
+      "authors": [
+        "Jiaxiang Pan",
+        "Ting Wu",
+        "Jianan Fu",
+        "Xin Ai",
+        "Rui Yang",
+        "Xiaomao Li"
+      ],
+      "published": "2026-12-09T08:09:43Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.14535v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 10,
+      "sections": [
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 35
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-10T23:53:54.941513+00:00"
+    },
+    {
+      "id": "2612.14255v1",
+      "title": "LCQRemesh: Loop-Constrained Quad Remeshing for Animation",
+      "abstract": "While recent 3D generative models can synthesize detailed shapes in seconds, their outputs are often dense, unstructured triangle meshes that cannot be directly animated. Converting them into animation-ready quad meshes still requires significant manual effort, particularly to form edge loops: closed rings of edges around deforming regions such as the eyes, mouth, and joints that prevent tearing and distortion during motion. Classical remeshing methods optimize low-level geometric properties and miss these semantic loops, while recent VLM approaches capture them in image space but struggle to preserve them in the final 3D mesh. We present LCQRemesh, a method that combines classical remeshing…",
+      "authors": [
+        "Egor Fokin",
+        "Arya Faghihy",
+        "Hou In Ivan Tam",
+        "Manolis Savva"
+      ],
+      "published": "2026-12-09T03:42:31Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.14255v1",
+      "categories": [
+        "cs.GR"
+      ],
+      "relevance_score": 10,
+      "sections": [
+        {
+          "id": "4A_topology",
+          "label": "4A · Clean Topology",
+          "color": "#F97316",
+          "score": 35
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-10T23:53:54.941513+00:00"
+    },
+    {
+      "id": "2612.13905v1",
+      "title": "PartKey: Unlocking Part-Level 3D Generation in Structured-Latent Models via Attention Probing",
+      "abstract": "Structured-latent 3D generators synthesize detailed objects from a single image, yet produce a single monolithic mesh without part structure. Existing part-level methods rely on 3D part annotations, which are scarce, costly to scale, and lock models into fixed conventions for segmentation and connectivity. Rather than training on 3D part datasets, we ask: do pretrained object-level generators already understand parts? We find that they do: without part supervision, cross-attention naturally separates both visible and occluded regions of each part, routing visible cells to their image region and occluded cells to their part's contour. Building on this insight, we introduce PartKey, unlocking …",
+      "authors": [
+        "Hubert Kompanowski",
+        "Binh-Son Hua",
+        "Raghudeep Gadde",
+        "Varun Jampani"
+      ],
+      "published": "2026-12-08T19:34:40Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.13905v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 10,
+      "sections": [
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 35
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-10T23:53:54.941513+00:00"
     },
     {
       "id": "2606.32036v1",
@@ -52505,6 +53073,36 @@
       "first_seen": "2026-12-09T22:13:02.637524+00:00"
     },
     {
+      "id": "2612.14441v1",
+      "title": "Decoupling Preconditioning from Prioritization: Covariance-Aligned Flow Matching for Representation Autoencoders",
+      "abstract": "Representation autoencoders (RAEs) expose diffusion models to semantically rich but strongly anisotropic latents. We show that the linear shaping transforms applied to such latents act twice: they set the coordinate preconditioning the network trains under, and they set the metric that prioritizes its prediction errors. Every constant positive-definite metric preserves the population-optimal velocity field; finite models learn its metric-weighted projection, at rates set by learnability times metric weight. This yields a feature-priority criterion: weight the directions that are learnable, still wrong, and valuable after decoding. A coordinate-metric factorial on a DINOv2 RAE pipeline confir…",
+      "authors": [
+        "Yifei Zhu",
+        "Mingyi Shi",
+        "Yangyang Cai",
+        "Miao Cheng",
+        "Taku Komura",
+        "Yoshifumi Kitamura"
+      ],
+      "published": "2026-12-09T06:42:11Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.14441v1",
+      "categories": [
+        "cs.LG",
+        "cs.CV"
+      ],
+      "relevance_score": 9,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-10T23:53:54.941513+00:00"
+    },
+    {
       "id": "2606.31680v1",
       "title": "ShellMaker: Language-Guided Exterior Completion under Structural Constraints",
       "abstract": "Despite advances in indoor scene generation, synthesizing coherent building exteriors consistent with generated interiors remains largely unexplored. Existing methods can generate floor plans and wall layouts but typically stop at a structural shell, lacking stylistically consistent facades and roofs. Completing these exteriors is challenging because the footprint, wall geometry, and opening semantics must remain fixed-constraints that unconstrained generative models often violate. We introduce ShellMaker, a language-guided exterior completion framework that operates under these structural constraints. Given a building scaffold and a text style prompt, ShellMaker generates a complete exterio…",
@@ -57269,6 +57867,35 @@
       ],
       "has_code": false,
       "first_seen": "2026-12-09T22:13:02.637524+00:00"
+    },
+    {
+      "id": "2612.14599v1",
+      "title": "GeoAct: Explicit Geometric Action Decoding for Vision-Language-Action Models",
+      "abstract": "Vision-language-action (VLA) models provide an important foundation for generalist robot manipulation. Existing methods typically predict control commands conditioned on visual and language features. Although visual features retain information about changes in target position, the action expert must implicitly learn to translate this information into robot motion. Generated actions can therefore depend on demonstration layouts and struggle to adjust to target position changes during execution. We propose GeoAct, an Explicit Geometric Action Decoding framework that changes the action expert's output representation and decoding to generate motion relative to the interaction target. It consists…",
+      "authors": [
+        "Jiahui Zhang",
+        "Dingran Dong",
+        "Yanfang Li",
+        "Jianhui Zhang",
+        "Liqi Yan",
+        "Bin Lin"
+      ],
+      "published": "2026-12-09T08:57:29Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.14599v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 8,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 27
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-10T23:53:54.941513+00:00"
     }
   ]
 }
