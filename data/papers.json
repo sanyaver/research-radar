@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-16T02:51:51.347219+00:00",
-  "total": 1998,
-  "new_this_run": 37,
+  "last_updated": "2026-12-16T17:51:09.571263+00:00",
+  "total": 2017,
+  "new_this_run": 19,
   "papers": [
     {
       "id": "2610.07652v1",
@@ -631,6 +631,35 @@
       ],
       "has_code": false,
       "first_seen": "2026-12-09T22:13:02.637524+00:00"
+    },
+    {
+      "id": "2612.23756v1",
+      "title": "SurgForge: A Multi-Physics Simulation and Synthetic Data Platform for Surgical Robot Learning",
+      "abstract": "Autonomous surgical robotics has made signifi- cant progress in both ex vivo and in vivo settings. However, real-world surgical interaction data, particularly synchronized robot states, actions, and visual observations, remain scarce. Simulation is therefore essential for scalable data generation, policy development, and systematic evaluation. Yet, existing platforms are often tied to specific physics solvers or ren- derings, limiting their extensibility across robotic systems and learning workflows. To address these challenges, we present SurgForge, a GPU-accelerated simulation platform for surgical robot learning that integrates simulation and synthetic-data generation within an extensible…",
+      "authors": [
+        "Yunxi Tang",
+        "Shutao Zhang",
+        "Zixing Jiang",
+        "Yiguo Fan",
+        "Patrick Chau",
+        "Lin Zhang"
+      ],
+      "published": "2026-12-15T05:22:03Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.23756v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 25,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 144
+        }
+      ],
+      "has_code": true,
+      "first_seen": "2026-12-16T17:51:09.571263+00:00"
     },
     {
       "id": "2607.03990v1",
@@ -3027,6 +3056,31 @@
       ],
       "has_code": false,
       "first_seen": "2026-12-08T19:24:38.153483+00:00"
+    },
+    {
+      "id": "2612.23728v1",
+      "title": "Physics Dogma: Fast and High-Fidelity Multiphysics Simulation for Robotic Applications",
+      "abstract": "We developed a multiphysics simulation framework for robotic applications spanning design, evaluation, planning, and learning. Simulation enables these activities when physical experiments or representative data are unavailable, but these applications require accurate predictions of interaction dynamics. Computational approximations can distort material responses and interaction forces, while detailed physical models remain costly. We present Physics Dogma, a physics engine that couples deformable robots with different objects and environments. The framework supports deformable solids, shells, liquids, granular media, and environmental loads. Reduced-order models, parallel computation on gra…",
+      "authors": [
+        "Jinu Jeong",
+        "Mingyo Seo"
+      ],
+      "published": "2026-12-15T04:51:52Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.23728v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 19,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 99
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-16T17:51:09.571263+00:00"
     },
     {
       "id": "2607.03819v1",
@@ -10847,6 +10901,65 @@
       ],
       "has_code": false,
       "first_seen": "2026-12-16T02:51:51.347219+00:00"
+    },
+    {
+      "id": "2612.24579v1",
+      "title": "PHASE: History-Aware Perception for Memory-Dependent Robot Manipulation",
+      "abstract": "In memory-dependent manipulation, the same view can arise at different stages of a task and call for different actions, which vision-language-action (VLA) policies acting on the present observation cannot tell apart. Inspired by one-shot perceptual learning in humans, where a single glimpse of a clear image reshapes how visual cortex represents an ambiguous one, we present PHASE (Perception with History-Aware State Encoding), which treats memory as a context of perception rather than as extra content for a planner or action model. A frozen auxiliary encoder writes the past once into a compact cache, and the current frame reads this history to modulate the policy's own visual tokens, leaving …",
+      "authors": [
+        "Zhiwei Yang",
+        "Qingda Hu",
+        "Wanruo Zhang",
+        "Bingqian Wu",
+        "Shanshuai Yuan",
+        "Hanwen Huang"
+      ],
+      "published": "2026-12-15T14:41:05Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.24579v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 14,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 63
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-16T17:51:09.571263+00:00"
+    },
+    {
+      "id": "2612.23888v1",
+      "title": "INVAR: Randomization-Invariant Visual Representations for Zero-Shot Sim-to-Real",
+      "abstract": "Humans know to act consistently across real and simulated environments because they can abstract away visual appearance to what matters for the task. Can robots achieve similar visual invariance? We present INVAR, a visual representation for zero-shot sim-to-real transfer. While classic sim-to-real methods rely on task-specific domain randomization (DR) to train visual encoders and action policies, INVAR distills diverse simulation randomizations into an invariant visual encoder that is self-supervised and scalable. It leverages self-distillation over an unlabeled corpus of simulated play data and robot rollouts without requiring real-world images during representation learning. A policy tra…",
+      "authors": [
+        "Sunshine Jiang",
+        "Shuo Cheng",
+        "Francois Robert Hogan",
+        "Matthew Chang",
+        "Tingfan Wu",
+        "Jitendra Malik"
+      ],
+      "published": "2026-12-15T07:07:42Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.23888v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "relevance_score": 14,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 63
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-16T17:51:09.571263+00:00"
     },
     {
       "id": "2607.01367v1",
@@ -23293,6 +23406,33 @@
       ],
       "has_code": false,
       "first_seen": "2026-12-16T02:51:51.347219+00:00"
+    },
+    {
+      "id": "2612.24299v1",
+      "title": "CountRnG: Make Every Training Sample Count in Unified 3D Reconstruction",
+      "abstract": "Unified feed-forward 3D models recover complete 3D objects from sparse images by jointly predicting geometry and appearance, yet training them is expensive and 3D data are limited. To use data and compute efficiently, we present CountRnG to make every training sample count in two ways. First, rather than learning appearance from scratch with a dense head, we predict novel views in a pretrained image latent space to incorporate 2D priors. This design lets the network focus on cross-view mapping so each sample contributes more. Second, existing 3D scaling work counts only total training samples at a fixed batch size, whereas we find that not all processed samples contribute equally during trai…",
+      "authors": [
+        "Zhelun Shen",
+        "Junpeng Jing",
+        "Shangchen Zhou",
+        "Jiankang Deng"
+      ],
+      "published": "2026-12-15T11:47:12Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.24299v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 12,
+      "sections": [
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 49
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-16T17:51:09.571263+00:00"
     },
     {
       "id": "2606.31921v1",
@@ -41928,6 +42068,174 @@
       "first_seen": "2026-12-16T02:51:51.347219+00:00"
     },
     {
+      "id": "2612.24933v1",
+      "title": "HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling",
+      "abstract": "Building generalist robots requires learning from diverse world experience beyond robot demonstrations. We introduce HWM-0 (Horizon World Model), a unified world model that integrates embodied understanding, world prediction, and action prediction. By jointly modeling task semantics, visual dynamics, and shared task-space actions, HWM-0 learns from over 100,000 hours of human, robot, and simulated experience. A single checkpoint achieves competitive performance across five robot benchmarks without benchmark-specific post-training. Scaling egocentric experience improves action prediction and closed-loop robot execution. HWM-0 achieves leading performance across multiple robot benchmarks and d…",
+      "authors": [
+        "Xinjiang Wang",
+        "Xia Chen",
+        "Zhihao Sun",
+        "Taojun Ding",
+        "Wenhao Hu",
+        "Tingyang Xiao"
+      ],
+      "published": "2026-12-15T17:26:43Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.24933v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-16T17:51:09.571263+00:00"
+    },
+    {
+      "id": "2612.24881v1",
+      "title": "Characterization and Fast Simulation of Geometric Distortions in Low-Field MRI for Machine Learning Applications",
+      "abstract": "Low-field (LF) MRI could expand neuroimaging access through reduced costs and infrastructure requirements, including portable bedside systems. Learning-based analysis can help overcome limited resolution and signal-to-noise ratio, but supervised training often requires aligned high-field references. Geometric distortions compromise this alignment and confound morphometry. Machine learning has the potential to disentangle these effects but requires representative training data (distortion fields) beyond generic deformation augmentation. Here we introduce a fast, data-driven distortion simulator informed by phantom measurements across LF systems and sites. Empirical radial profiles of distorti…",
+      "authors": [
+        "Tonmoy Hossain",
+        "Alexandra Grace Roberts",
+        "Mark Olchanyi",
+        "Jack Kimberly",
+        "Jose Miguel Algarín-Guisado",
+        "Joseba Alonso"
+      ],
+      "published": "2026-12-15T16:58:10Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.24881v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-16T17:51:09.571263+00:00"
+    },
+    {
+      "id": "2612.24867v1",
+      "title": "MELT: Unifying Light, Mechanics, and Heat for Realistic Visual Simulation from and over Images",
+      "abstract": "We present a unified framework for reconstructing and simulating thermo-mechanical-radiative phenomena from real-world images and videos, such as ice cream melting under sunlight. Prior works either rely on synthetic assets or fail to capture coupled heat transfer and phase-change dynamics. Our method addresses these challenges through two key innovations: (1) integrating thermo-mechanical-radiative interactions into the Material Point Method (MPM) for joint physical-visual simulation, and (2) reconstructing and inverting thermal and mechanical attributes (e.g., temperature, viscosity) directly from visual observations. This framework enables realistic, controllable, and physically grounded …",
+      "authors": [
+        "Qianfan Shen",
+        "Chih-Hao Lin",
+        "Shenlong Wang"
+      ],
+      "published": "2026-12-15T16:51:06Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.24867v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-16T17:51:09.571263+00:00"
+    },
+    {
+      "id": "2612.24560v1",
+      "title": "On-the-Fly S3D: Online Open-Vocabulary Semantic 3D Reconstruction from UAV Imagery",
+      "abstract": "Online semantic 3D reconstruction from UAV imagery is vital for time-critical applications, yet existing methods struggle to balance geometric precision, 3D semantic accuracy, and computational efficiency for large-scale UAV images. In this paper, we present On-the-Fly S3D, an online, near real-time framework for open-vocabulary semantic 3D reconstruction from UAV RGB images. Our approach first employs online SfM constraints to align monocular depth predictions into a global unified scale, enabling incremental TSDF fusion for online dense reconstruction. Concurrently, each newly incoming image's 2D semantic score maps derived from an open-vocabulary segmentation model are projected onto the …",
+      "authors": [
+        "Chunyu Dou",
+        "Yifei Yu",
+        "Tengfei Wang",
+        "Zongqian Zhan",
+        "Xin Wang"
+      ],
+      "published": "2026-12-15T14:31:32Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.24560v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 42
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-16T17:51:09.571263+00:00"
+    },
+    {
+      "id": "2612.23922v1",
+      "title": "From LLM Simulations to Targeting Decisions:Cross-Group Calibration",
+      "abstract": "With few experimental observations per customer group, firms may overlook profitable targeting opportunities. We develop Cross-Group Calibration (CGC), which pools differences between observed outcomes and large language model (LLM) predictions to correct group-specific treatment effect estimates. Under linear calibration, we show that CGC outperforms within-group calibration in total targeting reward with probability approaching one as the number of groups grows. This result holds at a fixed sample size per group when groups with the same observed characteristics need sufficiently similar corrections and each group has enough paired LLM predictions. We also derive a lower bound on the expec…",
+      "authors": [
+        "Zhenkang Peng",
+        "Ying Rong",
+        "Renyu Zhang"
+      ],
+      "published": "2026-12-15T07:31:27Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.23922v1",
+      "categories": [
+        "stat.ML",
+        "cs.LG"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-16T17:51:09.571263+00:00"
+    },
+    {
+      "id": "2612.23828v1",
+      "title": "Worlds Teach, Actions Execute: Decoupled World-to-Action Distillation for Robot Manipulation",
+      "abstract": "World action models improve robot control by learning to predict future scenes alongside robot actions. However, running a large video model during control is costly. Recent methods reduce or skip video generation, but still need to run the video backbone at deployment. We introduce DAWN (Decoupled Action from World kNowledge), which uses a world model only as a training-time teacher and deploys a standalone action model. However, the teacher's future-scene features encode both object and gripper motion and visual appearance, such as background textures. Direct feature matching can therefore divert the action model's capacity toward visual details irrelevant to control. We address this by in…",
+      "authors": [
+        "Yajie Li",
+        "Bozhou Zhang",
+        "Chun Gu",
+        "Xiaofei Wei",
+        "Nan Song",
+        "Xiatian Zhu"
+      ],
+      "published": "2026-12-15T06:17:59Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.23828v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-16T17:51:09.571263+00:00"
+    },
+    {
       "id": "2606.31556v1",
       "title": "AugSplat: Radiance Field-Informed Gaussian Splatting for Sparse-View Settings",
       "abstract": "Generating high-quality novel views at real-time frame rates remains a central challenge in 3D vision, particularly in sparse-view scenarios. Neural radiance fields have demonstrated robust reconstruction from limited observations, but their reliance on volumetric rendering leads to high computational cost and slow inference. In contrast, Gaussian Splatting methods achieve real-time rendering through rasterization, but their optimization is highly sensitive to the quality of the initial geometry. This sensitivity becomes especially problematic in sparse-view settings, where limited observations often lead to incomplete or noisy point-cloud reconstructions. In this work, we present AugSplat, …",
@@ -46298,6 +46606,42 @@
       ],
       "has_code": false,
       "first_seen": "2026-12-16T02:51:51.347219+00:00"
+    },
+    {
+      "id": "2612.23870v1",
+      "title": "LargeGS: Efficient Gaussian Splatting Training for Large-Scale UAV Scene Reconstruction",
+      "abstract": "Aerial surveys acquired by unmanned aerial vehicles (UAVs) can contain thousands of overlapping photographs. Reconstructing a large scene from these images with 3D Gaussian splatting enables interactive inspection from new viewpoints, but training can exceed the memory of a single graphics processing unit (GPU). Keeping appearance parameters and optimizer states in host memory alleviates this constraint at the cost of frequent data transfers and repeated copying. We propose LargeGS, a view-adaptive training pipeline that uses the Gaussians selected for each camera to organize appearance transfers and size temporary rendering buffers. Within this pipeline, a factored spherical harmonic gradie…",
+      "authors": [
+        "Lin Chen",
+        "Yuhang Guo",
+        "Zhenyu Xia",
+        "Pengcheng Han",
+        "Shuhui Bu"
+      ],
+      "published": "2026-12-15T06:55:06Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.23870v1",
+      "categories": [
+        "cs.CV",
+        "cs.GR",
+        "cs.RO"
+      ],
+      "relevance_score": 10,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 7
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-16T17:51:09.571263+00:00"
     },
     {
       "id": "2606.32036v1",
@@ -55526,6 +55870,89 @@
       "first_seen": "2026-12-16T02:51:51.347219+00:00"
     },
     {
+      "id": "2612.24355v1",
+      "title": "Flow-ReID: Cross-View Spherical Flow Matching for Aerial-Ground Person Re-Identification",
+      "abstract": "Aerial-Ground Person Re-Identification (AGPReID) aims to retrieve the specific person captured by heterogeneous aerial and ground cameras views. Existing methods typically bridge the cross-view gap through a one-step alignment in Euclidean space. However, such a suboptimal alignment paradigm overlooks the progressive evolution of identity semantics under drastic viewpoint changes. To address these issues, we propose Flow-ReID, a novel cross-view spherical flow matching framework for AGPReID. Our proposed framework first uses slot attention to purify discriminative features by separating identity cues from view-related information and background distractions, and then progressively aligns ide…",
+      "authors": [
+        "Pingping Zhang",
+        "Yakun Huo",
+        "Shuai Hao",
+        "Yizhuang Peng",
+        "Yang Liu"
+      ],
+      "published": "2026-12-15T12:16:32Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.24355v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 9,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-16T17:51:09.571263+00:00"
+    },
+    {
+      "id": "2612.24225v1",
+      "title": "Optimal Rates for Distribution Learning with Flow Matching on Compact Domains",
+      "abstract": "We study flow matching with linear Gaussian interpolation for target densities on $[0,1]^d$, $d\\ge3$, that are bounded away from zero and Hölder smooth of order $s\\ge1$ up to the boundary. As $t\\uparrow1$, the population velocity can induce arbitrarily strong boundary contraction while its expansion remains uniformly bounded. To accommodate this boundary behavior, we use separate deep ReLU networks on dyadic time intervals with a common one-sided Lipschitz coefficient whose time integral is uniformly bounded. We make $m$ passes over $n$ independent observations. At each visit, we independently draw a time uniformly from $[0,1]$ and a standard Gaussian vector. For any measurable global minimi…",
+      "authors": [
+        "Yuan Gao",
+        "Yuling Jiao"
+      ],
+      "published": "2026-12-15T11:02:08Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.24225v1",
+      "categories": [
+        "stat.ML",
+        "cs.LG"
+      ],
+      "relevance_score": 9,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-16T17:51:09.571263+00:00"
+    },
+    {
+      "id": "2612.23917v1",
+      "title": "IG-FM: Imputation-Guided Flow Matching for Multivariate Time-Series Generation",
+      "abstract": "High-fidelity multivariate time-series generation requires preserving not only per-channel marginals and temporal dynamics, but also cross-channel dependencies and latent factor structure. We propose IG-FM (Imputation-Guided Flow Matching), a generative flow-matching framework that uses imputation as an auxiliary task. Under the flow matching framework, at each step, a shared flow velocity predictor (analogous to the noise predictor in Denoising Diffusion Probabilistic Models-DDPM) is trained with both an unconditional generation loss and a masked conditional velocity loss. The auxiliary branch randomly masks observed cells across variables and time, conditions on the remaining cells, and pr…",
+      "authors": [
+        "Ling Cheng",
+        "Kexin Wei",
+        "Viktor Schlegel",
+        "Qian Shao",
+        "Anna Bird",
+        "Wei Wei"
+      ],
+      "published": "2026-12-15T07:27:09Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.23917v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "relevance_score": 9,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-16T17:51:09.571263+00:00"
+    },
+    {
       "id": "2606.31680v1",
       "title": "ShellMaker: Language-Guided Exterior Completion under Structural Constraints",
       "abstract": "Despite advances in indoor scene generation, synthesizing coherent building exteriors consistent with generated interiors remains largely unexplored. Existing methods can generate floor plans and wall layouts but typically stop at a structural shell, lacking stylistically consistent facades and roofs. Completing these exteriors is challenging because the footprint, wall geometry, and opening semantics must remain fixed-constraints that unconstrained generative models often violate. We introduce ShellMaker, a language-guided exterior completion framework that operates under these structural constraints. Given a building scaffold and a text style prompt, ShellMaker generates a complete exterio…",
@@ -60585,6 +61012,130 @@
       ],
       "has_code": false,
       "first_seen": "2026-12-16T02:51:51.347219+00:00"
+    },
+    {
+      "id": "2612.24470v1",
+      "title": "Knowing Where to Go: Generalizing Mobile Manipulation to Unseen Environments from a Single Video",
+      "abstract": "A key limitation of current vision-language-action models (VLAs) for mobile manipulation is that even policies that reliably perform a task in familiar environments often fail to generalize to unseen multi-room layouts. We find that providing these policies with oracle spatial guidance largely prevents this degradation. Motivated by this observation, we propose a hierarchical approach in which a high-level policy infers spatial guidance from a single video tour of an unfamiliar environment, enabling a frozen VLA to reuse its navigation and manipulation skills in new layouts. Specifically, we systematically study how to represent the video tour to enable a vision-language model to predict sub…",
+      "authors": [
+        "Albert Wilcox",
+        "Carl Brander",
+        "Isar Meijer",
+        "Animesh Garg",
+        "Marc Pollefeys",
+        "Oier Mees"
+      ],
+      "published": "2026-12-15T13:34:05Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.24470v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "relevance_score": 8,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 18
+        },
+        {
+          "id": "3A_scene_layout",
+          "label": "3A · Scene Layout",
+          "color": "#3B82F6",
+          "score": 10
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-16T17:51:09.571263+00:00"
+    },
+    {
+      "id": "2612.24425v1",
+      "title": "FlowQmap: Flow Matching with Training-Free Physics Consistency for Fast Multi-Parametric Quantitative MRI",
+      "abstract": "Magnetic Resonance Fingerprinting (MRF) enables fast multi-parametric tissue mapping from a single, highly undersampled acquisition. However, its aggressive undersampling introduces severe aliasing artefacts into the reconstructed images. While learned image priors suppress this aliasing more effectively than classical methods, task-specific learning frameworks entangle the forward operator with the image prior within their network weights, requiring costly retraining for different acquisition settings. To address this, we present FlowQmap, a generative framework based on a flow-matching network trained to model patch-wise 3D MRF image priors decoupled from the downstream reconstruction task…",
+      "authors": [
+        "Shiran Yu",
+        "Alin Achim",
+        "Mohammad Golbabaee"
+      ],
+      "published": "2026-12-15T13:02:29Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.24425v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 8,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 25
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-16T17:51:09.571263+00:00"
+    },
+    {
+      "id": "2612.23959v1",
+      "title": "ParkFlow: Stabilization-Aware Flow Matching for End-to-End Autonomous Parking",
+      "abstract": "Autonomous parking requires precise, temporally stable, goal-consistent, and efficient closed-loop control under tight geometric constraints. Existing end-to-end parking policies are commonly trained using deterministic regression, while generative policies provide an alternative for modeling conditional control distributions. Parking demonstrations may contain heterogeneous corrective behaviors, for which point-estimation policies can produce averaged or inconsistent controls. Rectified Flow provides an ODE-based approach to conditional control generation, but applying a naive flow-based policy in a receding-horizon loop can produce high-frequency variations in continuous controls and unsta…",
+      "authors": [
+        "Sai Li",
+        "Rui Yu",
+        "Wenhao Yu",
+        "Guanting Ye",
+        "Junrui Zhang",
+        "Mingkai Li"
+      ],
+      "published": "2026-12-15T07:56:36Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.23959v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "relevance_score": 8,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 25
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-16T17:51:09.571263+00:00"
+    },
+    {
+      "id": "2612.23737v1",
+      "title": "DeCaF: Decoder-Calibrated Flow Matching Preserves Stimulus Information in Synthetic Visual EEG",
+      "abstract": "Generative models of neural activity can now synthesize EEG responses to natural images that closely match recorded trials in their waveforms and spectra. Whether these synthetic responses also carry the information about the image that evoked them, however, has not been tested directly. We address this question with EEG-to-image decoding, measuring how well images are retrieved from synthetic EEG and how well decoders trained on synthetic EEG transfer to real recordings. Under this evaluation, several existing generators lose most of the image-specific information despite matching the signal statistics of real EEG. We introduce Decoder-Calibrated Flow (DeCaF), an image-conditioned flow-matc…",
+      "authors": [
+        "Moritz Nicolas Andres",
+        "Marisa Ripoll",
+        "Abbas Sohrabpour",
+        "Antonino Greco",
+        "Siegfried Wahl",
+        "Markus Siegel"
+      ],
+      "published": "2026-12-15T05:00:36Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.23737v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.HC",
+        "cs.LG"
+      ],
+      "relevance_score": 8,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 25
+        }
+      ],
+      "has_code": true,
+      "first_seen": "2026-12-16T17:51:09.571263+00:00"
     }
   ]
 }
