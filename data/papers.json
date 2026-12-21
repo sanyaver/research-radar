@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-20T13:07:36.421250+00:00",
-  "total": 2044,
-  "new_this_run": 0,
+  "last_updated": "2026-12-21T16:44:20.042506+00:00",
+  "total": 2063,
+  "new_this_run": 19,
   "papers": [
     {
       "id": "2610.07652v1",
@@ -11185,6 +11185,34 @@
       "first_seen": "2026-12-18T13:43:06.406848+00:00"
     },
     {
+      "id": "2612.30279v1",
+      "title": "Vision-Language Reward Models Confuse Near-Misses with Successes in Robot Manipulation",
+      "abstract": "Vision-language models (VLMs) are increasingly used as reward models for robot manipulation, where they filter and rerank a policy's rollouts. They are typically evaluated on how well they separate successful rollouts from failed ones. Most failures in these evaluations are obvious, such as a dropped object, yet reward models are now often applied to policies that are already competent, where nearly every rollout ends close to success. To measure this setting, we find for each task in simulation how far the object can be moved before the task no longer counts as complete, and we create failures just past that limit (near-misses) and far beyond it (gross failures). We test thirteen judges on …",
+      "authors": [
+        "Kevin Yang",
+        "Kanpat Vesessook",
+        "Aaron Zhang"
+      ],
+      "published": "2026-12-18T08:17:18Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.30279v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "relevance_score": 14,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 63
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-21T16:44:20.042506+00:00"
+    },
+    {
       "id": "2607.01367v1",
       "title": "Simulation Based Reward Function Validation for Multi-Agent On Orbit Inspection",
       "abstract": "A proposed method for the control of groups of inspection spacecraft is Multi-Agent Reinforcement Learning (MARL). While MARL has already been employed for this purpose in previous work, the reward functions used focus on reaching a finite set of predetermined inspection points around the target. In this work, we study and develop a generalized reward function for the MARL inspection task informed by the analysis of 3D reconstructions of inspected objects in orbit. Because the reward function is generalized such that any number of images at arbitrary locations may evaluated, we also allow trained agents to have complete control over when images are collected. With this approach, we gather in…",
@@ -17240,6 +17268,94 @@
       ],
       "has_code": false,
       "first_seen": "2026-12-18T13:43:06.406848+00:00"
+    },
+    {
+      "id": "2612.30082v1",
+      "title": "RoLT: Robot Learning with Text",
+      "abstract": "Language models achieve impressive general intelligence leveraging universal text supervisions and large scale training. However, direct robot learning with text is still considered sub-optimal. State-of-the-art (SOTA) relies on vision language action models (VLAs) with extra architectures/losses not compatible with standard vision language model (VLM) training. This work rethinks the necessity of VLAs and proposes RoLT, a surprisingly simple and strong method for robot learning with text. We reveal two bottlenecks for text-based approaches: 1) Model task-irrelevant details with text hurts performance. 2) Consume single time-step inputs is sub-optimal. RoLT solves them by: 1) Predicting spar…",
+      "authors": [
+        "Zhipeng Cai",
+        "Shugao Ma",
+        "Xitong Yang",
+        "Beibei Liu",
+        "Sizhe An",
+        "Robert Wang"
+      ],
+      "published": "2026-12-18T05:34:48Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.30082v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "relevance_score": 13,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 54
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-21T16:44:20.042506+00:00"
+    },
+    {
+      "id": "2612.29539v1",
+      "title": "STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models",
+      "abstract": "Vision-language-action models can perform diverse manipulation tasks but tend to forget previously learned skills when learning new behaviors. World-action models can rehearse these skills by generating observations and actions, but prediction errors accumulate over full-episode rollouts, degrading replay and introducing errors in task learning. We introduce STAGE-WAM, a hierarchical generative replay method that exploits the local structure of policy and world-model training. Given a task instruction and a stage description, the model synthesizes an anchor comprising multi-view images and the robot's proprioceptive state. A frozen copy of the model generates short rollouts from these anchor…",
+      "authors": [
+        "Youssef Ghallab",
+        "Asif Hanif",
+        "Shreya Shukla",
+        "Liang Ma",
+        "Xiaodan Liang",
+        "Fakhri Karray"
+      ],
+      "published": "2026-12-17T19:00:53Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.29539v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 13,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 54
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-21T16:44:20.042506+00:00"
+    },
+    {
+      "id": "2612.29536v1",
+      "title": "Hyper-Dynamic Robot Manipulation",
+      "abstract": "Humans learn reactive skills like catching a ball in two parts: they first learn how a thrown ball flies, then practice moving their own hands to meet it. Getting robots to succeed at these tasks requires a similar process. However, manipulation is usually trained as one visuo-motor skill, by imitating demonstrations teleoperated by human experts. In hyper-dynamic tasks, the object moves at several meters per second, and the robot has a fraction of a second to react. A human expert teleoperating the robot cannot keep up, and the demonstrations miss much of the skill. We instead decouple visuo-motor learning, as people do. Until contact, the object's motion does not depend on the robot, so th…",
+      "authors": [
+        "Zhenyang Feng",
+        "Jimin Heo",
+        "Erik Sudderth",
+        "Unnat Jain"
+      ],
+      "published": "2026-12-17T19:00:29Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.29536v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "relevance_score": 13,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 54
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-21T16:44:20.042506+00:00"
     },
     {
       "id": "2606.31109v1",
@@ -42877,6 +42993,348 @@
       "first_seen": "2026-12-18T13:43:06.406848+00:00"
     },
     {
+      "id": "2612.31363v1",
+      "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+      "abstract": "Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challenge, we present Delta3R, a streaming reconstruction model built around Frame-wise Delta Attention (FDA). FDA jointly updates a fixed-size recurrent state using all tokens in an incoming frame, with content-adaptive write strengths. This frame-wise delta rule enables bidirectional intra-frame interaction while preserving cross-frame causality. Equipped with the bespoke chunkwise update implementation…",
+      "authors": [
+        "Yang Liu",
+        "Zhenwei Wang",
+        "Yijia Guo",
+        "Pengfei Wang",
+        "Chenjie Cao",
+        "Junta Wu"
+      ],
+      "published": "2026-12-18T18:59:56Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.31363v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 42
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-21T16:44:20.042506+00:00"
+    },
+    {
+      "id": "2612.31059v1",
+      "title": "ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback",
+      "abstract": "Multimodal LLM agents offer a promising paradigm for building simulation-ready worlds from embodied manipulation videos via code synthesis. However, existing agents rely primarily on visual checks, ungrounded self-assessments, or coarse execution signals, making it difficult to validate coupled modeling assumptions and pinpoint error sources. We present ExecWorld, an agentic framework that closes the refinement loop through an iterative execute-feedback-refine cycle. By running both demonstrated and probing manipulation tasks in simulation, ExecWorld extracts structured and quantified feedback across visual consistency, physical validity, and task constraints. This multi-level evidence ident…",
+      "authors": [
+        "Zikai Wang",
+        "Zhilu Zhang",
+        "Zhixiong Ma",
+        "Hongzhi Zhang",
+        "Hui Li",
+        "Wangmeng Zuo"
+      ],
+      "published": "2026-12-18T16:07:50Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.31059v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-21T16:44:20.042506+00:00"
+    },
+    {
+      "id": "2612.31047v1",
+      "title": "Machine-learning-based thunderstorm guidance from NWP: Quantification of the benefit of convection-permitting simulations",
+      "abstract": "Convection-permitting ensembles are expected to provide better thunderstorm guidance than convection-parameterizing ensembles, but their computational cost limits domain and ensemble sizes. We investigate whether machine-learning (ML) postprocessing changes the relative value of the two model types for hourly lightning forecasts up to 48 h. We compare forecasts over Central Europe from the convection-permitting ICON-D2-EPS (2 km, 20 members) and the convection-parameterizing ICON-EU-EPS (13 km, 40 members) of the German Meteorological Service, initialized daily in summer 2025. Each ensemble is postprocessed with a neural network that infers the probability of lightning from vertical profiles…",
+      "authors": [
+        "Kianusch Vahid Yousefnia",
+        "Guido Schröder",
+        "Manuel Baumgartner",
+        "Cristina Primo Ramos",
+        "Tobias Bölle"
+      ],
+      "published": "2026-12-18T16:03:20Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.31047v1",
+      "categories": [
+        "physics.ao-ph",
+        "cs.LG"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-21T16:44:20.042506+00:00"
+    },
+    {
+      "id": "2612.30880v1",
+      "title": "MAGI v1.0: Fast multi-stage Monte Carlo particle simulations via a conditional variational autoencoder",
+      "abstract": "Monte Carlo simulation time of the particle induced background in high-energy detectors is heavily dominated by transporting primary particles far from the sensitive volumes. This computational ballast limits achievable statistics and recurs at every design iteration. Recording and resampling particles on a smaller boundary surface mitigates the cost, yet a finite recorded sample caps the statistical gain and introduces correlations and biases upon reuse. We present MAGI (Multivariate Autoencoder for particle Generative Inference), an open-source conditional variational autoencoder (cVAE) in its v1.0 release that learns the joint distribution of species, energy, position, and direction of pa…",
+      "authors": [
+        "Francesco Monastra",
+        "Marco Pietrosanto",
+        "Giuseppe Angora",
+        "Stefano Cavuoti",
+        "Francesco Fenu",
+        "Simone Lotti"
+      ],
+      "published": "2026-12-18T14:42:47Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.30880v1",
+      "categories": [
+        "astro-ph.IM",
+        "cs.LG",
+        "hep-ex"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": true,
+      "first_seen": "2026-12-21T16:44:20.042506+00:00"
+    },
+    {
+      "id": "2612.30758v1",
+      "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention",
+      "abstract": "Feed-forward reconstruction models such as VGGT perform well on small- and medium-scale scenes but degrade in both accuracy and efficiency on large-scale scenes, largely due to the use of global attention, whose cost grows quadratically with the number of views. We present WorldMirror 3, a feed-forward model that remains accurate, generalizable, and efficient from small to large scenes with thousands of views. Our key insight is to allocate attention according to how geometry emerges across network layers. We use lightweight register attention in early layers where exchanging coarse context suffices, retain global attention in intermediate layers to establish cross-view correspondences, and …",
+      "authors": [
+        "Pengfei Wang",
+        "Zhenwei Wang",
+        "Yijia Guo",
+        "Yang Liu",
+        "Hao Yu",
+        "Junta Wu"
+      ],
+      "published": "2026-12-18T13:37:53Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.30758v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 35
+        },
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 10
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-21T16:44:20.042506+00:00"
+    },
+    {
+      "id": "2612.30578v1",
+      "title": "UHR-GS: Which Gaussians to Add in 3D Gaussian Splatting from Ultra-High Resolution Aerial Images",
+      "abstract": "3D Gaussian Splatting (3DGS) is typically trained on images of about one megapixel. Aerial images can have hundreds of times as many pixels. Recent methods save GPU memory by rendering images in blocks or limiting the number of Gaussians. At ultra-high resolution, scene details can outnumber the Gaussians that fit in memory. To our knowledge, this is the first analysis of 3DGS on images exceeding 300 megapixels. We find that scoring positions independently during densification can concentrate new Gaussians on a few details while leaving others blurred. UHR-GS ranks candidates by their marginal gain, the additional error reduction each provides given those already selected. We estimate these …",
+      "authors": [
+        "Sunjae Jeong",
+        "Heejin Yun",
+        "Haesung Park",
+        "Songwon Lim",
+        "Jaeseung Kim"
+      ],
+      "published": "2026-12-18T11:55:58Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.30578v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 14
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-21T16:44:20.042506+00:00"
+    },
+    {
+      "id": "2612.30187v1",
+      "title": "VanishGS: Dual-Path Modeling of Primitive Disappearance for Pruning 3D Gaussian Splatting",
+      "abstract": "While 3D Gaussian Splatting (3DGS) enables high-quality real-time novel view synthesis, its reliance on millions of Gaussian primitives leads to substantial storage and computational overhead. Existing post-pruning methods typically estimate primitive importance from rendering contribution, heuristic attributes, or generic parameter sensitivity, which do not directly measure the rendering distortion caused by removing a Gaussian, potentially leading to inaccurate importance estimation. In this paper, we propose VanishGS, a post-pruning framework that estimates Gaussian importance by the rendering distortion induced by its disappearance. To capture this effect, we model Gaussian disappearance…",
+      "authors": [
+        "Zhang Chen",
+        "Mengting Yu",
+        "Shuai Wan",
+        "Fuzheng Yang",
+        "Junhui Hou"
+      ],
+      "published": "2026-12-18T07:11:14Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.30187v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 14
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-21T16:44:20.042506+00:00"
+    },
+    {
+      "id": "2612.30157v1",
+      "title": "An Information Bottleneck in Pairwise Neural Distance Estimation: From Simulation Success to Biological Data",
+      "abstract": "Phylogenetic reconstruction infers evolutionary relationships among taxa. Distance-based methods build a tree from pairwise distances estimated from molecular sequences. Neural estimators can be highly accurate on simulated data, but their empirical generalization remains incompletely characterized. On $1.71$ million in-distribution simulated pairs, our column-wise Transformer reduces mean squared error by a factor of $2.6$ relative to IQ-TREE. Yet across $418$ mammalian and arthropod sub-alignments, Jukes--Cantor (JC) agrees more closely than Phyloformer, FIREFLY, and seven pair-encoder variants with per-MSA IQ-TREE GTR$+Γ_4$ distance estimates and yields more concordant tree topologies. Th…",
+      "authors": [
+        "Mahtab Alizadeh Vandchali",
+        "Ziyun Guang",
+        "Nicolae Sapoval",
+        "Zhi Yan",
+        "Luay Nakhleh",
+        "Anastasios Kyrillidis"
+      ],
+      "published": "2026-12-18T06:46:35Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.30157v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-21T16:44:20.042506+00:00"
+    },
+    {
+      "id": "2612.29886v1",
+      "title": "GeoFirst: Learning World-Consistent Geometry for Robust Robot Manipulation",
+      "abstract": "World-action models (WAMs) have shown promise for embodied intelligence, but their core value lies in the latent representations learned through prediction rather than explicit future imagination. Existing WAMs rely on RGB video prediction, which lacks 3D geometric structure, while depth-based approaches treat depth as an auxiliary task from limited viewpoints---yielding representations that lack cross-view consistency and degrade under observation perturbations. We present \\textbf{GC-WAM} (Geometry Consistent World-Action Model), which replaces RGB video prediction with metric depth prediction as the primary future-state supervision signal, encouraging the video foundation model to learn ge…",
+      "authors": [
+        "Hongxiao Yu",
+        "Tianyi Yan",
+        "Zhenxin Zhu",
+        "Bing Wang",
+        "Guang Chen",
+        "Hangjun Ye"
+      ],
+      "published": "2026-12-18T02:13:26Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.29886v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-21T16:44:20.042506+00:00"
+    },
+    {
+      "id": "2612.29510v1",
+      "title": "InstantGS: Redesigning 3D Gaussian Splatting for Subsecond Training",
+      "abstract": "3D Gaussian Splatting (3DGS) renders photorealistic scenes in real time, yet per-scene training remains a bottleneck for interactive reconstruction. We present InstantGS, a system that enables subsecond training without pretrained reconstruction models through a coordinated redesign of 3DGS optimization and GPU execution. We introduce evidence-guided density control, which selectively creates and prunes Gaussians using statistics accumulated during training, reducing the number of Gaussians rendered and updated without additional rendering. Complementary systems optimizations reduce synchronization, memory traffic, and redundant computation throughout the training pipeline, while efficient m…",
+      "authors": [
+        "Jongyoon Kim",
+        "Jungdam Won"
+      ],
+      "published": "2026-12-17T19:00:03Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.29510v1",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 14
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-21T16:44:20.042506+00:00"
+    },
+    {
+      "id": "2612.29504v1",
+      "title": "FLiTo: Fast High-Fidelity 3D Generation via Image Supervision",
+      "abstract": "Recent advances in latent 3D generative modeling have enabled high-quality 3D content generation from images. However, state-of-the-art models typically require many generation steps, resulting in substantial inference cost and limiting their use in interactive applications. While distillation can reduce the number of sampling steps, generation quality degrades significantly in the few-step regime, particularly for single-step generation. In this work, we study how 2D supervision can be effectively incorporated to improve single- and few-step latent 3D generation. We derive a variational objective that naturally unifies conditioning-image reconstruction with distribution matching against a t…",
+      "authors": [
+        "Dorian Chan",
+        "Niki Nezakati",
+        "Muhammed Kocabas",
+        "Vishwanath Saragadam",
+        "Oncel Tuzel",
+        "Jen-Hao Rick Chang"
+      ],
+      "published": "2026-12-17T19:00:01Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.29504v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 42
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-21T16:44:20.042506+00:00"
+    },
+    {
       "id": "2606.31556v1",
       "title": "AugSplat: Radiance Field-Informed Gaussian Splatting for Sparse-View Settings",
       "abstract": "Generating high-quality novel views at real-time frame rates remains a central challenge in 3D vision, particularly in sparse-view scenarios. Neural radiance fields have demonstrated robust reconstruction from limited observations, but their reliance on volumetric rendering leads to high computational cost and slow inference. In contrast, Gaussian Splatting methods achieve real-time rendering through rasterization, but their optimization is highly sensitive to the quality of the initial geometry. This sensitivity becomes especially problematic in sparse-view settings, where limited observations often lead to incomplete or noisy point-cloud reconstructions. In this work, we present AugSplat, …",
@@ -47308,6 +47766,65 @@
       ],
       "has_code": false,
       "first_seen": "2026-12-18T13:43:06.406848+00:00"
+    },
+    {
+      "id": "2612.30701v1",
+      "title": "A Bias-Variance Perspective on Diffusion Models and Flow Matching",
+      "abstract": "Diffusion models and flow matching can differ both in the velocity fields they target and in how accurately these fields are estimated from finite data. We study these differences through a bias-variance analysis of estimated velocity fields. For variance-preserving denoising score matching (VP-DSM) and independent straight-line flow matching (FM) estimators, we measure squared error relative to a common probability-flow reference after aligning each field by its own marginal path arc length, which removes discrepancies caused solely by differences in time parameterization. To isolate the effect of finite training data, we analyze idealized empirical estimators and derive a risk expansion se…",
+      "authors": [
+        "Riya Danait",
+        "Renyuan Xu",
+        "Rama Cont"
+      ],
+      "published": "2026-12-18T13:16:10Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.30701v1",
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "math.ST"
+      ],
+      "relevance_score": 10,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 35
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-21T16:44:20.042506+00:00"
+    },
+    {
+      "id": "2612.30342v1",
+      "title": "Higher Order Gaussian Splatting",
+      "abstract": "Gaussian splatting is a technique initially developed to reconstruct 3D scenes from 2D views and to allow real-time rendering of these scenes. Since its introduction in 2023, many extensions have been proposed. Recently, splatting has been used to generate sparse representations of dense data by directly fitting on that data, removing the multi-view reconstruction aspect. These representations can be used in manifold ways, including for compression and real-time rendering. Another interesting application of splatting is as representations that are more geometrically interpretable than a dense grid. The transformer architecture is a natural choice for processing splats, where splats can be tr…",
+      "authors": [
+        "Finn M. Sherry",
+        "Bart M. N. Smets"
+      ],
+      "published": "2026-12-18T09:10:28Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.30342v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 10,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 25
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 14
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-21T16:44:20.042506+00:00"
     },
     {
       "id": "2606.32036v1",
@@ -56672,6 +57189,35 @@
       "first_seen": "2026-12-18T13:43:06.406848+00:00"
     },
     {
+      "id": "2612.29870v1",
+      "title": "SampleVGGT: Breaking the Eviction Bias for Accurate and Efficient Long-Horizon Visual Geometry Streaming",
+      "abstract": "Reconstructing 3D geometry from streaming video requires accurate predictions and efficient processing over long sequences. Recent advances, such as StreamVGGT, enable high-quality online 3D geometry prediction through causal attention and key-value (KV) caching, but its continuously growing cache increases memory consumption and computation, limiting long-horizon scalability. Recent methods therefore employ importance-based eviction, assuming that retaining high-scoring tokens preserves the most useful geometric information. In this work, we argue that this assumption introduces selection bias by repeatedly favoring certain visual regions over others, reducing geometric diversity, while imp…",
+      "authors": [
+        "Tho Mai",
+        "Yi Chen",
+        "Gyeongrok Yang",
+        "Adiwena Putra",
+        "Joo-Young Kim"
+      ],
+      "published": "2026-12-18T01:48:46Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.29870v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "relevance_score": 9,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-21T16:44:20.042506+00:00"
+    },
+    {
       "id": "2606.31680v1",
       "title": "ShellMaker: Language-Guided Exterior Completion under Structural Constraints",
       "abstract": "Despite advances in indoor scene generation, synthesizing coherent building exteriors consistent with generated interiors remains largely unexplored. Existing methods can generate floor plans and wall layouts but typically stop at a structural shell, lacking stylistically consistent facades and roofs. Completing these exteriors is challenging because the footprint, wall geometry, and opening semantics must remain fixed-constraints that unconstrained generative models often violate. We introduce ShellMaker, a language-guided exterior completion framework that operates under these structural constraints. Given a building scaffold and a text style prompt, ShellMaker generates a complete exterio…",
@@ -61942,6 +62488,36 @@
       ],
       "has_code": false,
       "first_seen": "2026-12-18T13:43:06.406848+00:00"
+    },
+    {
+      "id": "2612.30011v1",
+      "title": "Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering",
+      "abstract": "Capturing view- and time-dependent appearance with explicit Gaussian models can be costly when every primitive receives a full angular-temporal basis. Gaussians contribute unequally to rendered images, and their needs for directional and temporal variation differ. Uniform allocation therefore devotes storage and computation to capacity that may do little for reconstruction. Useful extensions are hard to identify before fitting them, because motion and residual magnitude are indirect cues, and updates to different Gaussians can interact. We introduce Flash4DGS, which activates appearance capacity only after verifying that a concrete joint update improves rendering. Starting from base color, w…",
+      "authors": [
+        "Guoxi Huang",
+        "Ge Gao",
+        "Zipeng Qi",
+        "Haoran Wang",
+        "Zeke Xie",
+        "Nantheera Anantrasirichai"
+      ],
+      "published": "2026-12-18T04:18:10Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.30011v1",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ],
+      "relevance_score": 8,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 25
+        }
+      ],
+      "has_code": true,
+      "first_seen": "2026-12-21T16:44:20.042506+00:00"
     }
   ]
 }
