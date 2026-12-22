@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-21T16:44:20.042506+00:00",
-  "total": 2063,
-  "new_this_run": 19,
+  "last_updated": "2026-12-22T14:52:14.716722+00:00",
+  "total": 2089,
+  "new_this_run": 26,
   "papers": [
     {
       "id": "2610.07652v1",
@@ -1849,6 +1849,34 @@
       "first_seen": "2026-12-15T03:22:47.029803+00:00"
     },
     {
+      "id": "2612.34728v1",
+      "title": "RealArt: Bridging Generation and Reconstruction for Articulated 3D Objects",
+      "abstract": "Reconstructing real-world articulated 3D objects is essential for robotics simulation, virtual reality, and embodied agents. Recent works generate articulated objects from single or multiple images with either 3D generative models or coding agents. However, faithful reconstruction requires recovering the observed object with its correct 3D extent together with its functional parts, and neither approach achieves both. To bridge this gap between generation and reconstruction, we introduce RealArt, a model that takes an image, a partial point cloud from the same view, and a target kinematic condition (part names, connectivity, and optional point prompts). It applies a generative 3D prior to the…",
+      "authors": [
+        "Yuxin Yao",
+        "Ruining Li",
+        "Hirokatsu Kataoka",
+        "Joan Lasenby",
+        "Shangzhe Wu"
+      ],
+      "published": "2026-12-21T13:05:45Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.34728v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 21,
+      "sections": [
+        {
+          "id": "3B_articulation",
+          "label": "3B · Articulation & Joints",
+          "color": "#EF4444",
+          "score": 110
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-22T14:52:14.716722+00:00"
+    },
+    {
       "id": "2606.31993v1",
       "title": "OopsieVerse: A Safety Benchmark with Damage-Aware Simulation for Robot Manipulation",
       "abstract": "While robotic manipulation capabilities have advanced rapidly, physical safety remains a major barrier to deploying household robots: task success is insufficient if the robot damages itself or its surroundings. Simulation offers a harm-free alternative to costly and dangerous real-world training and evaluation, yet existing simulators lack general mechanisms to detect, quantify, and represent damage. To address this gap, we introduce OOPSIEVERSE, a unified simulation framework and benchmark for damage-aware household manipulation. OOPSIEVERSE provides damage as an explicit, physically-grounded, and taskagnostic signal by converting sources such as contact forces, temperature changes, and li…",
@@ -3081,6 +3109,34 @@
       ],
       "has_code": false,
       "first_seen": "2026-12-16T17:51:09.571263+00:00"
+    },
+    {
+      "id": "2612.34071v1",
+      "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
+      "abstract": "Real-world trial and error is costly, limiting opportunities for robots to acquire experience. We present CoSiT, a real-to-sim-to-real framework in which an agent policy evolves through varied simulated trials and uses the resulting trial record to act on the real robot. At the core of CoSiT is a simulation system that combines physical fidelity with photorealistic rendering. A vision-language agent writes code to construct a 3D scene from a visual observation of the real world. A physics engine simulates robot-object interactions, which we render as physical proxy videos using simplified geometry and materials. To make these proxy videos photorealistic, we curate 3,944 paired real and simul…",
+      "authors": [
+        "Yongwei Chen",
+        "Zexin He",
+        "Zhi Hou",
+        "Xingang Pan"
+      ],
+      "published": "2026-12-21T05:38:17Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.34071v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "relevance_score": 19,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 99
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-22T14:52:14.716722+00:00"
     },
     {
       "id": "2607.03819v1",
@@ -11211,6 +11267,63 @@
       ],
       "has_code": false,
       "first_seen": "2026-12-21T16:44:20.042506+00:00"
+    },
+    {
+      "id": "2612.34831v1",
+      "title": "RF-DROPO: Data-Efficient Adaptive Domain Randomization for Zero-Shot Sim-to-Real Transfer of Soft Robot Control Policies",
+      "abstract": "Soft robots offer many advantages over their rigid counterparts, including safer interaction, better adaptability to the environment, and greater resilience to deformation. However, a major challenge limiting their wide applicability is the difficulty of providing accurate modeling of their infinite-DoFs dynamics. This is a problem not only for purely model-based control, which suffers from the lack of explicit closed-form representations, but also for learning-based approaches, which need to learn from experience using accurate simulators. This challenge makes Reinforcement Learning (RL) particularly ineffective when used to train policies for soft robot control, because of the large domain…",
+      "authors": [
+        "Andrea Protopapa",
+        "Gabriele Tiboni",
+        "Julien Vandaele",
+        "Tatiana Tommasi",
+        "Raffaello Camoriano",
+        "Christian Duriez"
+      ],
+      "published": "2026-12-21T14:00:27Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.34831v1",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "relevance_score": 14,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 63
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-22T14:52:14.716722+00:00"
+    },
+    {
+      "id": "2612.33811v1",
+      "title": "Vision-Language Judges Prevent Reward Hacking in Robot Manipulation RL",
+      "abstract": "Reinforcement learning (RL) is a major part of the training pipeline of the most powerful models today. However, designing good RL environments is hard, and models often find creative ways to achieve high reward without fulfilling the designer's intent, known as reward hacking. This poses a major risk to the safety of AI systems. A natural countermeasure, so far studied only for language models, is to let a trusted model judge each rollout during training and intervene, e.g., by penalizing or discarding flagged rollouts. We introduce three manipulation environments in which Vision-Language-Action models (VLAs) learn to reward hack during RL, and test such interventions with Vision-Language M…",
+      "authors": [
+        "Niclas Dern",
+        "Shengrui Lyu",
+        "Kamal Ndousse"
+      ],
+      "published": "2026-12-21T01:27:47Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.33811v1",
+      "categories": [
+        "cs.LG",
+        "cs.RO"
+      ],
+      "relevance_score": 14,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 63
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-22T14:52:14.716722+00:00"
     },
     {
       "id": "2607.01367v1",
@@ -23895,6 +24008,94 @@
       ],
       "has_code": false,
       "first_seen": "2026-12-18T13:43:06.406848+00:00"
+    },
+    {
+      "id": "2612.35022v1",
+      "title": "MindShape: Superquadric-Constrained High-Fidelity 3D Reconstruction from fMRI",
+      "abstract": "Recent advances in neural decoding have enabled the reconstruction of 3D visual content from functional magnetic resonance imaging (fMRI) signals, opening a route toward brain-conditioned 3D generation. Nevertheless, existing approaches largely rely on semantic or multi-view priors without explicitly modeling 3D geometric constraints, often leading to structural distortions and degraded geometric fidelity. To address this limitation, we propose MindShape, a geometry-aware neural decoding framework for fMRI-conditioned 3D reconstruction. Unlike previous methods, MindShape decodes superquadric geometry as an explicit, low-dimensional structural constraint and jointly conditions the 3D generati…",
+      "authors": [
+        "Xiaoquan Shen",
+        "Ming Li",
+        "Jianxiong Gao",
+        "Jiaxuan Chen",
+        "Xiangru Huang",
+        "Yanwei Fu"
+      ],
+      "published": "2026-12-21T15:29:43Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.35022v1",
+      "categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "relevance_score": 12,
+      "sections": [
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 49
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-22T14:52:14.716722+00:00"
+    },
+    {
+      "id": "2612.34143v1",
+      "title": "KinePart: Self-Discovered Kinematic Part States for 4D Controllable Video World Models",
+      "abstract": "Video world models require precise, disentangled 3D control over both camera ego-motion and dynamic foreground objects. However, existing 3D-aware frameworks typically represent each object as a single monolithic proxy, leaving fine-grained articulated motion to the generative prior, while point-based and parametric alternatives either lack compact part-level handles or remain restricted to specific categories. We introduce KinePart, a video world model for part-level 4D control that jointly directs camera trajectories and articulated part dynamics from a reference image. At the core of our approach is the Kinematic Part State (KPS), a compact representation pairing a static background point…",
+      "authors": [
+        "Quanhui Tang",
+        "Daiguo Zhou",
+        "Peng Zhang",
+        "Fei Wang",
+        "Jian Luan",
+        "Siyu Zhu"
+      ],
+      "published": "2026-12-21T06:45:27Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.34143v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 12,
+      "sections": [
+        {
+          "id": "3B_articulation",
+          "label": "3B · Articulation & Joints",
+          "color": "#EF4444",
+          "score": 50
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-22T14:52:14.716722+00:00"
+    },
+    {
+      "id": "2612.33859v1",
+      "title": "SmartPNT-WLR: A Diverse-Scenario Multisensor Dataset for Wheel-Legged Robots and a Robust LIVO Framework Incorporating Leg-Kinematic and Wheel-Speed Constraints",
+      "abstract": "Wheel-legged survey robots can roll along paved roads and step across obstacles or between floors. Mapping these environments requires a continuous sensor trajectory through changes in wheel contact and shocks at touchdown. We introduce SmartPNT-WLR, a multisensor dataset comprising 17 mixedterrain surveys with 12.54 km of reference trajectories. A MID-360 LiDAR, two fisheye cameras, two onboard 96-channel LiDARs and IMUs record the scene and platform motion alongside measurements from all 12 leg joints and four driven wheels. Raw rover and base-station GNSS observations and separate handheld laser surveys support georeferencing and map-based localization. We evaluate against 200 Hz POSMind …",
+      "authors": [
+        "Yanlai Yan",
+        "Feng Zhu",
+        "Jiarui Lv",
+        "Haitao Yu",
+        "Zhichao Tian",
+        "Kaihong Chen"
+      ],
+      "published": "2026-12-21T02:25:13Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.33859v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 12,
+      "sections": [
+        {
+          "id": "3B_articulation",
+          "label": "3B · Articulation & Joints",
+          "color": "#EF4444",
+          "score": 50
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-22T14:52:14.716722+00:00"
     },
     {
       "id": "2606.31921v1",
@@ -43335,6 +43536,277 @@
       "first_seen": "2026-12-21T16:44:20.042506+00:00"
     },
     {
+      "id": "2612.35312v1",
+      "title": "Automatic Calibration for mm-Wave MIMO-SAR Imaging via Inverse Simulation",
+      "abstract": "Millimeter-wave multiple-input multiple-output synthetic aperture radar (MIMO-SAR) systems enable high-resolution non-invasive imaging but require precise system calibration to mitigate hardware-induced phase offsets. Conventional calibration techniques typically rely on a measurement of an idealized scatterer such as a metallic plate as calibration target. The analytical compensation factors applied during calibration require precise prior knowledge of the target's distance, tilt, and scattering behavior, as well as of the transmitters' and receivers' phase centers. These requirements limit reconstruction quality in practice, as such prior knowledge always has limited accuracy. We present a…",
+      "authors": [
+        "Mohamed Saleh",
+        "Matthias Kahl",
+        "Muhammad Sabir Sultan Nawaz",
+        "Peter Haring Bolívar",
+        "Andreas Kolb"
+      ],
+      "published": "2026-12-21T17:38:09Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.35312v1",
+      "categories": [
+        "cs.CV",
+        "eess.SP"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-22T14:52:14.716722+00:00"
+    },
+    {
+      "id": "2612.35038v1",
+      "title": "Measuring progress in embodied AI for autonomous scientific experimentation",
+      "abstract": "Artificial intelligence advances scientific discovery along two disconnected tracks: computational AI scientists reasoning over literature and code, and self-driving laboratories built on bespoke automation. Can embodied agents execute a prescribed experiment and produce the evidence needed to answer its scientific question? Here we introduce LabAtlas, a physics-grounded benchmark of 45 reproducible simulated experiments across eight disciplines, pairing functional instruments, physical-chemical process models and diverse robots with independent verification. Evaluating eight frontier coding agents reveals a clear execution-evidence gap. The leading system completes 57.8% of protocols (26 of…",
+      "authors": [
+        "Yuming Fu",
+        "Yiming Luo",
+        "Lirong Zeng",
+        "Feifei Chen",
+        "Jiahao Tang",
+        "Yixuan Ye"
+      ],
+      "published": "2026-12-21T15:36:22Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.35038v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-22T14:52:14.716722+00:00"
+    },
+    {
+      "id": "2612.34595v1",
+      "title": "SampleSplat: Efficient Feed-Forward 3D Gaussian Splatting via Scene-Aware Spatial Sampling",
+      "abstract": "Feed-forward 3D Gaussian Splatting enables rapid scene reconstruction, but pixel-aligned Gaussian allocation couples representation capacity to input resolution and view count, preventing adaptive allocation of the Gaussian budget according to scene complexity. To address this limitation, we present SampleSplat, a feed-forward framework that decouples Gaussian generation from the input pixel grid through scene-aware probabilistic sampling. Given 3D anchors constructed from image features and estimated geometry, our sampling module jointly learns anchor selection and spatial offsets, enabling Gaussians to be adaptively allocated and positioned under a shared budget. The module is trained end-…",
+      "authors": [
+        "Ruishu Zhu",
+        "Kai Jiang",
+        "Xiaozhen Qiao",
+        "Hongyuan Zhang",
+        "Xuelong Li"
+      ],
+      "published": "2026-12-21T11:48:14Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.34595v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 14
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-22T14:52:14.716722+00:00"
+    },
+    {
+      "id": "2612.34570v1",
+      "title": "NeuralCut: Data-Free Learning of Neural Reduced-Order Cut Simulation",
+      "abstract": "Cutting deformable objects is common in daily life, but the resulting displacement discontinuities pose significant challenges for reduced-order simulation. We introduce NeuralCut, a novel data-free learning framework for reduced-order cut simulation of deformable 3D objects. NeuralCut uses neural skinning to represent full-space deformation in a compact subspace. To represent cut-induced displacement discontinuities, we develop a geometry-derived lifting-and-restriction formulation that augments spatial coordinates with a cut-dependent scalar lifting coordinate. This coordinate separates opposite sides of the cut while smoothly vanishing at its boundary, enabling discontinuous deformation a…",
+      "authors": [
+        "Yuanhang Lei",
+        "Zixuan Wang",
+        "BaoFei Liu",
+        "Minghao Feng",
+        "Caoliwen Wang",
+        "Peter Yichen Chen"
+      ],
+      "published": "2026-12-21T11:35:50Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.34570v1",
+      "categories": [
+        "cs.GR"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-22T14:52:14.716722+00:00"
+    },
+    {
+      "id": "2612.34431v1",
+      "title": "Unisis: AI Agent for Embodied Intelligence that Enables Simulation, Rendering, Synthesis, Learning, Validation, and Deployment",
+      "abstract": "We present Unisis, an open-source platform for coding agents and robotics researchers working across simulation, rendering, scene synthesis, learning, validation, and deployment. A robotics pipeline can run to completion while recording actions that the environment never received or evaluating a scene whose movable objects were frozen during repair. Unisis makes these errors observable through a shared Python API, a JSON command line, and five domain skills. It checks scene repairs against physical constraints, separates visualization from physics observations, and records commands after action clipping in isolated policy workflows. In a Franka reaching test, the maximum pairwise distance be…",
+      "authors": [
+        "Yongzheng Lai",
+        "Tao Wang",
+        "Kaiyuan Liu",
+        "Hengyu Zhang",
+        "Daoguo Dong"
+      ],
+      "published": "2026-12-21T09:59:07Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.34431v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": true,
+      "first_seen": "2026-12-22T14:52:14.716722+00:00"
+    },
+    {
+      "id": "2612.34372v1",
+      "title": "3DIS: Real-Time Hybrid Relighting via 3D Importance Sampling from 3DGS Scenes",
+      "abstract": "Gaussian Splatting enables realistic scene reconstruction and efficient rendering, but its appearance-based representation makes object-level interaction difficult. Inserting mesh objects offers a practical way to enrich these scenes with editable and interactive content. However, achieving consistent lighting remains challenging because Gaussian appearance does not explicitly describe the scene illumination. A single environment map cannot fully capture spatial lighting changes, while independently estimated HDR maps may have inconsistent brightness and colors. We propose a method that reconstructs a shared spatial lighting field from multiple HDR probes using virtual point lights (VPL). Se…",
+      "authors": [
+        "Jingjiao You",
+        "Yuanyang Zhang",
+        "Yilong Liu",
+        "Li Yao",
+        "Cunjian Chen",
+        "Tien-Tsin Wong"
+      ],
+      "published": "2026-12-21T09:25:52Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.34372v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "4B_texturing",
+          "label": "4B · Texturing & Materials",
+          "color": "#F59E0B",
+          "score": 36
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 7
+        }
+      ],
+      "has_code": true,
+      "first_seen": "2026-12-22T14:52:14.716722+00:00"
+    },
+    {
+      "id": "2612.33941v1",
+      "title": "PartGround: Benchmarking, Analyzing, and Improving VLM-Based 3D Generation",
+      "abstract": "Vision-Language Models (VLMs) can generate editable 3D assets through code, complementing diffusion-based methods. Whole-object similarity alone cannot establish component, material, and relational fidelity in an assembled asset. To address this evaluation need, we introduce PartGround-Bench for reconstruction from reference images and supplied part specifications, with 1,195 manually annotated objects selected from 82,717 Blendkit models across 12 category groups. Supplying the target part decomposition decouples open-ended segmentation ambiguity from 3D construction and spatial assembly: fixed part correspondences and shared whole-object alignment enable direct scoring of overall shape, pa…",
+      "authors": [
+        "Peizhou Cao",
+        "Xinyu Lian",
+        "Weixin Li"
+      ],
+      "published": "2026-12-21T03:43:08Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.33941v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 35
+        },
+        {
+          "id": "3B_articulation",
+          "label": "3B · Articulation & Joints",
+          "color": "#EF4444",
+          "score": 10
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-22T14:52:14.716722+00:00"
+    },
+    {
+      "id": "2612.33920v1",
+      "title": "Twin-DAgger: Synergizing Digital Twins and Human Corrections for Efficient Robot Manipulation",
+      "abstract": "Imitation learning enables robots to acquire complex manipulation skills from expert demonstrations, but offline-trained policies struggle to generalize beyond their training distribution, where small errors compound into severe distribution shift. Dataset Aggregation (DAgger) mitigates this by collecting human corrections during deployment, yet conventional DAgger operates entirely in the real world with a one-to-one ratio between expert effort and training trajectories makes comprehensive out-of-distribution (OOD) coverage impractical. Digital Twin (DT) techniques can scale data generation, but when applied to DAgger data without modification, they ignore the spatial and temporal failure p…",
+      "authors": [
+        "Jiahang Li",
+        "Zhirui Zhang",
+        "Kairan Ding",
+        "Fan Fei",
+        "Yunkai Tang",
+        "Jiaming Liu"
+      ],
+      "published": "2026-12-21T03:24:04Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.33920v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-22T14:52:14.716722+00:00"
+    },
+    {
+      "id": "2612.33552v1",
+      "title": "ZIPP: Fast and Pixel-Precise Refinement of 3D Reconstructions",
+      "abstract": "Feed-forward models reconstruct 3D scenes from hundreds of images in a single pass, but the resulting geometry often lacks precision. To improve accuracy, recent methods adopt bundle adjustment from classical structure from motion, jointly refining camera parameters and 3D points. However, establishing the required correspondences typically involves searching over large image regions or performing expensive multi-view reasoning. This step can take longer than the initial reconstruction. Our key observation is that the initial reconstruction, while imperfect, already tells us where to look for correspondences. When projected into other views, the predicted 3D points often fall within a few pi…",
+      "authors": [
+        "Tianhan Xu",
+        "Tatsuya Harada"
+      ],
+      "published": "2026-12-20T18:34:23Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.33552v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 42
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-22T14:52:14.716722+00:00"
+    },
+    {
       "id": "2606.31556v1",
       "title": "AugSplat: Radiance Field-Informed Gaussian Splatting for Sparse-View Settings",
       "abstract": "Generating high-quality novel views at real-time frame rates remains a central challenge in 3D vision, particularly in sparse-view scenarios. Neural radiance fields have demonstrated robust reconstruction from limited observations, but their reliance on volumetric rendering leads to high computational cost and slow inference. In contrast, Gaussian Splatting methods achieve real-time rendering through rasterization, but their optimization is highly sensitive to the quality of the initial geometry. This sensitivity becomes especially problematic in sparse-view settings, where limited observations often lead to incomplete or noisy point-cloud reconstructions. In this work, we present AugSplat, …",
@@ -47825,6 +48297,35 @@
       ],
       "has_code": false,
       "first_seen": "2026-12-21T16:44:20.042506+00:00"
+    },
+    {
+      "id": "2612.35478v1",
+      "title": "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction",
+      "abstract": "Deep 3D models provide remarkable global robustness, but direct regression acts as an information bottleneck that discards sub-pixel geometric constraints. Conversely, classical optimization achieves sub-pixel precision but fails to scale to dense correspondences and relies on heuristic, discrete track building. We present DMap, a framework that bridges frozen foundation representations with efficient dense optimization. First, DMap extracts dense multi-view correspondences from the latent features of a frozen multi-view backbone, amortizing per-view representation computation so that per-pair decoding reduces to lightweight coarse feature matching and local convolutional refinement. Second,…",
+      "authors": [
+        "Xudong Jiang",
+        "Philipp Lindenberger",
+        "Paul-Edouard Sarlin",
+        "Silvano Galliani",
+        "Christoph Vogel",
+        "Sunghwan Hong"
+      ],
+      "published": "2026-12-21T18:50:25Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.35478v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 10,
+      "sections": [
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 35
+        }
+      ],
+      "has_code": true,
+      "first_seen": "2026-12-22T14:52:14.716722+00:00"
     },
     {
       "id": "2606.32036v1",
@@ -57218,6 +57719,196 @@
       "first_seen": "2026-12-21T16:44:20.042506+00:00"
     },
     {
+      "id": "2612.34987v1",
+      "title": "DUET: Separating Predictive Error and Observation Support in Dynamic Gaussian Splatting",
+      "abstract": "Dynamic Gaussian Splatting reconstructs time-varying scenes efficiently, but its renders do not indicate where predictions are likely to be inaccurate or where the training observations provide insufficient evidence. To study when the two failure modes separate and when they should be combined, we introduce DUET, a framework that attaches two post-hoc outputs to a frozen dynamic Gaussian reconstruction. One score estimates predictive error from model-derived uncertainty signals, and the other score measures observation support from training-view evidence. We evaluate each output against its corresponding task to understand whether predicting rendering error also reveals insufficient observat…",
+      "authors": [
+        "Annamalai Lakshmanan",
+        "Wojciech Samek",
+        "Olaf Hellwich"
+      ],
+      "published": "2026-12-21T15:12:56Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.34987v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 9,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 25
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 7
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-22T14:52:14.716722+00:00"
+    },
+    {
+      "id": "2612.34292v1",
+      "title": "HistGeo-SLAM: Reliable Historical Geometry Fusion for Underwater Gaussian Splatting SLAM",
+      "abstract": "Underwater scattering, attenuation, weak texture, and limited visibility make cross-view depth estimation unreliable, even when incremental tracking remains feasible. In Gaussian SLAM, inconsistent depths can leave gaps or duplicate surfaces. We present HistGeo-SLAM, a monocular underwater Gaussian splatting SLAM system that decouples pose updates from historical geometry fusion. An underwater-adapted MASt3R front end maintains camera poses and local depth, while a covisibility memory retrieves earlier keyframes for multi-view depth inference with an adapted \\OmegaModel{} model. The mapper aligns multi-view depth to the tracker scale and admits it only when confidence, cross-model depth agre…",
+      "authors": [
+        "Xuanwei An",
+        "Dezhong Chen",
+        "Xiaowei Zhou",
+        "Junyu Dong"
+      ],
+      "published": "2026-12-21T08:37:34Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.34292v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 9,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 25
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 7
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-22T14:52:14.716722+00:00"
+    },
+    {
+      "id": "2612.34088v1",
+      "title": "Stable but Wrong: Revisiting Flow Matching Uncertainty in Autonomous Driving",
+      "abstract": "A generative driving planner can repeatedly propose the same unsafe maneuver. What can a single generation trace tell us about this risk? We show that equivalent representations can reverse the correlation between velocity variation and predictive dispersion. Even a complete trace incurs a minimax error of 29.29% for rank identification in a Gaussian family, where one directional derivative resolves the ambiguity. We recover representation-invariant prediction revisions and differentiate a physical safety margin to estimate local violation probability. At matched clearances in 798 nuPlan scenes, the Jacobian estimator reduces Brier loss from 0.2186 with a fixed scale to 0.1932. Across 35,154…",
+      "authors": [
+        "Zhiguo Zhao"
+      ],
+      "published": "2026-12-21T06:01:21Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.34088v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 9,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-22T14:52:14.716722+00:00"
+    },
+    {
+      "id": "2612.33815v1",
+      "title": "Progressive 4D Gaussian Splatting for Dynamic Scene Rendering",
+      "abstract": "4D Gaussian Splatting (4DGS) has achieved high photorealistic representation and impressive rendering speed for dynamic scene reconstruction. However, existing 4DGS-based methods are designed for fixed-rate representations, which prevents transmission for on-demand applications unless multiple rate-specific models are generated. In this paper, we propose Prog4DGS, a post-hoc framework that converts pretrained 4DGS representations into a single progressive representation, enabling flexible rate-quality control across multiple operating points. Prog4DGS achieves this by decomposing Gaussians into a compact base layer and successive enhancement layers, enabling progressive transmission of the r…",
+      "authors": [
+        "Jiacong Chen",
+        "Xipeng Fan",
+        "Qingyu Mao",
+        "Shuai Liu",
+        "Xiandong Meng",
+        "Fanyang Meng"
+      ],
+      "published": "2026-12-21T01:31:32Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.33815v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 9,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 25
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 7
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-22T14:52:14.716722+00:00"
+    },
+    {
+      "id": "2612.33737v1",
+      "title": "FlowFloor: Flow Matching with Informed Initial Distribution and Curriculum Learning for VLSI Floorplanning",
+      "abstract": "We introduce FlowFloor, a flow matching framework for constrained VLSI floorplanning that jointly generates block positions and shapes. By constructing an instance-informed source distribution that directly encodes design constraints and connectivity, FlowFloor learns straighter transport trajectories and requires fewer integration steps than uninformative priors. Crucially, since this straightness persists during training, single-step estimates of the final layout remain reliable, enabling a staged curriculum that directly optimizes differentiable physical-design objectives. Ablations confirm that this informed prior substantially outperforms Gaussian and uniform baselines. Pairing the rapi…",
+      "authors": [
+        "Miquel Alberti-Binimelis",
+        "Pablo Agustin Martin-Torres",
+        "Yilihamujiang Yimamu",
+        "Emanuele Parisi",
+        "Jose Fernando Nuñez",
+        "Blanca Llauradó"
+      ],
+      "published": "2026-12-20T23:30:52Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.33737v1",
+      "categories": [
+        "cs.LG",
+        "cs.AR"
+      ],
+      "relevance_score": 9,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        }
+      ],
+      "has_code": true,
+      "first_seen": "2026-12-22T14:52:14.716722+00:00"
+    },
+    {
+      "id": "2612.33696v1",
+      "title": "MPGS-SLAM: Robust Metric Gaussian Splatting SLAM from a Single Plenoptic Camera",
+      "abstract": "Metric scale is what monocular SLAM lacks, and the usual remedy requires a second device. A focused plenoptic camera delivers images and decoded metric depth maps, yet the systems built on it stop at sparse odometry, and Gaussian splatting SLAM, which delivers dense and renderable maps, has no metric scale from a single camera. We present MPGS-SLAM, the first online metric Gaussian splatting SLAM for a single focused plenoptic camera. The plenoptic depth enters a metric bundle adjustment, a learned dense bundle adjustment with the depth as metric anchors, so poses and map are metric in every stage, and one scale per keyframe stops the depth's errors from bending the trajectory. This holds on…",
+      "authors": [
+        "Qing Cheng",
+        "Binyu Fang",
+        "Clemens Heckmann",
+        "Julian J. Zirbel",
+        "Aymeric Fleith",
+        "Daniel Cremers"
+      ],
+      "published": "2026-12-20T22:14:45Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.33696v1",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "relevance_score": 9,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 25
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 7
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-22T14:52:14.716722+00:00"
+    },
+    {
       "id": "2606.31680v1",
       "title": "ShellMaker: Language-Guided Exterior Completion under Structural Constraints",
       "abstract": "Despite advances in indoor scene generation, synthesizing coherent building exteriors consistent with generated interiors remains largely unexplored. Existing methods can generate floor plans and wall layouts but typically stop at a structural shell, lacking stylistically consistent facades and roofs. Completing these exteriors is challenging because the footprint, wall geometry, and opening semantics must remain fixed-constraints that unconstrained generative models often violate. We introduce ShellMaker, a language-guided exterior completion framework that operates under these structural constraints. Given a building scaffold and a text style prompt, ShellMaker generates a complete exterio…",
@@ -62518,6 +63209,91 @@
       ],
       "has_code": true,
       "first_seen": "2026-12-21T16:44:20.042506+00:00"
+    },
+    {
+      "id": "2612.35292v1",
+      "title": "FlowCloth: Real-Time Cloth State Estimation for Robotic Manipulation via Conditional Flow Matching",
+      "abstract": "Closed-loop cloth manipulation needs the full 3D state of the cloth, including its self-occluded layers, from a single depth view at camera rate. Diffusion-based estimators can represent this ambiguity, but their iterative sampling is too slow for control. We present FlowCloth, a 4-step conditional flow-matching estimator that predicts the full cloth mesh from a partial point cloud. On the test set of the TRTM dataset, with the same architecture and data, it is more accurate than its diffusion counterpart and 25x faster. This dataset targets crumpled cloth. We complement it with 11k simulated table-top folds, which lower the folded-corner error of FlowCloth and of the TRTM GNN by more than 1…",
+      "authors": [
+        "Carlos Jiménez-Farfán",
+        "Irene Garcia-Camacho",
+        "Jay Kamat",
+        "Júlia Borràs"
+      ],
+      "published": "2026-12-21T17:29:28Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.35292v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "relevance_score": 8,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 25
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-22T14:52:14.716722+00:00"
+    },
+    {
+      "id": "2612.35100v1",
+      "title": "CodecSplat: Exploiting Video-Coding References for Online Dynamic Gaussian Splatting",
+      "abstract": "Online dynamic scene reconstruction updates a 3D Gaussian scene frame by frame from multi-view videos under a tight per-frame time budget. At each frame, it must decide which Gaussians to update, how existing Gaussians move, and how new Gaussians are initialized. We observe that video codecs already answer these questions in 2D: when compressing a frame, a codec records which blocks cannot be predicted from earlier frames, where each block moved from, and which earlier content it refers to. Since multi-view videos are usually transmitted in compressed form, this information is available at decoding time with almost no extra computation. We present CodecSplat, which turns these codec records …",
+      "authors": [
+        "Hao Feng",
+        "Jingyu Hu",
+        "Ka-Hei Hui",
+        "Kun Zhou",
+        "Ruihui Li",
+        "Zhengzhe Liu"
+      ],
+      "published": "2026-12-21T16:08:04Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.35100v1",
+      "categories": [
+        "cs.CV",
+        "cs.CG"
+      ],
+      "relevance_score": 8,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 25
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-22T14:52:14.716722+00:00"
+    },
+    {
+      "id": "2612.34513v1",
+      "title": "Sensitivity-Guided Knot Allocation for Compact 2D Gaussian Video",
+      "abstract": "Storage limits video dataset scaling. We propose a compact 2D Gaussian video representation and a budget-constrained construction method for dataset compaction. Our main contributions are (1) a representation with a variable number of temporal control points (knots) for each Gaussian attribute trajectory and (2) a method that allocates knots under a per-video storage budget using rendering-sensitivity-weighted approximation-error reduction per additional byte. Experiments on UVG and UVG-VCM show a favorable trade-off between reconstruction quality and storage cost relative to the baselines at the evaluated low storage ratios. On our reconstructed UVG-VCM videos, frozen SAM2.1 achieves mask-p…",
+      "authors": [
+        "Ryohei Goto",
+        "Hiroaki Santo",
+        "Shunsuke Saruwatari",
+        "Takuya Fujihashi"
+      ],
+      "published": "2026-12-21T10:55:55Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.34513v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 8,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 25
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-22T14:52:14.716722+00:00"
     }
   ]
 }
