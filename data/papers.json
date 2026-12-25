@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-24T14:43:35.005812+00:00",
-  "total": 2137,
-  "new_this_run": 23,
+  "last_updated": "2026-12-25T14:37:00.783936+00:00",
+  "total": 2155,
+  "new_this_run": 18,
   "papers": [
     {
       "id": "2610.07652v1",
@@ -1339,6 +1339,38 @@
       "first_seen": "2026-12-23T14:43:35.326241+00:00"
     },
     {
+      "id": "2612.41040v1",
+      "title": "Manicraft: Agentic Manipulation of Articulated Objects",
+      "abstract": "Learning to manipulate articulated objects requires diverse data that couple hand motion, contact, and part articulation. Capturing such data requires physical objects, human demonstrations, and 3D annotation or reconstruction, and the captured motion must be retargeted and tracked before it can be executed in physics simulation. Agentic coding is emerging as an approach to synthetic data generation, with recent methods constructing articulated 3D assets as executable programs that an agent iteratively runs and revises. We present Manicraft, an agentic framework that extends this approach from asset construction to hand-object interaction, synthesizing manipulation episodes from simulation-r…",
+      "authors": [
+        "Fernando Julio Cendra",
+        "Shangzhe Wu",
+        "Gül Varol"
+      ],
+      "published": "2026-12-24T14:20:46Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.41040v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 22,
+      "sections": [
+        {
+          "id": "3B_articulation",
+          "label": "3B · Articulation & Joints",
+          "color": "#EF4444",
+          "score": 110
+        },
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 9
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-25T14:37:00.783936+00:00"
+    },
+    {
       "id": "2606.30608v2",
       "title": "UnfoldArt: Zero-Shot Recovery of Full Articulated 3D Objects from Text or Image",
       "abstract": "Articulated 3D objects are essential for interactive environments in embodied AI, robotics, and virtual reality, but reconstructing their structure and motion from sparse observations remains challenging. Existing approaches remain largely constrained by lack of supervised data or lack the priors needed to reliably recover articulation, hidden geometry, and internal object structure. We present the first debate-driven agentic approach to articulated 3D object reconstruction from text or image inputs that both grounds articulation reasoning in concrete motion and exposes the occluded geometry revealed under articulation. High-level agents reason about object semantics and motion using knowled…",
@@ -1911,6 +1943,44 @@
       ],
       "has_code": false,
       "first_seen": "2026-12-22T14:52:14.716722+00:00"
+    },
+    {
+      "id": "2612.40948v1",
+      "title": "SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation",
+      "abstract": "Vision-language-action (VLA) models and visuomotor policies have advanced robot manipulation, yet their generalization to unseen environments remains limited by the lack of environment diversity in training data. Real-world data collection is costly, while existing synthetic data generation approaches often struggle to simultaneously achieve environment diversity, visual realism, scalability, and efficiency. We introduce SplatWorlds, a generative robot data engine built on 3D Gaussian Splatting (3DGS) world model that efficiently scales visual environment diversity. Our key insight is to decouple static visual environments from dynamic robot-object interactions. SplatWorlds automatically gen…",
+      "authors": [
+        "Wenzhi He",
+        "Yang Li"
+      ],
+      "published": "2026-12-24T13:06:26Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.40948v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "relevance_score": 21,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 72
+        },
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 14
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-25T14:37:00.783936+00:00"
     },
     {
       "id": "2606.31993v1",
@@ -3173,6 +3243,60 @@
       ],
       "has_code": false,
       "first_seen": "2026-12-22T14:52:14.716722+00:00"
+    },
+    {
+      "id": "2612.40699v1",
+      "title": "LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning",
+      "abstract": "Simulation is to physical AI what a coding environment is to software agents: the place where ideas are run, tested, and improved. Its value depends on whether what a robot learns in simulation still works on real hardware, and that depends on whether the simulator captures the physics and sensing each task relies on. We present LitchiCore, the engine and development harness behind the Litchi simulators, built on two ideas. First, physics is task-oriented: for each task, we identify the physical mechanisms it requires, reuse the solvers that already model them, and add only what is missing. Second, every model is grounded in a real-to-sim-to-real loop: human demonstrations and sensor recordi…",
+      "authors": [
+        "Jiankun Zhong",
+        "Kexu Li",
+        "Tianyu Xin",
+        "Wanqi Zhong",
+        "Jiakang Jin",
+        "Fanghao Li"
+      ],
+      "published": "2026-12-24T09:59:30Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.40699v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 19,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 99
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-25T14:37:00.783936+00:00"
+    },
+    {
+      "id": "2612.40245v1",
+      "title": "Accelerating the Loop-Constrained Articulated Body Algorithm with Local Constraint Embedding",
+      "abstract": "Gears and four-bar linkages impose local kinematic constraints, while contact with the ground can couple joints across an entire robot. This work introduces LCE-LCABA, a recursive forward dynamics algorithm that combines local constraint embedding (LCE) with the loop-constrained articulated body algorithm (LCABA). We derive the recursion from Gauss' principle of least constraint on a tree of aggregate links. Independent coordinates within each aggregate link satisfy the embedded constraints by construction. The same recursion enforces long-range constraints implicitly through proximal iterations and propagates the resulting inertial couplings within and between aggregate links. Across 35 sce…",
+      "authors": [
+        "Ajay Suresha Sathya",
+        "Justin Carpentier"
+      ],
+      "published": "2026-12-24T03:33:14Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.40245v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 19,
+      "sections": [
+        {
+          "id": "3B_articulation",
+          "label": "3B · Articulation & Joints",
+          "color": "#EF4444",
+          "score": 100
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-25T14:37:00.783936+00:00"
     },
     {
       "id": "2607.03819v1",
@@ -11493,6 +11617,43 @@
       ],
       "has_code": false,
       "first_seen": "2026-12-24T14:43:35.005812+00:00"
+    },
+    {
+      "id": "2612.39800v1",
+      "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
+      "abstract": "Recent advances in 3D generation have enabled high-quality object synthesis, yet most generated assets remain static, limiting their use in physical simulation and embodied learning. A simulation-ready articulated asset must specify not only its geometry and appearance, but also how its components are organized, how they move, and which physical properties govern their interactions. Existing approaches often recover articulation after geometry generation or represent geometric parts and kinematic links at the same granularity, making it difficult to preserve fine details while maintaining a compact physical structure. We present a bottom-up autoregressive framework that models fine-grained g…",
+      "authors": [
+        "Xinyu Lian",
+        "Jian Mao",
+        "Wanshui Gan",
+        "Jinghao Yan",
+        "Kaixu Chen",
+        "Manwen Liao"
+      ],
+      "published": "2026-12-23T19:00:03Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.39800v1",
+      "categories": [
+        "cs.CV",
+        "cs.GR",
+        "cs.RO"
+      ],
+      "relevance_score": 14,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 54
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 7
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-25T14:37:00.783936+00:00"
     },
     {
       "id": "2607.01367v1",
@@ -24702,6 +24863,37 @@
       ],
       "has_code": true,
       "first_seen": "2026-12-24T14:43:35.005812+00:00"
+    },
+    {
+      "id": "2612.41138v1",
+      "title": "C$^3$Splat: Causal Cross-View Compression for Feed-Forward 3D Gaussian Splatting",
+      "abstract": "Recent feed-forward 3D Gaussian Splatting (3DGS) compression methods achieve substantial rate-distortion gains over directly compressing large sets of unordered Gaussian primitives by coding multi-view intermediate features. However, these view-wise latent streams are still entropy-coded independently, underexploiting cross-view redundancy and its strong dependence on inter-view geometry. To address this, we introduce C$^3$Splat, a Causal Cross-view Compression framework for feed-forward 3DGS, in which each view's entropy model is conditioned on previously decoded views and decoder-available geometry. C$^3$Splat aligns decoded reference features to the current view using predicted depth and …",
+      "authors": [
+        "Jiazhen Dong",
+        "Lei Liu"
+      ],
+      "published": "2026-12-24T15:38:20Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.41138v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 12,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 21
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-25T14:37:00.783936+00:00"
     },
     {
       "id": "2606.31921v1",
@@ -44893,6 +45085,151 @@
       "first_seen": "2026-12-24T14:43:35.005812+00:00"
     },
     {
+      "id": "2612.41311v1",
+      "title": "PHYSCAST: Accurate and Efficient Neural Simulation for Rigid Bodies",
+      "abstract": "Neural simulators have emerged as a promising direction for physical AI, but existing approaches typically predict the motion of dense surface points autoregressively. In this paper, we introduce PHYSCAST: a simple, flexible, and general framework for accurate and efficient neural simulation of rigid bodies. To enforce rigidity, PHYSCAST directly predicts the SE(3) motion of each object, so that all of its surface points move together as a coherent whole. We also predict all future frames simultaneously, without relying on error-prone motion histories. Extensive experiments on four MOVi datasets and two articulated-body datasets demonstrate substantial improvements in terms of both accuracy …",
+      "authors": [
+        "Dhrubo Saha",
+        "Chuanxia Zheng"
+      ],
+      "published": "2026-12-24T17:40:13Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.41311v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-25T14:37:00.783936+00:00"
+    },
+    {
+      "id": "2612.40954v1",
+      "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
+      "abstract": "Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets. Improving efficiency requires a systematic understanding of execution costs and bottlenecks. Yet existing evaluations (1) lack comparable measurement, (2) overlook co-execution interference between high-level policies and low-level control, and (3) often use inference metrics as a proxy for task-level efficiency. As a result, published efficiency numbers are hard to compare and hide control delays and task costs. We present EmbodiedPerf, a benchmark suite and methodology for comparable, interference-aware, and task-grounded efficiency evaluation. I…",
+      "authors": [
+        "Yichong Zhang",
+        "Jiayi Qian",
+        "Yanxiang Zhu",
+        "Zizhuo Wang",
+        "Jason Jabbour",
+        "Zishen Wan"
+      ],
+      "published": "2026-12-24T13:13:48Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.40954v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-25T14:37:00.783936+00:00"
+    },
+    {
+      "id": "2612.40650v1",
+      "title": "PanoDPG: Decoupled Pose and Geometry Estimation for High-Resolution Panoramic 3D Reconstruction",
+      "abstract": "Panoramic imagery captures 360-degree scene context for applications such as robotics and virtual reality. However, its wide field of view limits local detail at low resolution, making high-resolution inputs important for accurate, high-fidelity 3D reconstruction. Feed-forward panoramic 3D reconstruction becomes computationally expensive at high resolution, especially when pose estimation and dense geometry reconstruction share global interactions. Our key observation is that geometry benefits from higher resolution, while pose accuracy peaks at moderate resolutions. This motivates task-specific processing for pose and geometry. We propose PanoDPG, a dual-branch framework that performs globa…",
+      "authors": [
+        "Jing Ou",
+        "Zidong Cao",
+        "Liaoyuan Fan",
+        "Shuai Zhang",
+        "Mengrui Yin",
+        "Dongli Wu"
+      ],
+      "published": "2026-12-24T09:18:34Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.40650v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 42
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-25T14:37:00.783936+00:00"
+    },
+    {
+      "id": "2612.39900v1",
+      "title": "SpecGS: Frequency-Spatial Support Coupled Gaussian Splatting for Memory-Efficient Large-Scale Scene Reconstruction",
+      "abstract": "Despite the success of 3D Gaussian Splatting (3DGS) in real-time rendering, reconstructing large-scale urban scenes remains challenging. Due to the inherent low-pass nature of Gaussian primitives, capturing high-frequency details (e.g., sharp edges and intricate textures) typically requires excessive primitive densification. Consequently, many existing methods rely on multi-GPU training or scene partitioning to scale reconstruction. We propose SpecGS, a 3DGS framework that improves scalability through frequency-guided Gaussian adaptation. SpecGS estimates Gaussian-level high-frequency evidence from image-space frequency responses and couples it with spatial-support regulation and densificati…",
+      "authors": [
+        "Changbai Li",
+        "Shuo Yang",
+        "Huobin Tan",
+        "Linlin Yang",
+        "Kaiyao Zhu",
+        "Tongfei Chen"
+      ],
+      "published": "2026-12-23T19:47:18Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.39900v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 14
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-25T14:37:00.783936+00:00"
+    },
+    {
+      "id": "2612.39875v1",
+      "title": "Quantized Tensor-Train Compressed Neural Operators for 3D Extended-Magnetohydrodynamics Simulation",
+      "abstract": "The sparsified time-dependent Fourier neural operator (STFNO) learns the time evolution of coupled multi-field systems of partial differential equations, such as the extended-magnetohydrodynamics equations solved by the fusion code NIMROD, with one small Fourier neural operator (FNO) block per governing equation. For 3D data, the spectral weights of each block nevertheless dominate the model size, because they grow with the cube of the number of Fourier modes and the square of the channel width. We propose two models that compress the operator of each block with a quantized tensor-train (QTT) decomposition: STFNO-QTT, which applies the QTT to the spectral weights, and ST-NO-QTT, which replac…",
+      "authors": [
+        "Kevin Acosta",
+        "Yingheng Tang",
+        "Zhe Bai",
+        "Yang Liu"
+      ],
+      "published": "2026-12-23T19:26:29Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.39875v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-25T14:37:00.783936+00:00"
+    },
+    {
       "id": "2606.31556v1",
       "title": "AugSplat: Radiance Field-Informed Gaussian Splatting for Sparse-View Settings",
       "abstract": "Generating high-quality novel views at real-time frame rates remains a central challenge in 3D vision, particularly in sparse-view scenarios. Neural radiance fields have demonstrated robust reconstruction from limited observations, but their reliance on volumetric rendering leads to high computational cost and slow inference. In contrast, Gaussian Splatting methods achieve real-time rendering through rasterization, but their optimization is highly sensitive to the quality of the initial geometry. This sensitivity becomes especially problematic in sparse-view settings, where limited observations often lead to incomplete or noisy point-cloud reconstructions. In this work, we present AugSplat, …",
@@ -59322,6 +59659,158 @@
       "first_seen": "2026-12-24T14:43:35.005812+00:00"
     },
     {
+      "id": "2612.41405v1",
+      "title": "Discriminative Flow Matching: A Teacher-Guided Feature Regularize",
+      "abstract": "We investigate whether a teacher-guided latent vector field can serve as a feature-space regularizer for discriminative visual representation learning. We introduce Discriminative Flow Matching (DFM), pairing a strongly augmented student representation with a weakly augmented exponential-moving-average (EMA) teacher representation. A conditional vector field is trained along linear interpolations between the two representations, while a sample-dependent scalar gate scales the predicted residual and an endpoint constraint couples the refined representation to the teacher target. The EMA teacher is used only during training, and on standard CIFAR-100 classification the auxiliary modules can be…",
+      "authors": [
+        "Om Govind Jha",
+        "Manoj Bamniya",
+        "Ayon Borthakur"
+      ],
+      "published": "2026-12-24T18:42:00Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.41405v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 9,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-25T14:37:00.783936+00:00"
+    },
+    {
+      "id": "2612.41122v1",
+      "title": "HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model",
+      "abstract": "Gaussian Splatting (GS) enables SLAM systems to construct dense maps with high-quality rendering, but balancing localization accuracy, rendering quality, and computational efficiency remains challenging. Classical sparse SLAM provides efficient localization but limited geometric priors for Gaussian mapping, while learning-based dense visual estimation introduces substantial computational costs. Geometric foundation models (GFMs) offer an alternative by providing dense geometric priors through feed-forward inference. Therefore, we propose HyViGS-SLAM, an efficient hybrid GS-SLAM system that combines classical visual-inertial estimation with GFM in an asynchronous architecture. A classical vis…",
+      "authors": [
+        "Junxiang Pang",
+        "Lipu Zhou"
+      ],
+      "published": "2026-12-24T15:27:44Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.41122v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 9,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 25
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 7
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-25T14:37:00.783936+00:00"
+    },
+    {
+      "id": "2612.40989v1",
+      "title": "Correcting Stochastic Sampling in Coupled Flow Matching",
+      "abstract": "Coupling noise and data can straighten flow matching paths, yet the same operation changes the drift required for stochastic sampling. For linear interpolation from Gaussian noise, we characterize exactly when the standard velocity-to-score conversion preserves the flow marginals. Any strict reduction in mean squared pairing cost relative to independence violates this criterion. We derive a training-free correction from scale-wise moments of the flow and introduce PAIRADD, which estimates the correction with one extra velocity evaluation per sample. On two coupled Swiss roll models, PAIRADD recovers 72-77% of the reduction in squared maximum mean discrepancy achieved by numerical score trans…",
+      "authors": [
+        "Yingzhen Zhang"
+      ],
+      "published": "2026-12-24T13:46:36Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.40989v1",
+      "categories": [
+        "cs.LG",
+        "cs.CV"
+      ],
+      "relevance_score": 9,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-25T14:37:00.783936+00:00"
+    },
+    {
+      "id": "2612.40687v1",
+      "title": "Compact and Unified Feed-Forward 4D Gaussian Splatting",
+      "abstract": "4D Gaussian Splatting (4DGS) enables high-fidelity reconstruction and real-time rendering of dynamic scenes. Despite advances in feed-forward methods that avoid costly per-scene optimization, producing compact, spatiotemporally consistent representations of long multi-view sequences remains challenging. We present a pose-free, feed-forward framework that reconstructs a unified, compact 4D Gaussian representation from unposed videos captured by static, synchronized cameras. First, we introduce an autoregressive reconstruction scheme that combines efficient chunk-wise processing with reference and previous-chunk memories maintained in a key--value (KV) cache. These memories promote spatial and…",
+      "authors": [
+        "Minseo Lee",
+        "Joonhyuk Park",
+        "Byeonghyeon Lee",
+        "Minhyeok Roh",
+        "Bongho Lee",
+        "Joonsoo Kim"
+      ],
+      "published": "2026-12-24T09:47:39Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.40687v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 9,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 25
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 7
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-25T14:37:00.783936+00:00"
+    },
+    {
+      "id": "2612.40339v1",
+      "title": "Motion from Doppler: Evaluating and Correcting Vehicle Motion in Dynamic Gaussian Splatting of Driving Scenes",
+      "abstract": "Dynamic Gaussian splatting reconstructs driving scenes that re-render convincingly, yet the reconstructed vehicles do not necessarily move correctly. On OmniHD-Scenes, three recent self-supervised methods achieve up to 29.9 dB PSNR on held-out frames while moving vehicles at only 1-17% of the ground-truth speed. The error remains hidden because a monocular camera can barely observe motion along its line of sight and held-out frames lie between training frames, which bound the position error. We evaluate motion causally: a reconstruction built from 3 s of history must extrapolate the next 1.9 s, so velocity errors become position errors that images cannot hide. This exposes a second problem: …",
+      "authors": [
+        "Jianyu Wang",
+        "Junchen Liu",
+        "Yinhe Li",
+        "Xuyuan Lin",
+        "Zeyu Li",
+        "Mingxuan Song"
+      ],
+      "published": "2026-12-24T05:22:03Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.40339v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 9,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 25
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 7
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-25T14:37:00.783936+00:00"
+    },
+    {
       "id": "2606.31680v1",
       "title": "ShellMaker: Language-Guided Exterior Completion under Structural Constraints",
       "abstract": "Despite advances in indoor scene generation, synthesizing coherent building exteriors consistent with generated interiors remains largely unexplored. Existing methods can generate floor plans and wall layouts but typically stop at a structural shell, lacking stylistically consistent facades and roofs. Completing these exteriors is challenging because the footprint, wall geometry, and opening semantics must remain fixed-constraints that unconstrained generative models often violate. We introduce ShellMaker, a language-guided exterior completion framework that operates under these structural constraints. Given a building scaffold and a text style prompt, ShellMaker generates a complete exterio…",
@@ -64761,6 +65250,76 @@
       ],
       "has_code": false,
       "first_seen": "2026-12-24T14:43:35.005812+00:00"
+    },
+    {
+      "id": "2612.40864v1",
+      "title": "Semantic-ATDOM: Open-Vocabulary Semantic Active TDOM Generation from UAV Imagery",
+      "abstract": "Near real-time semantic TDOM (True Digital Orthophoto Map) generation from UAV imagery is crucial for disaster response, demanding active, low-latency processing during image acquisition. We present Semantic-ATDOM, a novel framework that actively generates semantic 2D panoramic maps via integrating online SfM, incremental 3D Gaussian Splatting (3DGS) optimization, and 2D open-vocabulary segmentation. Specifically, we enhance incremental 3D Gaussian optimization with a hierarchical structure, propagating pixel-wise semantic labels from foundation models to 3D Gaussians via reliability-weighted mapping. To address inconsistent cross-view semantic labels, we introduce a multi-view fusion mechan…",
+      "authors": [
+        "Wanyun Li",
+        "Zipeng Xu",
+        "Shiquan Liu",
+        "Yifei Yu",
+        "Tengfei Wang",
+        "Zongqian Zhan"
+      ],
+      "published": "2026-12-24T12:05:47Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.40864v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 8,
+      "sections": [
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 14
+        },
+        {
+          "id": "3A_scene_layout",
+          "label": "3A · Scene Layout",
+          "color": "#3B82F6",
+          "score": 10
+        },
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 5
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-25T14:37:00.783936+00:00"
+    },
+    {
+      "id": "2612.40013v1",
+      "title": "Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion",
+      "abstract": "Simulation offers scalable demonstrations for precision insertion, but vision-language-action (VLA) policies fine-tuned on them face two sim-to-real gaps, namely an appearance gap and an in-hand offset that long parts amplify until insertion fails. An intuitive fix rotates the gripper to align the part with the socket. However, it fails even in simulation, since the rotated gripper is out-of-distribution. Grasp randomization requires new training data and retraining, and in simulation its success drops to 34% at a $45^\\circ$ in-hand tilt, beyond the randomized range. We propose Virtual Hand, which requires neither. As in twin-mediated observation, a digital twin reconstructed from estimated …",
+      "authors": [
+        "Kai Pei",
+        "Jiaqi Shan",
+        "Boyu Yang",
+        "Chencheng Wu",
+        "Siqi Zhang",
+        "Jiakang Wang"
+      ],
+      "published": "2026-12-23T21:39:52Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.40013v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 8,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 27
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-25T14:37:00.783936+00:00"
     }
   ]
 }
