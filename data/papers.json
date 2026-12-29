@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-28T17:36:33.027645+00:00",
-  "total": 2155,
-  "new_this_run": 0,
+  "last_updated": "2026-12-29T15:40:51.369666+00:00",
+  "total": 2179,
+  "new_this_run": 24,
   "papers": [
     {
       "id": "2610.07652v1",
@@ -2219,6 +2219,35 @@
       ],
       "has_code": false,
       "first_seen": "2026-12-08T19:24:38.153483+00:00"
+    },
+    {
+      "id": "2612.43279v1",
+      "title": "Value Sim-to-Real: Simulation Values for Efficient Real-World RL",
+      "abstract": "Real-world reinforcement learning (RL) is a promising approach for advancing robotic manipulation, but how to obtain informative and robust reward signals remains a central challenge. Recent works have explored reward models trained on real robotic data to enable efficient real-world RL. However, this formulation can be expensive and infeasible due to the high-dimensional state space and its dependence on high-quality human data collection or annotation. In this paper, we propose Value Sim-to-Real (VSR), a novel framework that learns state-value functions in simulation to provide dense reward guidance for real-world RL. Specifically, VSR employs a systematic data generation pipeline to train…",
+      "authors": [
+        "Weijun Dong",
+        "Yilin Wang",
+        "Jiawei Fu",
+        "Yuchen Zhou",
+        "Henrik I. Christensen",
+        "Zhao-Heng Yin"
+      ],
+      "published": "2026-12-27T06:32:23Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.43279v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 20,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 108
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-29T15:40:51.369666+00:00"
     },
     {
       "id": "2607.02156v1",
@@ -7220,6 +7249,41 @@
       "first_seen": "2026-12-18T13:43:06.406848+00:00"
     },
     {
+      "id": "2612.44617v1",
+      "title": "Parts by Boundaries: Native Part-Aware 3D Generation with Seg-Voxel Representation",
+      "abstract": "Recent 3D generative models produce high-quality assets but typically treat objects as monolithic shapes. Existing part-aware approaches address this limitation through external segmentation, predefined layouts, or additional planning, leaving shape generation and part discovery largely decoupled. In this work, we propose a native part-aware 3D generation framework that models inter-part separation instead of explicit part assignments. Our key observation is that recovering part structure does not require explicit part assignments over the entire shape; it is sufficient to identify the interfaces where contacting parts should be separated. We therefore cast part decomposition as a local boun…",
+      "authors": [
+        "Junlin Hao",
+        "Jiatong Xia",
+        "Xibin Song",
+        "Senbo Wang",
+        "Zongming Guo",
+        "Pan Ji"
+      ],
+      "published": "2026-12-28T10:37:41Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.44617v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 15,
+      "sections": [
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 56
+        },
+        {
+          "id": "3B_articulation",
+          "label": "3B · Articulation & Joints",
+          "color": "#EF4444",
+          "score": 10
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-29T15:40:51.369666+00:00"
+    },
+    {
       "id": "2606.31101v1",
       "title": "Efficient Sim-to-Real Transfer of World-Action Models from Synthetic Priors",
       "abstract": "Bridging the sim-to-real gap is a core challenge in deploying learned manipulation policies. Sim-to-real learning is attractive because it can replace expensive real robot demonstrations with scalable synthetic data, yet world-action models have not previously been shown to transfer from simulation to real robotic manipulation. We study whether a world-action model can be trained from synthetic priors and deployed zero-shot in the real world. To this end, we build upon Cosmos Policy, a video diffusion model adapted for visuomotor control. We construct simulation environments with extensive domain randomization and generate demonstrations using the AnyTask motion planning pipeline. We evaluat…",
@@ -11654,6 +11718,96 @@
       ],
       "has_code": false,
       "first_seen": "2026-12-25T14:37:00.783936+00:00"
+    },
+    {
+      "id": "2612.44088v1",
+      "title": "BEHAVIOR Humanoid: A Large-scale Loco-manipulation Simulation Benchmark for Whole-body Intelligence",
+      "abstract": "Many everyday tasks in human environments require coordinated whole-body motion of legs and hands. Humanoid robots are well suited to these tasks because their embodiment fits spaces and objects designed for humans. Humanoid policies are evolving rapidly, but progress on whole-body tasks is challenging to measure without a common benchmark. Simulation has become a standard tool for benchmarking robot policies at scale, yet existing large-scale benchmarks mainly target tabletop arms and wheeled mobile manipulators. The few humanoid benchmarks cover only a handful of simple tasks with limited locomotion diversity, decouple upper- and lower-body control, or lack human whole-body demonstrations.…",
+      "authors": [
+        "Pengyu Mo",
+        "Po-Yun Cheng",
+        "Chao-Chin Cheng",
+        "Yu-Wei Lin",
+        "Junying Wang",
+        "Evans Han"
+      ],
+      "published": "2026-12-28T01:29:01Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.44088v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 14,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 63
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-29T15:40:51.369666+00:00"
+    },
+    {
+      "id": "2612.43639v1",
+      "title": "PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps",
+      "abstract": "Vision-language-action models (VLAs) often struggle with precise manipulation because image observations do not directly provide the metric 3D geometry of the physical environment. We introduce PointmapVLA, the first VLA pretrained at scale with robot-centric pointmaps for joint 3D spatial understanding and robot control. Because pretrained VLM backbones lack a prior for interpreting pointmaps, we jointly pretrain on pointmap-augmented robot demonstrations and 3D spatial VQA, supervising 3D grounding, metric localization, and spatial relation reasoning alongside action prediction. To support this pretraining, we construct a pointmap-paired corpus of 210.3K robot demonstrations and 10.7M 3D s…",
+      "authors": [
+        "Dongyoon Hwang",
+        "Dongjin Kim",
+        "Byungkun Lee",
+        "Kyungmin Lee",
+        "Dohyun Lee",
+        "Hojoon Lee"
+      ],
+      "published": "2026-12-27T14:31:21Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.43639v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "relevance_score": 14,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 63
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-29T15:40:51.369666+00:00"
+    },
+    {
+      "id": "2612.43411v1",
+      "title": "From VLA to WAM: Rethinking Hardware Architecture Design for Embodied AI",
+      "abstract": "Embodied AI is emerging as a key enabler of intelligent systems that interact with the physical world. As embodied AI evolves from vision-language-action (VLA) models to world-action models (WAMs), an important architectural question arises: which hardware architecture could remain effective as these workloads evolve? In this paper, we characterize six VLAs and nine WAMs on two generations of mobile SoCs, Nvidia Jetson AGX Orin and Thor. Despite their diverse inference workflows, both model families exhibit predominantly memory-bound execution due to limited weight reuse in their dominant matrix multiplications. We further reveal that the asymmetric scaling of embodied AI models and hardware…",
+      "authors": [
+        "Zeyu Guo",
+        "He Zhu",
+        "Yihang Fu",
+        "Yilai Chen",
+        "Hao Lou",
+        "Zihan Liu"
+      ],
+      "published": "2026-12-27T09:56:14Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.43411v1",
+      "categories": [
+        "cs.AR",
+        "cs.LG"
+      ],
+      "relevance_score": 14,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 63
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-29T15:40:51.369666+00:00"
     },
     {
       "id": "2607.01367v1",
@@ -17913,6 +18067,120 @@
       ],
       "has_code": false,
       "first_seen": "2026-12-24T14:43:35.005812+00:00"
+    },
+    {
+      "id": "2612.45387v1",
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+      "abstract": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly couple coordination with joint action generation. In this paper, we introduce a multi-robot manipulation framework built on the principle of Look Ahead Together, Act Locally. Our method separates coordination from control through a shared predictive Brain and individual Action Experts. Given all robots' observations and a language instruction, the Brain learns…",
+      "authors": [
+        "Yu-Yang Sheng",
+        "Chang-Hsun Wu",
+        "Kuei-Chun Wang",
+        "Hung-Kai Chung",
+        "Sheng-Yu Huang",
+        "Chi-Pin Huang"
+      ],
+      "published": "2026-12-28T18:59:09Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.45387v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "relevance_score": 13,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 54
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-29T15:40:51.369666+00:00"
+    },
+    {
+      "id": "2612.44705v1",
+      "title": "RoboFlywheel: Towards a Data-Centric Foundation for Embodied AI",
+      "abstract": "As embodied intelligence cycles through new model architectures and training paradigms, one question remains fundamental: what makes embodied data effective? We present RoboFlywheel, an open, reproducible, and continuously evolving data-centric foundation for embodied AI research. It aggregates over 156,500 hours of multi-source embodied data, including 11,179.94 hours of exclusive data contributed by eight leading industry partners, and characterizes its diversity across embodiments, tasks, scenes, skills, and collection modalities. A modular processing framework standardizes action representations, cleans trajectories, attaches semantic annotations, scores quality, and composes filtering a…",
+      "authors": [
+        "Bo Zhao",
+        "Chaojian Li",
+        "Cong Yan",
+        "Ding Pan",
+        "Feiran Wu",
+        "Gen Li"
+      ],
+      "published": "2026-12-28T11:45:26Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.44705v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 13,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 54
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-29T15:40:51.369666+00:00"
+    },
+    {
+      "id": "2612.44596v1",
+      "title": "RoboNCAP: Would Your Robot Brake for a Hand? Contact, Recovery and Indirect Risk in Robot Manipulation",
+      "abstract": "A robot can finish a task by pushing past a hand. It can also turn on a stove without touching the hand resting on the burner. We introduce RoboNCAP, a simulation protocol that adapts three ideas from automotive safety assessment to manipulation: standardized encounters, paired controls and a rating limited by the weakest area. We ask whether a robot brakes for a hand, resumes work after the hand leaves, and avoids hazards mediated by objects or appliances. In RoboNCAP Mini, all 594 eligible path encounters across eight unshielded vision-language-action policies involved contact; we attributed 590 to the robot. With a distance brake, the two policies tested had no attributable contacts in 27…",
+      "authors": [
+        "Hai Yang",
+        "Anqing Jiang",
+        "Wenliang Su",
+        "Han Wang",
+        "Shuo Wang",
+        "Yang Chen"
+      ],
+      "published": "2026-12-28T10:14:20Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.44596v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 13,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 54
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-29T15:40:51.369666+00:00"
+    },
+    {
+      "id": "2612.44311v1",
+      "title": "Collaborative Human-Robot Manipulation for Composite Layup Applications",
+      "abstract": "Composite layup, in which fiber-reinforced adhesive sheets are applied to molds, is a labor-intensive manufacturing process requiring precise material handling to prevent wrinkles and misalignment. Complex mold geometries further complicate the task, requiring coordinated sheet support as contact and attachment conditions evolve during manual pressing. This paper presents a collaborative human-robot manipulation framework for composite layup using mobile manipulators. The proposed dual-mode control architecture supports cooperative transportation that accounts for obstacles and stress, followed by layup operations involving tacky contacts. During transportation, control barrier functions enf…",
+      "authors": [
+        "Burak Aksoy",
+        "John Wen"
+      ],
+      "published": "2026-12-28T06:12:26Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.44311v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 13,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 54
+        }
+      ],
+      "has_code": true,
+      "first_seen": "2026-12-29T15:40:51.369666+00:00"
     },
     {
       "id": "2606.31109v1",
@@ -24894,6 +25162,36 @@
       ],
       "has_code": false,
       "first_seen": "2026-12-25T14:37:00.783936+00:00"
+    },
+    {
+      "id": "2612.44926v1",
+      "title": "Kinvas: Grounding World Action Models with Kinematic Canvases",
+      "abstract": "World action models (WAMs) predict future observations alongside the actions that induce them, yet they typically learn joint-to-pixel mappings purely from appearance without explicit 3D spatial grounding. A robot, however, already knows its own kinematics, and its camera parameters can be readily calibrated. We introduce Kinvas-WAM, which exploits this self-knowledge by rendering the robot's geometry and camera viewing rays into image space as a kinematic canvas, predicted jointly with future observations and actions. This canvas bridges action and observation spaces: predicting the wrist-camera canvas visually draws the action in pixels, while decoupling active robot motion from passive sc…",
+      "authors": [
+        "Weirong Chen",
+        "Duncan Frost",
+        "Henry Howard-Jenkins",
+        "Stefan Popov",
+        "Oscar Mañas",
+        "Hauke Strasdat"
+      ],
+      "published": "2026-12-28T14:34:38Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.44926v1",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "relevance_score": 12,
+      "sections": [
+        {
+          "id": "3B_articulation",
+          "label": "3B · Articulation & Joints",
+          "color": "#EF4444",
+          "score": 50
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-29T15:40:51.369666+00:00"
     },
     {
       "id": "2606.31921v1",
@@ -45230,6 +45528,94 @@
       "first_seen": "2026-12-25T14:37:00.783936+00:00"
     },
     {
+      "id": "2612.45318v1",
+      "title": "ABot-Sim 0: From Sim-Ready 3D Assets to Real-World Robotic Manipulation",
+      "abstract": "Learning manipulation policies that generalize across objects and environments requires diverse interaction data at scale. Real-world data collection is costly due to the substantial robot time, skilled labor, and repeated scene setup involved. Simulation offers a scalable alternative through the reuse and reconfiguration of virtual environments, but effective policy transfer depends on how well these environments capture task-relevant visual and physical characteristics. We introduce Abot Sim 0, a unified simulation platform for robotic manipulation that integrates interactive environment construction, scalable demonstration generation, and policy evaluation. We construct objects and indoor…",
+      "authors": [
+        "Yumin Liu",
+        "Zeyu Shen",
+        "Zhiming Sun",
+        "Luyang Tang",
+        "Zijian Wang",
+        "Xu Yan"
+      ],
+      "published": "2026-12-28T18:29:30Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.45318v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-29T15:40:51.369666+00:00"
+    },
+    {
+      "id": "2612.45080v1",
+      "title": "In-Space Servicer Reinforcement Learning Locomanipulation: Simulation Training and Ground Testing",
+      "abstract": "Space robotic assembly and servicing are crucial capabilities for creating and maintaining in-space infrastructure for sustained operations on-orbit and for exploration of other celestial bodies such as the Moon. There is flight heritage for space robotic assembly/servicing, but largely these operations have been in conjunction with astronaut operational time and ground support through teleoperation. This paper explores training reinforcement learning policies in simulation to control an example servicing spacecraft's free-flying motion and robotic manipulation in parallel. These policies are experimentally evaluated using a planar free-flying servicer platform on a ground testbed, with perf…",
+      "authors": [
+        "Samantha Chapin",
+        "Anthony Iannuzzi",
+        "Roxana Leontie",
+        "Matthew D. Brunner",
+        "Katherine McBryan",
+        "Bryan Pat Hoskins"
+      ],
+      "published": "2026-12-28T16:07:02Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.45080v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "eess.SY"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-29T15:40:51.369666+00:00"
+    },
+    {
+      "id": "2612.44077v1",
+      "title": "SimFoundry: Closed-Loop Simulation Generation with Embodied Program Validation",
+      "abstract": "Scaling bimanual robotic manipulation requires large-scale action trajectories, yet collecting such data is costly. Existing simulation pipelines rely on labor-intensive asset annotation lacking manipulation semantics, while LLM-generated task programs frequently fail during physical execution, incurring substantial iterative simulation-debugging overhead. To address these issues, we present SimFoundry, a closed-loop simulation generation framework that integrates automated manipulation-semantic asset construction with embodied program validation. Starting from RGB observations, SimFoundry reconstructs simulation-ready 3D assets and predicts manipulation semantics, including contact regions …",
+      "authors": [
+        "Wei Liu",
+        "Jiaqi Cheng",
+        "Zhaoren Zhou",
+        "Shangze Li",
+        "Chuancheng Shi"
+      ],
+      "published": "2026-12-28T01:14:50Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.44077v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-29T15:40:51.369666+00:00"
+    },
+    {
       "id": "2606.31556v1",
       "title": "AugSplat: Radiance Field-Informed Gaussian Splatting for Sparse-View Settings",
       "abstract": "Generating high-quality novel views at real-time frame rates remains a central challenge in 3D vision, particularly in sparse-view scenarios. Neural radiance fields have demonstrated robust reconstruction from limited observations, but their reliance on volumetric rendering leads to high computational cost and slow inference. In contrast, Gaussian Splatting methods achieve real-time rendering through rasterization, but their optimization is highly sensitive to the quality of the initial geometry. This sensitivity becomes especially problematic in sparse-view settings, where limited observations often lead to incomplete or noisy point-cloud reconstructions. In this work, we present AugSplat, …",
@@ -49880,6 +50266,104 @@
       ],
       "has_code": true,
       "first_seen": "2026-12-24T14:43:35.005812+00:00"
+    },
+    {
+      "id": "2612.45341v1",
+      "title": "VAMANA4D: Compact 4D Gaussian Splatting from Casual Videos",
+      "abstract": "We present VAMANA4D, a feed-forward 4D Gaussian splatting method that converts an unposed casual video into a compact representation averaging 4.3MB (16Mbps). Existing methods face a trade-off. Per-scene optimization produces high-quality results but takes several minutes to hours, while feed-forward methods are fast but produce large representations that are difficult to store and stream. To bridge this gap, we encode a scene as a bitstream of triplanes, anchors, and MLPs. We propose a tracked bounding box that aligns dynamic triplanes so standard video codecs can compress them efficiently. The bitstream is decoded into Gaussians for interactive 4D playback on a phone. To better evaluate 4D…",
+      "authors": [
+        "Vinayak Gupta",
+        "Dae Yeol Lee",
+        "Ashish Tiwari",
+        "Guan-Ming Su",
+        "Jia-Bin Huang"
+      ],
+      "published": "2026-12-28T18:40:53Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.45341v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 10,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 7
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-29T15:40:51.369666+00:00"
+    },
+    {
+      "id": "2612.44226v1",
+      "title": "HiFiNVS: High-Fidelity Novel View Synthesis from Unposed Images",
+      "abstract": "Feed-Forward Novel View Synthesis from unposed images has recently benefited from pretrained visual geometry models, which provide strong camera and dense geometry priors for Gaussian reconstruction. Nevertheless, the resulting Gaussian predictions can remain inconsistent across views, while errors in the estimated cameras often lead to ghosting and blurred details. We introduce HiFiNVS, a backbone-agnostic NVS framework that exploits predicted geometry not only for reconstruction, but also to establish explicit cross-view constraints for feature adaptation and camera refinement. Specifically, our Reprojection-Grounded Graph Attention constructs a patch graph by reprojecting 3D points across…",
+      "authors": [
+        "Xin Zhang",
+        "Anpei Chen",
+        "Jincheng Xiong",
+        "Pinxuan Dai",
+        "Zhanhua Zhang",
+        "Shuaiying Hou"
+      ],
+      "published": "2026-12-28T04:26:15Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.44226v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 10,
+      "sections": [
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 35
+        },
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 5
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-29T15:40:51.369666+00:00"
+    },
+    {
+      "id": "2612.44141v1",
+      "title": "LFPV2: Adaptive Light Field Primitive for Generalized Novel View Synthesis",
+      "abstract": "This work presents an improved Light Field Primitive (LFP) framework, dubbed LFP V2, for novel view synthesis. LFP represents scenes with differentiable primitives in 4D ray space using a few shared two-plane atlases, but lacks per-primitive adaptivity in both ray-space parameterization and view-dependent contribution: atlas orientations are fixed by the training-view distribution and shared across many primitives, making them suboptimal for individual primitives; and a primitive's compositing contribution is not explicitly modulated by the query direction, which can cause artifacts commonly encountered in image-based rendering. LFP V2 introduces per-primitive adaptivity in both aspects: it …",
+      "authors": [
+        "Liang Chen",
+        "Jiahui Ning",
+        "Xun Jiang",
+        "Yi Bin",
+        "Pengpeng Zeng",
+        "Xing Xu"
+      ],
+      "published": "2026-12-28T02:44:52Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.44141v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 10,
+      "sections": [
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 35
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-29T15:40:51.369666+00:00"
     },
     {
       "id": "2606.32036v1",
@@ -59811,6 +60295,218 @@
       "first_seen": "2026-12-25T14:37:00.783936+00:00"
     },
     {
+      "id": "2612.45194v1",
+      "title": "Tailrace: Severity-Conditioned Heavy-Tailed Flow Matching for Probabilistic Forecasting of Extreme Troughs in Sleep EEG",
+      "abstract": "Generative forecasters for rare events are often given extra structure, such as a topological description of the event, on the assumption that structure helps where data are scarce. We describe Tailrace, a probabilistic forecaster that omits this structure. It draws the severity of the coming extreme from a regression with a generalised Pareto tail, rescales the signal by that severity, and generates the path by conditional flow matching from Student-t noise. It is the topology-aware forecaster PHINN-2 with its persistent-homology skeleton removed, and it entered a pre-registered study of sleep electroencephalography (EEG) as an ablation. On 38,314 one-second forecasts from 131 participants …",
+      "authors": [
+        "Jayabrata Bhaduri",
+        "Emre Yusuf",
+        "Soham Santra"
+      ],
+      "published": "2026-12-28T17:26:46Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.45194v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "relevance_score": 9,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-29T15:40:51.369666+00:00"
+    },
+    {
+      "id": "2612.44729v1",
+      "title": "SemChartGS: Semantic Chart-Conditioned Reconstruction of Textured Mesh Assets from Gaussian Splatting",
+      "abstract": "Gaussian Splatting enables high-quality novel-view synthesis, but its unconnected primitives lack the face connectivity, UV coordinates, and texture maps required by standard mesh assets. Existing Gaussian-to-mesh methods recover increasingly accurate surfaces but do not jointly address compact, regular tessellation, UV parameterization, and explicit textures. This limitation stems from handling geometry, topology, UVs, and appearance separately, without a shared structure linking Gaussian evidence to mesh faces and texture domains. We therefore present SemChartGS, which reconstructs UV-textured mesh assets from calibrated multi-view images using a trained Gaussian Splatting representation. …",
+      "authors": [
+        "Junyi Zhang",
+        "Yuanchuan Wang",
+        "Qichao Wang",
+        "Min Zhang"
+      ],
+      "published": "2026-12-28T12:11:57Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.44729v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 9,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 25
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 7
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-29T15:40:51.369666+00:00"
+    },
+    {
+      "id": "2612.44502v1",
+      "title": "TAC-4DGS: Trajectory-Aware Compression for Rate-Distortion Optimized 4D Gaussian Splatting",
+      "abstract": "4D Gaussian Splatting (4DGS) enables real-time rendering of complex dynamic scenes with high fidelity, but its trajectory representation remains expensive to store. Recent rate-distortion optimized methods substantially reduce this cost, yet important dynamic components remain largely uncompressed. In particular, position wavelet approximation coefficients and rotation keyframes account for over 30% of the total bitstream. The key challenge is not simply to quantize these trajectory attributes, but to first put them into a form that can be quantized effectively. In their native form, these signals carry structure that is benign for representation but detrimental to codebook learning: wavelet…",
+      "authors": [
+        "Stefan Schulz",
+        "Fernando Edelstein",
+        "Hannah Dröge",
+        "Reinhard Klein",
+        "Markus Plack"
+      ],
+      "published": "2026-12-28T08:46:41Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.44502v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 9,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 25
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 7
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-29T15:40:51.369666+00:00"
+    },
+    {
+      "id": "2612.44466v1",
+      "title": "Structure over Appearance: Label-Efficient Pretraining for Neural Radiance Fields",
+      "abstract": "Labels for 3D object detection are expensive, and self-supervised pretraining on neural radiance fields can reduce the number of labels needed. NeRF-MAE, a masked autoencoder for radiance fields, reconstructs occupancy and color with equal weight, although the two signals carry different information: occupancy describes the geometric structure of a scene, and color describes its appearance. We study how the color loss should be weighted when pretraining an encoder for detection. We vary only this weight and find that a low color weight early in pretraining yields representations that transfer better with few labels. With 10% of the Front3D labels (twelve scenes), a constant color weight of 0…",
+      "authors": [
+        "Kohsuke Ide",
+        "Ryousuke Yamada",
+        "Yue Qiu",
+        "Yoshihiro Fukuhara",
+        "Hirokatsu Kataoka",
+        "Yutaka Satoh"
+      ],
+      "published": "2026-12-28T08:24:10Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.44466v1",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "relevance_score": 9,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-29T15:40:51.369666+00:00"
+    },
+    {
+      "id": "2612.44019v1",
+      "title": "Layer-Based Gaussian Splatting with 3D Error Guidance for Sparse-View CT Reconstruction",
+      "abstract": "This work presents a geometry-aware, layer-based Gaussian Splatting approach for sparse-view CT reconstruction. Existing Gaussian-based methods typically rely on a single dense initialization followed by local refinement through 2D projection gradients and density control. However, in sparse-view settings, this 2D supervisory signal is under-determined, often leading to 3D structural misalignment and overfitting to observed views. To address this, we propose an additive reconstruction approach that progressively builds the volumetric representation through successive layers of Gaussian primitives, imposing a coarse-to-fine structural bias. By leveraging the known scanner geometry, we back-pr…",
+      "authors": [
+        "Artem Merinov",
+        "Xia Li",
+        "Alessandro Torcinovich",
+        "Oswald Lanz"
+      ],
+      "published": "2026-12-27T23:19:57Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.44019v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 9,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 25
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 7
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-29T15:40:51.369666+00:00"
+    },
+    {
+      "id": "2612.43488v1",
+      "title": "BOLDFlow: Network-Level Recovery of fMRI Connectivity from EEG via Conditional Flow Matching",
+      "abstract": "Functional connectivity (FC) analyses operate on correlations between regional blood-oxygen-level-dependent (BOLD) signals, but estimating them requires functional magnetic resonance imaging (fMRI). Inferring fMRI-like connectivity from scalp electroencephalography (EEG) could broaden access, yet per-region regressors and joint mean-squared-error decoders collapse toward the conditional mean, discarding the residual cross-region covariance. We present BOLDFlow, which models the conditional distribution of parcellated BOLD activity using conditional flow matching with a learned EEG-conditioned source. Sampled trajectories retain the model's residual cross-region covariance, while repeated dra…",
+      "authors": [
+        "Andrea Protani",
+        "Riccardo Taiello",
+        "Paolo Cacace",
+        "Marc Molina Van Den Bosch",
+        "Miguel A. Gonzalez Ballester",
+        "Luigi Serio"
+      ],
+      "published": "2026-12-27T12:11:58Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.43488v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "relevance_score": 9,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-29T15:40:51.369666+00:00"
+    },
+    {
+      "id": "2612.43481v1",
+      "title": "Off-Support Geometry of Few-Step Diffusion and Flow Matching",
+      "abstract": "Score-based diffusion and Gaussian flow matching achieve strong fidelity, yet few-step generation produces off-support geometric artifacts. Even with exact vector fields and small terminal noise, samples bridge modes, web junctions, and plug cavities. Unifying diffusion denoising and flow-matching Euler steps, we show posterior covariance governs off-support distortion and black-box detection. Empty-ball large deviations reveal exponential cavity amplification under posterior splitting, while multi-step Euler analysis on symmetric modes proves a quadratic step-count barrier in the gap-to-noise ratio. We separate smooth, branching, and disconnected regimes and prove a density-ratio identity f…",
+      "authors": [
+        "Ziqi Zhao",
+        "Chuanzheng Shi",
+        "Yu Chen",
+        "Qingjian Ni"
+      ],
+      "published": "2026-12-27T12:05:12Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.43481v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "relevance_score": 9,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-29T15:40:51.369666+00:00"
+    },
+    {
       "id": "2606.31680v1",
       "title": "ShellMaker: Language-Guided Exterior Completion under Structural Constraints",
       "abstract": "Despite advances in indoor scene generation, synthesizing coherent building exteriors consistent with generated interiors remains largely unexplored. Existing methods can generate floor plans and wall layouts but typically stop at a structural shell, lacking stylistically consistent facades and roofs. Completing these exteriors is challenging because the footprint, wall geometry, and opening semantics must remain fixed-constraints that unconstrained generative models often violate. We introduce ShellMaker, a language-guided exterior completion framework that operates under these structural constraints. Given a building scaffold and a text style prompt, ShellMaker generates a complete exterio…",
@@ -65320,6 +66016,34 @@
       ],
       "has_code": false,
       "first_seen": "2026-12-25T14:37:00.783936+00:00"
+    },
+    {
+      "id": "2612.43532v1",
+      "title": "FARVLA: A Force-Aligned Real2Sim2Real Pipeline with Residual Reinforcement Learning for Force-Aware VLA Models",
+      "abstract": "Force-aware vision-language-action (VLA) models learn contact-rich manipulation from demonstrations, but collecting additional real-world interactions for reinforcement learning (RL) is costly. Training in simulation offers a way to refine these policies, yet discrepancies between simulated and real force feedback hinder transfer. We present FARVLA, a Real2Sim2Real framework that trains a gated residual policy entirely in simulation. We replay real demonstrations in simulation and train domain-specific encoders to predict future real forces and align trends across paired trajectories. A force-conditioned VLA is then adapted using demonstrations from both domains and frozen during residual tr…",
+      "authors": [
+        "Jiawei Gu",
+        "Yao Li",
+        "Shikun Lyu",
+        "Yuxuan Xiao",
+        "Yanyong Zhang"
+      ],
+      "published": "2026-12-27T13:15:58Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.43532v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 8,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 27
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-29T15:40:51.369666+00:00"
     }
   ]
 }
