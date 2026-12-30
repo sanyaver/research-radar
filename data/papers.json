@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-29T15:40:51.369666+00:00",
-  "total": 2179,
-  "new_this_run": 24,
+  "last_updated": "2026-12-30T14:56:43.516754+00:00",
+  "total": 2196,
+  "new_this_run": 17,
   "papers": [
     {
       "id": "2610.07652v1",
@@ -11810,6 +11810,37 @@
       "first_seen": "2026-12-29T15:40:51.369666+00:00"
     },
     {
+      "id": "2612.46116v1",
+      "title": "Separating Look-Alike Places and Aligning Revisits in Feed-Forward 3D Reconstruction",
+      "abstract": "Robots and augmented reality systems need 3D maps that keep distinct places separate and align multiple visits to the same place. These goals are difficult to achieve in environments with repeated layouts, such as hotels with nearly identical rooms. Feed-forward reconstruction models that associate frames by appearance can merge distinct rooms even when given every video frame. Visual odometry can distinguish those rooms by tracking motion between them, but accumulated drift can misalign repeated visits to the same room. We introduce Odo3R, an Odometry-guided method for feed-forward 3D Reconstruction that learns to reconcile these cues. We estimate visual odometry on overlapping windows of c…",
+      "authors": [
+        "Yi Huang",
+        "Yao Zhu"
+      ],
+      "published": "2026-12-29T07:29:47Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.46116v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 14,
+      "sections": [
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 49
+        },
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 10
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-30T14:56:43.516754+00:00"
+    },
+    {
       "id": "2607.01367v1",
       "title": "Simulation Based Reward Function Validation for Multi-Agent On Orbit Inspection",
       "abstract": "A proposed method for the control of groups of inspection spacecraft is Multi-Agent Reinforcement Learning (MARL). While MARL has already been employed for this purpose in previous work, the reward functions used focus on reaching a finite set of predetermined inspection points around the target. In this work, we study and develop a generalized reward function for the MARL inspection task informed by the analysis of 3D reconstructions of inspected objects in orbit. Because the reward function is generalized such that any number of images at arbitrary locations may evaluated, we also allow trained agents to have complete control over when images are collected. With this approach, we gather in…",
@@ -18181,6 +18212,97 @@
       ],
       "has_code": true,
       "first_seen": "2026-12-29T15:40:51.369666+00:00"
+    },
+    {
+      "id": "2612.46910v1",
+      "title": "RoboX: Scaffolding End-to-End Training for Robot Manipulation Agents",
+      "abstract": "Frontier vision-language models (VLMs) such as GPT-6-Astra can now select visual targets and generate end-effector poses from fresh observations. A key question is how to organize physical interaction so this capability executes reliably and improves via end-to-end reinforcement learning (RL). Policy-code scaffolds such as CaP-X delegate grounding and control to specialist models and motion primitives, leaving key decisions outside the VLM and end-to-end learning. Digital scaffolds such as Codex and Claude Code keep these decisions in the model, but coding-oriented execution causes failures and long trajectories that hinder RL. We introduce RoboX, a robot manipulation scaffold designed for e…",
+      "authors": [
+        "Zixing Lei",
+        "Pei Lin",
+        "Haoyang Li",
+        "Anzhe Chen",
+        "Yichen Li",
+        "Gengze Zhou"
+      ],
+      "published": "2026-12-29T16:38:38Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.46910v1",
+      "categories": [
+        "cs.AI",
+        "cs.RO"
+      ],
+      "relevance_score": 13,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 54
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-30T14:56:43.516754+00:00"
+    },
+    {
+      "id": "2612.46574v1",
+      "title": "RegICL: In-Context Robot Learning with Region-Level Retrieval",
+      "abstract": "In-context robot policies adapt to new tasks by conditioning on retrieved demonstrations, without parameter updates. Whole-image retrieval, however, does not indicate which object to manipulate or where it is. We present RegICL, which adds object bounding boxes to a retrieval-augmented vision-language-action policy in two ways: box-aware retrieval ranks demonstrations by image and box distance, and text boxes give the object locations in the policy input. We evaluate on held-out tasks in LIBERO and in position-randomised scenes with duplicate targets and similar distractors. With ground-truth boxes, RegICL raises success over an image-only baseline from 1.9% to 15.5% in scenes with seven or …",
+      "authors": [
+        "Ningwei Bai",
+        "Zonghao Yan",
+        "Jiarui Li",
+        "Liuhaichen Yang",
+        "Bojun Long",
+        "Hanbo Ma"
+      ],
+      "published": "2026-12-29T13:22:13Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.46574v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "relevance_score": 13,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 54
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-30T14:56:43.516754+00:00"
+    },
+    {
+      "id": "2612.46234v1",
+      "title": "Recursive Sim-to-Real: Co-Evolving a Simulator and a Policy through Physical Self-Improvement",
+      "abstract": "Reinforcement learning (RL) is cheap in simulation, but its result is judged on the real robot. The sim-to-real gap is difficult to close because a policy can learn to exploit small errors in the simulator. To narrow this gap, we study how the simulator and the policy co-evolve. Recursive Sim-to-Real (RS2R) alternates between two parameter spaces. In the policy space, it trains a residual policy on a reference trajectory by safe RL in the current simulator. In the simulation space, it keeps the played trajectories fixed and re-fits the simulator's physical parameters to what the robot did. New rounds start from the best behavior that the robot has shown. We test RS2R on a bimanual robot with…",
+      "authors": [
+        "Hanjiang Hu",
+        "Silong Yong",
+        "Cheng Yang",
+        "Menglei Chai",
+        "Spencer Ma",
+        "Bowei Li"
+      ],
+      "published": "2026-12-29T08:58:25Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.46234v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 13,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 54
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-30T14:56:43.516754+00:00"
     },
     {
       "id": "2606.31109v1",
@@ -25192,6 +25314,35 @@
       ],
       "has_code": false,
       "first_seen": "2026-12-29T15:40:51.369666+00:00"
+    },
+    {
+      "id": "2612.46211v1",
+      "title": "StrokeForm: Semantic Co-Speech Gesture Generation with Kinematically Grounded Motion Tokens",
+      "abstract": "Semantic co-speech gestures can take different forms even when they express the same meaning. For example, a speaker can indicate \"left\" with an extended index finger or an open hand. Generating either gesture requires coordinating the intended form with the relevant moment in speech. We present StrokeForm, a framework that connects language-based gesture planning to motion generation through kinematically grounded motion tokens. An adapted language model links a gesture form to a linguistic trigger, and a scheduler places the stroke peak within the trigger span. Users can also specify gesture events directly. A grounded tokenizer maps supported arm configurations, palm orientations, and han…",
+      "authors": [
+        "Jingchuan Hu",
+        "Hongyun Yu",
+        "Gaige Wang",
+        "Jianchuan Chen",
+        "Zhiwen Chen",
+        "Chengfei Lv"
+      ],
+      "published": "2026-12-29T08:43:20Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.46211v1",
+      "categories": [
+        "cs.GR"
+      ],
+      "relevance_score": 12,
+      "sections": [
+        {
+          "id": "3B_articulation",
+          "label": "3B · Articulation & Joints",
+          "color": "#EF4444",
+          "score": 50
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-30T14:56:43.516754+00:00"
     },
     {
       "id": "2606.31921v1",
@@ -45616,6 +45767,184 @@
       "first_seen": "2026-12-29T15:40:51.369666+00:00"
     },
     {
+      "id": "2612.46877v1",
+      "title": "Aligned by Default, Divergent on Request:Human LLM Judgments of Social Touch for Embodied AI",
+      "abstract": "Embodied AI agents must decide when and how to touch people. An explicit request for touch expresses a person's preference but does not make every form of touch appropriate. We investigated whether large language models (LLMs) adjust their social touch judgments in response to such requests in the same way humans do. We compared judgments from 400 Japanese-speaking adults and eight LLMs across 40 scenarios varying in interpersonal relationship, emotional state, and interaction setting. Eight candidate agent behaviors, including a non-contact response, were evaluated with and without an explicit touch request. Without requests, LLM appropriateness ratings correlated strongly with human rating…",
+      "authors": [
+        "Hiroki Ishizuka",
+        "Chiaki Ishiguro"
+      ],
+      "published": "2026-12-29T16:15:34Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.46877v1",
+      "categories": [
+        "cs.HC",
+        "cs.RO"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-30T14:56:43.516754+00:00"
+    },
+    {
+      "id": "2612.46278v1",
+      "title": "Data Poisoning That Accelerates Hardware Fatigue in Data-Centric Robot Learning",
+      "abstract": "Robot learning pipelines increasingly rely on large-scale demonstration data aggregated from diverse sources, where task success is often the primary criterion for data validation and filtering. However, successful demonstrations can still encode physically costly execution patterns. We show that this creates a safety blind spot, where policies can complete tasks while systematically incurring hidden physical burden. To study this failure mode, we introduce Fatigue Injection, a diagnostic data-poisoning method that injects small, structured perturbations into successful demonstrations during data collection, targeting physical execution costs rather than task behavior. We quantify the result…",
+      "authors": [
+        "Jian Kim",
+        "Sinjae Kang",
+        "JaeHyeok Doo",
+        "Kimin Lee"
+      ],
+      "published": "2026-12-29T09:26:08Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.46278v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CR"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-30T14:56:43.516754+00:00"
+    },
+    {
+      "id": "2612.46125v1",
+      "title": "LumiField: Light Videos Like CG - Video Relighting with Surface-Aligned Irradiance Fields",
+      "abstract": "CG lighting offers explicit control over light position, color, intensity, and composition. Bringing this freedom to captured videos requires a condition that conveys how edited lights interact with scene geometry while preserving appearance and motion. We present LumiField, a video relighting framework built on surface-response conditioning and decoupled optimization. Its unified Light layer represents target illumination as the outgoing diffuse radiance $E/π$ of unit-albedo Lambertian surfaces, making spatial attenuation, color, and visibility explicit independently of surface reflectance. An independently supervised construction tower predicts this response from scene geometry and target …",
+      "authors": [
+        "Zhuocheng Li",
+        "Chunyue Ma",
+        "Fei Zhu",
+        "Meng Gai",
+        "Guoping Wang",
+        "Sheng Li"
+      ],
+      "published": "2026-12-29T07:37:49Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.46125v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.GR"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "4B_texturing",
+          "label": "4B · Texturing & Materials",
+          "color": "#F59E0B",
+          "score": 42
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-30T14:56:43.516754+00:00"
+    },
+    {
+      "id": "2612.45857v1",
+      "title": "ActRehearse: Training-Free Robot Manipulation Video Generation via Simulated Action Replay",
+      "abstract": "Pretrained video models offer a promising approach to modeling robot-environment interactions in embodied intelligence by synthesizing future scenes from robot actions. However, video models can generate visually plausible sequences with physically inconsistent robot-object interactions, while reconstruction-based simulation remains sensitive to errors in scene geometry and physical properties. We introduce ActRehearse, a framework that explicitly computes robot-object interactions during condition construction for video generation. It reconstructs a manipulation scene from an initial image and metric scene cues without predefined object assets, combining observation-based geometric fitting,…",
+      "authors": [
+        "Yilu Sun",
+        "Weicheng Fang",
+        "Chengbing Ying",
+        "Zaiyang Song",
+        "Nanfei Ye",
+        "Lingyi Du"
+      ],
+      "published": "2026-12-29T03:27:51Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.45857v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-30T14:56:43.516754+00:00"
+    },
+    {
+      "id": "2612.45783v1",
+      "title": "Simulation-free calibration for detecting common structure in correlation-based PCA",
+      "abstract": "Johnstone's finite-sample threshold is conservative when applied unchanged to correlation-based PCA. At nominal level 1%, the rank-correlation test rejected only 0-0.165% of independent null windows across 18 configurations. We retain the Tracy-Widom threshold's form but use $n_{\\mathrm{eff}}=w(1+3.581/K)$. A spectral moment identity motivates the $1/K$ form; the constant $3.581$ is empirical. At nominal 1%, realized levels across nine previously untested geometries ranged from 0.905% to 1.225% in the first validation run. On the reference grid at nominal $10^{-4}$, realized rank levels were $0.70$-$1.13$ times nominal. The correction avoids simulating a null threshold for every tested geome…",
+      "authors": [
+        "Albert Nasybullin",
+        "Artem Tuzov",
+        "Artem Mikhailin",
+        "Anna Gromova",
+        "Dmitrii Vizitei"
+      ],
+      "published": "2026-12-29T02:16:29Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.45783v1",
+      "categories": [
+        "stat.ME",
+        "cs.LG"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-30T14:56:43.516754+00:00"
+    },
+    {
+      "id": "2612.45777v1",
+      "title": "SurfInst-GS: Surface-Aligned Contrastive Instance Gaussian Splatting SLAM with Lightweight Semantic Purification and Multi-Plane Editing",
+      "abstract": "Real-time dense simultaneous localization and mapping (SLAM) with open-vocabulary 3D instance understanding and interactive editability remains challenging. Existing open-vocabulary 3D Gaussian Splatting (3DGS) systems either distill high-dimensional language features onto every Gaussian--causing severe memory overhead, cross-boundary feature bleed, and sub-2 FPS mapping--or rely on heavy multimodal large language models (MLLMs) offline. We present SurfInst-GS, a decoupled RGB-D 3DGS SLAM framework uniting surface-aligned instance mapping, lightweight semantic purification, and multi-plane editing. During online mapping at ~30 FPS, SurfInst-GS couples minimum-axis surface flatness regulariza…",
+      "authors": [
+        "Zhenzhong Cao",
+        "Chenyang Zhao",
+        "Yinuo Song",
+        "Jingtai Liu"
+      ],
+      "published": "2026-12-29T02:10:23Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.45777v1",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 14
+        }
+      ],
+      "has_code": true,
+      "first_seen": "2026-12-30T14:56:43.516754+00:00"
+    },
+    {
       "id": "2606.31556v1",
       "title": "AugSplat: Radiance Field-Informed Gaussian Splatting for Sparse-View Settings",
       "abstract": "Generating high-quality novel views at real-time frame rates remains a central challenge in 3D vision, particularly in sparse-view scenarios. Neural radiance fields have demonstrated robust reconstruction from limited observations, but their reliance on volumetric rendering leads to high computational cost and slow inference. In contrast, Gaussian Splatting methods achieve real-time rendering through rasterization, but their optimization is highly sensitive to the quality of the initial geometry. This sensitivity becomes especially problematic in sparse-view settings, where limited observations often lead to incomplete or noisy point-cloud reconstructions. In this work, we present AugSplat, …",
@@ -50364,6 +50693,40 @@
       ],
       "has_code": false,
       "first_seen": "2026-12-29T15:40:51.369666+00:00"
+    },
+    {
+      "id": "2612.46439v1",
+      "title": "Query-Based Flow Matching for Text-Guided Crowd Velocity Field Generation",
+      "abstract": "Animating crowds requires tools that allow designers to specify collective behavior quickly when given different scene layouts. Natural language is a promising control interface for this setting because it can express route-level intent at different granularities, from moving between regions to passing landmarks or changing flow near local scene structures. We study language-guided generation of group-level crowd velocity fields, which provide compact simulator-ready control signals. Existing text-driven methods commonly optimize such fields as dense two-channel images, but the dense objective does not explicitly prioritize spatially informative locations such as turns, bottlenecks, and obst…",
+      "authors": [
+        "Ziyi Chang",
+        "Julien Pettre"
+      ],
+      "published": "2026-12-29T11:42:01Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.46439v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.GR",
+        "cs.RO"
+      ],
+      "relevance_score": 10,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        },
+        {
+          "id": "3A_scene_layout",
+          "label": "3A · Scene Layout",
+          "color": "#3B82F6",
+          "score": 10
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-30T14:56:43.516754+00:00"
     },
     {
       "id": "2606.32036v1",
@@ -60507,6 +60870,88 @@
       "first_seen": "2026-12-29T15:40:51.369666+00:00"
     },
     {
+      "id": "2612.47173v1",
+      "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
+      "abstract": "For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of this field, by label noise, classifier-free guidance or compositional generation, move its endpoints off the training set? If every combined field gives all training examples positive weight, as under Gaussian label noise, then fixed positive mixtures and fixed affine combinations of two fields, guidance included, only change how often each example is returned; if a trained sampler copies less under them, the endpoint law of the exact flow does not account for it. Leaving the training set at cons…",
+      "authors": [
+        "Khoi Tran",
+        "Minh-Khang Tran",
+        "Minh-Hieu Duong"
+      ],
+      "published": "2026-12-29T18:54:34Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.47173v1",
+      "categories": [
+        "cs.LG",
+        "math.DS"
+      ],
+      "relevance_score": 9,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-30T14:56:43.516754+00:00"
+    },
+    {
+      "id": "2612.46178v1",
+      "title": "Extra Dimensions, Simpler Flows: Accelerating Flow Matching Training with Pretrained Visual Representations",
+      "abstract": "It is an effective strategy to accelerate the training of diffusion and flow-based generative models by jointly modeling image latent features and semantic representations extracted from pretrained vision encoders. However, stronger encoders do not always improve generation quality and can hinder optimization. We show that a semantic representation reduces velocity ambiguity only when it provides velocity-relevant information that is unavailable from the noisy image state, thereby distinguishing otherwise ambiguous velocity targets. Motivated by this insight, we propose Joint Semantic Flow Matching (JsFlow), which jointly transports the image state and semantic variables from multiple pretra…",
+      "authors": [
+        "Zhenyu Gu",
+        "Yubin Guo",
+        "Jiacheng Sun",
+        "Ping Luo",
+        "Hongyuan Zhang"
+      ],
+      "published": "2026-12-29T08:21:20Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.46178v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 9,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-30T14:56:43.516754+00:00"
+    },
+    {
+      "id": "2612.45441v1",
+      "title": "SurgFlow: Discrete-Continuous Flow Matching for Plausible Surgical Scene Graphs",
+      "abstract": "Surgical scene graphs pair categorical semantics with continuous spatial layout, yet the distribution over scenes has not been modeled, so no prior exists to sample, complete, or query. We introduce SurgFlow, a hybrid flow matching framework that natively generates semantics and geometry. Node and edge labels evolve under continuous-time Markov chains, bounding boxes follow optimal-transport paths from noise, and a joint graph transformer captures their dependencies. Giving each modality its own noising time replaces the probability path with a probability surface over the unit square. We prove that the resulting sampler transports noise to data along any monotone clock across this surface, …",
+      "authors": [
+        "Pietro Palombini",
+        "Azade Farshad",
+        "Nassir Navab",
+        "Yousef Yeganeh"
+      ],
+      "published": "2026-12-28T19:02:42Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.45441v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 9,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-30T14:56:43.516754+00:00"
+    },
+    {
       "id": "2606.31680v1",
       "title": "ShellMaker: Language-Guided Exterior Completion under Structural Constraints",
       "abstract": "Despite advances in indoor scene generation, synthesizing coherent building exteriors consistent with generated interiors remains largely unexplored. Existing methods can generate floor plans and wall layouts but typically stop at a structural shell, lacking stylistically consistent facades and roofs. Completing these exteriors is challenging because the footprint, wall geometry, and opening semantics must remain fixed-constraints that unconstrained generative models often violate. We introduce ShellMaker, a language-guided exterior completion framework that operates under these structural constraints. Given a building scaffold and a text style prompt, ShellMaker generates a complete exterio…",
@@ -66044,6 +66489,64 @@
       ],
       "has_code": false,
       "first_seen": "2026-12-29T15:40:51.369666+00:00"
+    },
+    {
+      "id": "2612.46507v1",
+      "title": "OGFlow: Observation-Guided Flow Matching for Fine-Grained Geometric Facial Editing",
+      "abstract": "Aesthetic procedure previews and portrait retouching call for edits, such as narrowing the nose or advancing the chin, that move a facial contour by only a few pixels. Classical warps follow the prescribed displacement but blur stretched texture; generative editors synthesise detail but may miss the target contour, and warp-then-refine methods decide per region, not per spatial scale, where the warped source can be trusted. We introduce OGFlow, a training-free method that casts facial geometry editing as an inverse problem under a prescribed deformation: each visible source pixel constrains the average colour over its deformed footprint in the edited image. The frequency responses of these f…",
+      "authors": [
+        "Mayur Deshmukh",
+        "Shreyas Sachan",
+        "Sidharth Nair",
+        "Shafee Hassan",
+        "Noshaba Cheema",
+        "Mohit Mendiratta"
+      ],
+      "published": "2026-12-29T12:36:41Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.46507v1",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ],
+      "relevance_score": 8,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 25
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-30T14:56:43.516754+00:00"
+    },
+    {
+      "id": "2612.45899v1",
+      "title": "Solver-Free Adaptive Mesh Generation via Solution-Aware Sizing",
+      "abstract": "Adaptive meshing improves finite element accuracy by concentrating elements where finer resolution matters most. Where refinement is needed depends on both geometry and boundary conditions, yet conventional methods often discover it through repeated PDE solves. We introduce Mesh Adaptation via Solution-Aware Sizing (MAAS), which jointly learns where to place sizing points and what local element size to assign to each point. Training their positions and sizes together through sizing-field reconstruction lets a fixed number of points capture localized refinement and transitions in element size. Given CAD geometry and boundary conditions, MAAS predicts the points and sizes in one pass, using a …",
+      "authors": [
+        "Luping Li",
+        "Xing Su",
+        "Zhongming Jin",
+        "Xian-Sheng Hua"
+      ],
+      "published": "2026-12-29T04:16:03Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.45899v1",
+      "categories": [
+        "cs.LG",
+        "cs.CE"
+      ],
+      "relevance_score": 8,
+      "sections": [
+        {
+          "id": "4A_topology",
+          "label": "4A · Clean Topology",
+          "color": "#F97316",
+          "score": 25
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2026-12-30T14:56:43.516754+00:00"
     }
   ]
 }
