@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-31T15:09:32.740104+00:00",
-  "total": 2221,
-  "new_this_run": 25,
+  "last_updated": "2027-01-01T15:40:52.311399+00:00",
+  "total": 2242,
+  "new_this_run": 21,
   "papers": [
     {
       "id": "2610.07652v1",
@@ -767,6 +767,41 @@
       ],
       "has_code": false,
       "first_seen": "2026-12-04T15:45:53.614845+00:00"
+    },
+    {
+      "id": "2612.50221v1",
+      "title": "FloorScape: Rich and Faithful 3D Indoor Scene Generation from Floorplans",
+      "abstract": "Generating 3D indoor scenes from floorplans has potential applications in interior design and embodied simulation. A faithful scene must follow the specified layout while also filling the space with rich, realistic contextual details. Existing approaches struggle to achieve both. Decomposition-based methods, which predict a layout and then generate or retrieve assets to place in it, yield sparse scenes with limited contextual details, while holistic methods, which generate entire scenes directly, struggle to follow complex layouts. A floorplan is only a partial specification of a scene: it specifies the spatial arrangement of annotated architectural elements and furniture, termed layout anch…",
+      "authors": [
+        "Liewen Liao",
+        "Luchao Wang",
+        "Yaohua Tang",
+        "Zhi Chen",
+        "Yaoming Wang",
+        "Jin Li"
+      ],
+      "published": "2026-12-31T10:47:21Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.50221v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 24,
+      "sections": [
+        {
+          "id": "3A_scene_layout",
+          "label": "3A · Scene Layout",
+          "color": "#3B82F6",
+          "score": 130
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 7
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2027-01-01T15:40:52.311399+00:00"
     },
     {
       "id": "2607.27749v1",
@@ -12093,6 +12128,63 @@
       "first_seen": "2026-12-30T14:56:43.516754+00:00"
     },
     {
+      "id": "2612.50051v1",
+      "title": "E3G: Efficient 3D Scene Generation via Consistent Equal-Area Panoramic Synthesis",
+      "abstract": "Realistic 3D environments with coherent spatial structure are central to immersive simulation and interactive exploration. Recent generative approaches leverage panoramic synthesis to provide broader scene coverage than perspective images, reducing ambiguities caused by limited fields of view. However, generating dense panoramic videos is computationally expensive, and cross-view consistency remains challenging. We present E3G, a framework for efficient, spatially consistent 3D scene generation. Given a partially observed scene and target camera poses, E3G directly synthesizes sparse panoramas at the requested viewpoints. Our key design is to jointly denoise these panoramas on a cylindrical …",
+      "authors": [
+        "Zhaopei Han",
+        "Xiaoyu Zhang",
+        "Xiaojun Xiang",
+        "Shuolin Xu",
+        "Feng Zhou",
+        "Jingjiao You"
+      ],
+      "published": "2026-12-31T08:30:30Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.50051v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 14,
+      "sections": [
+        {
+          "id": "3A_scene_layout",
+          "label": "3A · Scene Layout",
+          "color": "#3B82F6",
+          "score": 60
+        }
+      ],
+      "has_code": true,
+      "first_seen": "2027-01-01T15:40:52.311399+00:00"
+    },
+    {
+      "id": "2612.49995v1",
+      "title": "MemoWrist: Spatial Memory for Real-Time Robot Manipulation with a Single Wrist Camera",
+      "abstract": "Most vision-language-action (VLA) policies rely on external cameras for broad scene coverage, which assumes a fixed setup and limits deployment in unfamiliar and unstructured environments. While a single wrist camera removes this infrastructure requirement, its narrow field of view and frequent occlusions leave the policy without sufficient context to plan beyond the current view. We introduce MemoWrist, a fine-tuning and deployment framework based on the insight that scene context can persist in spatial memory even when it disappears from view. From a short wrist-camera scan before execution, MemoWrist constructs a 3D spatial memory that complements live wrist observations and supports acti…",
+      "authors": [
+        "Hsuan-I Ho",
+        "Can Zhang",
+        "Yu-Chiang Frank Wang",
+        "GimHee Lee"
+      ],
+      "published": "2026-12-31T07:42:43Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.49995v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "relevance_score": 14,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 63
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2027-01-01T15:40:52.311399+00:00"
+    },
+    {
       "id": "2607.01367v1",
       "title": "Simulation Based Reward Function Validation for Multi-Agent On Orbit Inspection",
       "abstract": "A proposed method for the control of groups of inspection spacecraft is Multi-Agent Reinforcement Learning (MARL). While MARL has already been employed for this purpose in previous work, the reward functions used focus on reaching a finite set of predetermined inspection points around the target. In this work, we study and develop a generalized reward function for the MARL inspection task informed by the analysis of 3D reconstructions of inspected objects in orbit. Because the reward function is generalized such that any number of images at arbitrary locations may evaluated, we also allow trained agents to have complete control over when images are collected. With this approach, we gather in…",
@@ -18555,6 +18647,88 @@
       ],
       "has_code": false,
       "first_seen": "2026-12-30T14:56:43.516754+00:00"
+    },
+    {
+      "id": "2612.51199v1",
+      "title": "FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins",
+      "abstract": "Interactive digital twins must remain faithful to the captured world, even under physics and object rearrangement. Yet existing methods alter the observed geometry and appearance, leave objects incomplete, or produce physically unstable scenes. We present FIRST, a framework that reconstructs faithful, photorealistic, and simulation-ready indoor digital twins from a single RGB video. Our key idea is to preserve observed surfaces while completing unseen regions consistently with their surroundings. We reconstruct instance-level meshes and Gaussian splats, and build a Structure Graph encoding physical relations between objects. Generative priors complete the unseen geometry, which we refine und…",
+      "authors": [
+        "Gyeongrak Choe",
+        "Yeonsoo Park",
+        "Jeonghwa Heo",
+        "Jonguk Cheon",
+        "H. Jin Kim",
+        "Youngseok Jang"
+      ],
+      "published": "2026-12-31T18:59:55Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.51199v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 13,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 54
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2027-01-01T15:40:52.311399+00:00"
+    },
+    {
+      "id": "2612.50153v1",
+      "title": "The Next Step in 3D Generation Post-Training",
+      "abstract": "Post-training has become an effective approach for aligning generative models with human preferences and task-specific objectives, yet its application to 3D generation remains limited. Existing methods primarily target text-to-3D generation, support only specific model architectures, and rely on insufficiently justified reward and rendering designs, often yielding marginal improvements at substantial training cost. To address these limitations, we introduce Next3DGen, a unified framework that takes the next step in 3D generation post-training by supporting both text-conditioned and image-conditioned generation post-training across single-stage and multi-stage models. We systematically invest…",
+      "authors": [
+        "Cao Duy",
+        "Hong-Phuc Lai",
+        "Anh Tran",
+        "Phong Nguyen"
+      ],
+      "published": "2026-12-31T09:54:52Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.50153v1",
+      "categories": [
+        "cs.CV",
+        "cs.GR",
+        "cs.RO"
+      ],
+      "relevance_score": 13,
+      "sections": [
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 56
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2027-01-01T15:40:52.311399+00:00"
+    },
+    {
+      "id": "2612.49609v1",
+      "title": "Online-Instant2DGS: Persistent, Oriented, and Transactional 2D Gaussian Splatting for High-Speed Online Surface Mapping",
+      "abstract": "A surface mapper can learn a new room and damage the one it just left in the same update. We present Online-Instant2DGS, a GPU engine for online surface reconstruction from posed RGB-D streams. On eight Replica scenes, Standard matches the 15 incremental steps of the 2DGS-SLAM mapper and runs 23.59$\\times$ faster (18.14 ms/frame). Fast adapts the budget to 3-9 steps and reaches 41.83$\\times$ (10.23 ms/frame). Both improve final depth accuracy, although immediate depth error rises by about 2 mm. We orient each disk toward its first observer and enforce one-sided visibility throughout mapping. Across six ScanNet and two Replica scenes, this reduces mean early-view drift by 55% under Standard a…",
+      "authors": [
+        "Junlin Dai"
+      ],
+      "published": "2026-12-31T02:28:18Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.49609v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 13,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 55
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2027-01-01T15:40:52.311399+00:00"
     },
     {
       "id": "2606.31109v1",
@@ -25659,6 +25833,122 @@
       ],
       "has_code": false,
       "first_seen": "2026-12-31T15:09:32.740104+00:00"
+    },
+    {
+      "id": "2612.50194v1",
+      "title": "EchoLoco: Adapting Kinematic Motion Planners to Pre-Trained Humanoid Whole-Body Controllers",
+      "abstract": "Pairing a kinematic motion planner trained on human motion data with a pre-trained whole-body tracking controller, or tracker, gives humanoids natural gaits, but the tracker does not execute the plan exactly. Their tracking errors accumulate into drift and differ between trackers. Existing remedies fine-tune the planner or the tracker with reinforcement learning (RL) in simulation for every new tracker, or rely on external localization. We present EchoLoco, which adapts a single planner to a given tracker without modifying either network. The planner is conditioned on the remaining heading and a bounded pose error and is trained on kinematic data alone, enabling natural pivot turns to a targ…",
+      "authors": [
+        "Siyuan Fan",
+        "Weijie Dong",
+        "Lijuan Ma",
+        "Xuefeng Lu",
+        "Fei Shi",
+        "Ling Liu"
+      ],
+      "published": "2026-12-31T10:22:59Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.50194v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 12,
+      "sections": [
+        {
+          "id": "3B_articulation",
+          "label": "3B · Articulation & Joints",
+          "color": "#EF4444",
+          "score": 50
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2027-01-01T15:40:52.311399+00:00"
+    },
+    {
+      "id": "2612.50049v1",
+      "title": "TTT-Scene: Persistent Scene Memory for Real-Time Interactive 4D Scene Generation",
+      "abstract": "Real-time interactive exploration from a reference image or video requires persistent scene memory to preserve generated content as the camera moves away and returns. Existing memory mechanisms can still alter previously generated objects, layouts, and appearances upon revisiting, even when relevant historical observations remain accessible. We introduce TTT-Scene, a scene memory method that combines persistent test-time training (TTT) states with retrieval-based history attention to retain details of generated scenes and dynamic subjects. TTT continually accumulates scene information in fixed-size states, while history attention retrieves earlier generated frames under a fixed budget based …",
+      "authors": [
+        "YiPeng Chen",
+        "Zhichao Ye",
+        "Xiaoyu Zhang",
+        "Donghui Shen",
+        "Chaoran Tian",
+        "Zhenzhou Fan"
+      ],
+      "published": "2026-12-31T08:27:36Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.50049v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 12,
+      "sections": [
+        {
+          "id": "3A_scene_layout",
+          "label": "3A · Scene Layout",
+          "color": "#3B82F6",
+          "score": 50
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2027-01-01T15:40:52.311399+00:00"
+    },
+    {
+      "id": "2612.49933v1",
+      "title": "KineBridge-WAM: Bridging 3D Scene Geometry with Robot Actions via Kinematic 3D Velocity for Occlusion-Robust World Action Models",
+      "abstract": "For manipulation, World Action Models (WAMs) reuse video diffusion priors to predict scene evolution together with executable robot actions. Recent geometry-aware WAMs incorporate 3D cues to enrich scene representations, yet inferring appropriate robot actions from incomplete scene geometry remains challenging under occlusion. Forward kinematics grounds actions in a shared 3D space with depth observations, offering a physically grounded basis for bridging scene geometry with robot actions. Building on this insight, we introduce KineBridge-WAM, a WAM trained in two stages that connects the visual-depth and action branches of a Mixture-of-Transformers (MoT) through a learnable scene-action bri…",
+      "authors": [
+        "Chupeng Liu",
+        "Jialin Liu",
+        "Zijun Qiu",
+        "Yinchen Tian",
+        "Yantong Hao",
+        "Runkai Zhao"
+      ],
+      "published": "2026-12-31T07:03:15Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.49933v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 12,
+      "sections": [
+        {
+          "id": "3B_articulation",
+          "label": "3B · Articulation & Joints",
+          "color": "#EF4444",
+          "score": 50
+        }
+      ],
+      "has_code": true,
+      "first_seen": "2027-01-01T15:40:52.311399+00:00"
+    },
+    {
+      "id": "2612.49794v1",
+      "title": "SparkVSR++: Interactive Video Super-Resolution via Adaptive Keyframe Propagation",
+      "abstract": "Diffusion-based video super-resolution (VSR) produces perceptually convincing results, yet users have little control over how this ill-posed problem is resolved. Our preliminary work, SparkVSR, allows users to restore or edit a few keyframes with any image model and propagates their content through the video using a keyframe-conditioned diffusion transformer. SparkVSR++ extends it along three axes: interactivity, automation and efficiency. SparkVSR-Pro combines a longer pixel-space training window with a flow-warping objective to extend anchor propagation and improve the perception--distortion trade-off. SparkVSR-Agent automates keyframe curation through a Planning--Execution--Reflection loo…",
+      "authors": [
+        "Jiongze Yu",
+        "Xiangbo Gao",
+        "Pooja Verlani",
+        "Akshay Gadde",
+        "Yilin Wang",
+        "Balu Adsumilli"
+      ],
+      "published": "2026-12-31T05:00:44Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.49794v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 12,
+      "sections": [
+        {
+          "id": "3B_articulation",
+          "label": "3B · Articulation & Joints",
+          "color": "#EF4444",
+          "score": 50
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2027-01-01T15:40:52.311399+00:00"
     },
     {
       "id": "2606.31921v1",
@@ -46454,6 +46744,200 @@
       "first_seen": "2026-12-31T15:09:32.740104+00:00"
     },
     {
+      "id": "2612.50116v1",
+      "title": "Learning transferable aerodynamic laws across heterogeneous flapping-wing platforms: from simulation to a dynamically scaled robotic wing",
+      "abstract": "Model-based control, estimation and design of flapping-wing robots require instantaneous aerodynamic force models, yet identifying one on a new platform demands intrusive force measurement in a controlled fluid, so experimental data are scarce where simulation is abundant. We study how to transfer a force model from simulation to a physical platform that shares the governing physics but differs in geometry, fluid medium, flapping frequency (${\\sim}100\\times$) and observable state. We first show, without any learned model, that a simulated wing in air and a dynamically scaled robotic wing in mineral oil obey a common non-dimensional normal-force law (shape $R^2 = 0.95$ after absorbing one sca…",
+      "authors": [
+        "Haichuan Li"
+      ],
+      "published": "2026-12-31T09:23:01Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.50116v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2027-01-01T15:40:52.311399+00:00"
+    },
+    {
+      "id": "2612.50024v1",
+      "title": "STGSD: Street Gaussians with DIFIX for High-Quality Novel View Synthesis",
+      "abstract": "Photorealistic reconstruction of dynamic urban scenes is important for autonomous driving simulation and novel-view synthesis. Although Street Gaussians provides an efficient compositional representation of static backgrounds and moving vehicles, its performance is still limited by the narrow camera trajectories and insufficient viewpoint coverage of driving datasets. Consequently, renderings from novel viewpoints often contain blurry textures, floating artifacts, and incomplete structures. To address this problem, we propose Street Gaussians with DIFIX (STGSD), a DIFIX-enhanced Street Gaussian framework for high-quality dynamic street-scene reconstruction. During training, STGSD leverages D…",
+      "authors": [
+        "Wenhao Chen",
+        "Shenxin Wu",
+        "Feipeng Zhang",
+        "Zequan Bao",
+        "Yongxin Ge"
+      ],
+      "published": "2026-12-31T07:59:00Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.50024v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 42
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2027-01-01T15:40:52.311399+00:00"
+    },
+    {
+      "id": "2612.49958v1",
+      "title": "RePT: Re-targeted Post-Training for Multi-Agent Traffic Simulation",
+      "abstract": "Traffic agents for closed-loop evaluation are trained by imitating logged driving, and reinforcement learning post-training is meant to repair the interactions imitation gets wrong: the merges and unprotected turns where a driver could yield or push ahead, but the log shows only what one driver did. We show that current post-training does not fix these scenes, and trace the reason to where its reward is placed. Existing methods reward each rollout for resembling recorded driving and apply that reward across the whole training set. Most of the gradient therefore goes to scenes the model already drives well. On the difficult scenes every rollout fails, so rewards are nearly equal, the update i…",
+      "authors": [
+        "Seong-Eun Hong",
+        "JuYeong Hwang",
+        "JaeYong Park",
+        "Jinhyun Kim",
+        "Jeongyoun Kwon",
+        "Jinkyu Kim"
+      ],
+      "published": "2026-12-31T07:18:10Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.49958v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2027-01-01T15:40:52.311399+00:00"
+    },
+    {
+      "id": "2612.49943v1",
+      "title": "ConsCa: Context-Aware Scale Estimation for Long-Horizon Monocular 3D Reconstruction",
+      "abstract": "Scale drift remains a central challenge in long-horizon monocular 3D reconstruction, progressively distorting camera trajectories and scene geometry. Repeated global bundle adjustment (BA) can be costly for optimization-based systems, while streaming feed-forward methods may struggle to maintain a consistent scale reference from compressed or selectively retained historical information. To address these limitations, we introduce ConsCa, which uses context-aware scale estimation to provide a persistent scale reference for local motion optimization. Specifically, a recursive estimator reconciles predictions from a multi-view 3D foundation model (3DFM) across overlapping windows. It fuses same-…",
+      "authors": [
+        "Xiaohan Lu",
+        "Haocheng Tang",
+        "Jiaqi Zhang",
+        "Chuanmin Jia",
+        "Siwei Ma"
+      ],
+      "published": "2026-12-31T07:07:58Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.49943v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 42
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2027-01-01T15:40:52.311399+00:00"
+    },
+    {
+      "id": "2612.49850v1",
+      "title": "What Can a Robot Teach Itself in Simulation Between Real-World Trials?",
+      "abstract": "Once a robot passes every routine test, what should it practice next? We gave language model agents a working block assembly controller and a physics simulator calibrated from routine robot motions. Between physical trials, the agents designed new structures, examined simulated failures, and revised the code without demonstrations. In six independent runs, agents designed overhangs that balanced when complete but had no stable layer-by-layer build order at the specified positions. In every run, the first such test coincided with the first round-end program allowing an early counterweight; revised programs also added relative placement adjustments within tolerance. On unfamiliar structures at…",
+      "authors": [
+        "Jie Lu",
+        "Wei Bai"
+      ],
+      "published": "2026-12-31T05:54:54Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.49850v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2027-01-01T15:40:52.311399+00:00"
+    },
+    {
+      "id": "2612.49687v1",
+      "title": "Effective climate simulations underpin AI-based ENSO prediction",
+      "abstract": "Artificial intelligence models for climate prediction increasingly rely on large archives of climate simulations, implicitly assuming that more training data yield better forecasts. Yet archive size alone does not determine how much forecast-relevant information can be transferred to the observed climate system. Here, we address this problem for El Niño-Southern Oscillation (ENSO) prediction by developing an observation-constrained framework that attributes forecast-relevant knowledge to individual climate simulations. Applied to a 21-simulation multi-model archive, the framework reveals a highly uneven distribution of predictive knowledge. Neural networks trained using only the three highes…",
+      "authors": [
+        "Jianan Wei",
+        "Yipeng Chen",
+        "Chenxi Yu",
+        "Wen Xu",
+        "Yi Yang",
+        "Xianyao Chen"
+      ],
+      "published": "2026-12-31T03:31:07Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.49687v1",
+      "categories": [
+        "physics.ao-ph",
+        "cs.LG"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 45
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2027-01-01T15:40:52.311399+00:00"
+    },
+    {
+      "id": "2612.49401v1",
+      "title": "Monotone Camera Response Calibration for HDR 3D Reconstruction",
+      "abstract": "In high dynamic range (HDR) 3D reconstruction, the camera response function (CRF) plays a central role in mapping exposure-scaled scene radiance to low dynamic range (LDR) pixel intensities. However, an inaccurate CRF can compensate for errors in the estimated HDR radiance, yielding high-quality LDR novel views despite physically inaccurate radiance recovery. Despite this ambiguity, little attention has been paid to how CRF modeling affects HDR radiance recovery. Existing methods typically parameterize CRFs using neural networks (\\textit{e.g.}, MLPs) without explicitly enforcing monotonicity. Some even apply the CRF before radiance compositing, violating the physical image formation process.…",
+      "authors": [
+        "Kaixuan Zhang",
+        "Minxian Li",
+        "Mingwu Ren",
+        "Xiatian Zhu"
+      ],
+      "published": "2026-12-30T22:03:59Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.49401v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "relevance_score": 11,
+      "sections": [
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 42
+        }
+      ],
+      "has_code": true,
+      "first_seen": "2027-01-01T15:40:52.311399+00:00"
+    },
+    {
       "id": "2606.31556v1",
       "title": "AugSplat: Radiance Field-Informed Gaussian Splatting for Sparse-View Settings",
       "abstract": "Generating high-quality novel views at real-time frame rates remains a central challenge in 3D vision, particularly in sparse-view scenarios. Neural radiance fields have demonstrated robust reconstruction from limited observations, but their reliance on volumetric rendering leads to high computational cost and slow inference. In contrast, Gaussian Splatting methods achieve real-time rendering through rasterization, but their optimization is highly sensitive to the quality of the initial geometry. This sensitivity becomes especially problematic in sparse-view settings, where limited observations often lead to incomplete or noisy point-cloud reconstructions. In this work, we present AugSplat, …",
@@ -51310,6 +51794,37 @@
       ],
       "has_code": false,
       "first_seen": "2026-12-31T15:09:32.740104+00:00"
+    },
+    {
+      "id": "2612.51054v1",
+      "title": "PrefixSplat: Shared Level of Detail for Multi-Camera Gaussian Splatting",
+      "abstract": "PrefixSplat is a training-free level-of-detail algorithm for 3D Gaussian splatting. Its goal is to preserve more visible detail at the same rendering budget, using a single scene shared by many cameras, as in autonomous vehicles and drones. Sensor simulation for driving, aerial autonomy, and robotics renders city-scale scenes through wide-angle and telephoto cameras at the same time. Many level-of-detail methods retrain each scene, store separate levels, or apply one scene-wide cutoff. PrefixSplat orders the original splats once per spatial block. Every camera reads from the start of a block and stops where it needs, so the longest request contains all shorter ones. In four-camera tests, Pre…",
+      "authors": [
+        "Cosmin Bararu"
+      ],
+      "published": "2026-12-31T18:15:19Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.51054v1",
+      "categories": [
+        "cs.GR",
+        "cs.CV"
+      ],
+      "relevance_score": 10,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        },
+        {
+          "id": "2_3d_gen",
+          "label": "2 · 3D Generators",
+          "color": "#10B981",
+          "score": 7
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2027-01-01T15:40:52.311399+00:00"
     },
     {
       "id": "2606.32036v1",
@@ -61687,6 +62202,36 @@
       "first_seen": "2026-12-31T15:09:32.740104+00:00"
     },
     {
+      "id": "2612.49493v1",
+      "title": "Physics Shaped by Loss: Learning and Using Physical Representations under Flow Matching and Noise Prediction",
+      "abstract": "Video generators learn internal representations of the physical world without explicit supervision on physical quantities, yet how training signals influence the acquisition and downstream use of this physical knowledge remains poorly understood. We present, to our knowledge, the first controlled interpretability study comparing how noise-prediction diffusion and linear flow matching shape physical scene representations and their use in video generation. Across tested settings and readouts, flow matching learns more faithful scene history, supporting more accurate position and motion estimates. We identify the prediction target and its interaction with loss weighting as causes of this advant…",
+      "authors": [
+        "Aaron Shah",
+        "Asad Khan",
+        "Rohan Kanti",
+        "Anoop Rehman",
+        "Arpan Bhattacharya",
+        "Mahbod Sabbaghi"
+      ],
+      "published": "2026-12-30T23:45:23Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.49493v1",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "relevance_score": 9,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 30
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2027-01-01T15:40:52.311399+00:00"
+    },
+    {
       "id": "2606.31680v1",
       "title": "ShellMaker: Language-Guided Exterior Completion under Structural Constraints",
       "abstract": "Despite advances in indoor scene generation, synthesizing coherent building exteriors consistent with generated interiors remains largely unexplored. Existing methods can generate floor plans and wall layouts but typically stop at a structural shell, lacking stylistically consistent facades and roofs. Completing these exteriors is challenging because the footprint, wall geometry, and opening semantics must remain fixed-constraints that unconstrained generative models often violate. We introduce ShellMaker, a language-guided exterior completion framework that operates under these structural constraints. Given a building scaffold and a text style prompt, ShellMaker generates a complete exterio…",
@@ -67338,6 +67883,67 @@
       ],
       "has_code": false,
       "first_seen": "2026-12-31T15:09:32.740104+00:00"
+    },
+    {
+      "id": "2612.51075v1",
+      "title": "CATCH: Conservative Analytic Tile Coverage Hierarchy for Nonlinear 3D Gaussian Splatting",
+      "abstract": "CATCH (Conservative Analytic Tile Coverage Hierarchy) is a training-free method for deciding which image tiles a 3D Gaussian can reach through nonlinear and rolling-shutter cameras. It replaces 3DGUT's 7-point Unscented Transform (UT) so wide-angle fisheye, telephoto, and moving sensors used in autonomous vehicles, drones, and robotics do not lose visible geometry. A 7-point UT can miss the edges of large, peripheral, or moving Gaussians while running extra nonlinear projections on typical splats. Once a tile is discarded early, exact 3D-ray shading cannot recover what was dropped. CATCH reuses the camera derivative already computed for antialiasing on small splats, bounds difficult projecti…",
+      "authors": [
+        "Cosmin Bararu"
+      ],
+      "published": "2026-12-31T18:24:31Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.51075v1",
+      "categories": [
+        "cs.GR",
+        "cs.CV"
+      ],
+      "relevance_score": 8,
+      "sections": [
+        {
+          "id": "1_foundations",
+          "label": "1 · Foundations",
+          "color": "#8B5CF6",
+          "score": 25
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2027-01-01T15:40:52.311399+00:00"
+    },
+    {
+      "id": "2612.50583v1",
+      "title": "SnakeVLA: A Vision-Language-Action Model for Snake Robots",
+      "abstract": "Vision-Language-Action (VLA) models for wheeled, legged and aerial robots generally assume a base that carries the camera and follows a velocity command. Snake robots, which can enter narrow spaces in collapsed buildings, have no such base, and their joints swing the camera during locomotion. In this paper, we present SnakeVLA, the first VLA model for snake robots. A vision-language model trained from the low viewpoint of the snake robot finds the target of a natural language instruction in the image of the head camera. The target is expressed with respect to the axis of the whole body, which compensates for the swing of the camera, and a single whole-body policy moves all joints toward it. …",
+      "authors": [
+        "Yongdong Wang",
+        "Yuya Shimizu",
+        "Yusheng Wang",
+        "Jiaxu Wu",
+        "Tetsushi Kamegawa",
+        "Yuichiro Toda"
+      ],
+      "published": "2026-12-31T14:28:45Z",
+      "arxiv_url": "https://arxiv.org/abs/2612.50583v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "relevance_score": 8,
+      "sections": [
+        {
+          "id": "sim_ready",
+          "label": "Sim-Ready / Robotics",
+          "color": "#06B6D4",
+          "score": 18
+        },
+        {
+          "id": "3A_scene_layout",
+          "label": "3A · Scene Layout",
+          "color": "#3B82F6",
+          "score": 10
+        }
+      ],
+      "has_code": false,
+      "first_seen": "2027-01-01T15:40:52.311399+00:00"
     }
   ]
 }
